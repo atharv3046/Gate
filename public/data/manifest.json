@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "title": "GATE CSE Uploaded PDF Archive",
+  "note": "Extracted directly from the official question paper PDFs with embedded answer keys in raw/papers/. Papers without embedded keys are listed separately below.",
+  "years": [
+    {
+      "year": 2020,
+      "id": "2020",
+      "file": "./data/years/2020.json",
+      "label": "GATE 2020 CS",
+      "source": "CS2020.pdf"
+    },
+    {
+      "year": 2018,
+      "id": "2018",
+      "file": "./data/years/2018.json",
+      "label": "GATE 2018 CS",
+      "source": "CS2018.pdf"
+    },
+    {
+      "year": 2017,
+      "id": "2017-cs2",
+      "file": "./data/years/2017-cs2.json",
+      "label": "GATE 2017 CS-2",
+      "source": "CS2 2017.pdf"
+    },
+    {
+      "year": 2016,
+      "id": "2016-cs1",
+      "file": "./data/years/2016-cs1.json",
+      "label": "GATE 2016 CS-1",
+      "source": "CS2016.pdf"
+    },
+    {
+      "year": 2016,
+      "id": "2016-cs2",
+      "file": "./data/years/2016-cs2.json",
+      "label": "GATE 2016 CS-2",
+      "source": "CS2016.pdf"
+    },
+    {
+      "year": 2014,
+      "id": "2014-set1",
+      "file": "./data/years/2014-set1.json",
+      "label": "GATE 2014 Set 1",
+      "source": "CS2014.pdf"
+    },
+    {
+      "year": 2014,
+      "id": "2014-set2",
+      "file": "./data/years/2014-set2.json",
+      "label": "GATE 2014 Set 2",
+      "source": "CS2014.pdf"
+    },
+    {
+      "year": 2014,
+      "id": "2014-set3",
+      "file": "./data/years/2014-set3.json",
+      "label": "GATE 2014 Set 3",
+      "source": "CS2014.pdf"
+    },
+    {
+      "year": 2012,
+      "id": "2012",
+      "file": "./data/years/2012.json",
+      "label": "GATE 2012 CS (Code A)",
+      "source": "CS2012.pdf"
+    }
+  ]
+}

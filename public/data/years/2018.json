@@ -1,0 +1,1628 @@
+[
+  {
+    "id": "2018-ga-01",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 1,
+    "subject": "General Aptitude",
+    "topic": "GA Q.1",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.1** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q01.png",
+      "alt": "GATE 2018 CS GA Question 1: Q.1 “ From where are they bringing their books? ________ bringing _______ books from _____.” The words that best fill the blanks in the abov",
+      "caption": "GATE 2018 CS — GA Q.1 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.1 “ From where are they bringing their books? ________ bringing _______ books from _____.” The words that best fill the blanks in the above sentence are (A) Their, they’re, there (B) They’re, their, there (C) There, th"
+  },
+  {
+    "id": "2018-ga-02",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 2,
+    "subject": "General Aptitude",
+    "topic": "GA Q.2",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.2** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q02.png",
+      "alt": "GATE 2018 CS GA Question 2: Q.2 “ A _________ investigation can sometimes yield new facts, but typically organized ones are more successful.” The word that best fills t",
+      "caption": "GATE 2018 CS — GA Q.2 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.2 “ A _________ investigation can sometimes yield new facts, but typically organized ones are more successful.” The word that best fills the blank in the above sentence is (A) meandering (B) timely (C) consistent (D) s"
+  },
+  {
+    "id": "2018-ga-03",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 3,
+    "subject": "General Aptitude",
+    "topic": "GA Q.3",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.3** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q03.png",
+      "alt": "GATE 2018 CS GA Question 3: Q.3 T he area of a square is 𝑑. What is the area of the circle which has the diagonal of the square as its diameter? (A) 𝜋𝑑 𝜋𝑑2 1 𝜋𝑑2 1 (B) ",
+      "caption": "GATE 2018 CS — GA Q.3 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.3 T he area of a square is 𝑑. What is the area of the circle which has the diagonal of the square as its diameter? (A) 𝜋𝑑 𝜋𝑑2 1 𝜋𝑑2 1 (B) (C) (D) 𝜋𝑑 4 2"
+  },
+  {
+    "id": "2018-ga-04",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 4,
+    "subject": "General Aptitude",
+    "topic": "GA Q.4",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.4** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q04.png",
+      "alt": "GATE 2018 CS GA Question 4: Q.4 W hat would be the smallest natural number which when divided either by 20 or by 42 or by 76 leaves a remainder of 7 in each case? (A) 3",
+      "caption": "GATE 2018 CS — GA Q.4 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.4 W hat would be the smallest natural number which when divided either by 20 or by 42 or by 76 leaves a remainder of 7 in each case? (A) 3047 (B) 6047 (C) 7987 (D) 63847"
+  },
+  {
+    "id": "2018-ga-05",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 5,
+    "subject": "General Aptitude",
+    "topic": "GA Q.5",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.5** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q05.png",
+      "alt": "GATE 2018 CS GA Question 5: Q.5 W hat is the missing number in the following sequence? 2, 12, 60, 240, 720, 1440, _____, 0 (A) 2880 (B) 1440 (C) 720 (D) 0 GA 1/3 Q. 6 –",
+      "caption": "GATE 2018 CS — GA Q.5 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.5 W hat is the missing number in the following sequence? 2, 12, 60, 240, 720, 1440, _____, 0 (A) 2880 (B) 1440 (C) 720 (D) 0 GA 1/3 Q. 6 – Q. 10 carry two marks each."
+  },
+  {
+    "id": "2018-ga-06",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 6,
+    "subject": "General Aptitude",
+    "topic": "GA Q.6",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.6** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q06.png",
+      "alt": "GATE 2018 CS GA Question 6: Q.6 I n appreciation of the social improvements completed in a town, a wealthy philanthropist decided to gift Rs 750 to each male senior cit",
+      "caption": "GATE 2018 CS — GA Q.6 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 I n appreciation of the social improvements completed in a town, a wealthy philanthropist decided to gift Rs 750 to each male senior citizen in the town and Rs 1000 to each female senior citizen. Altogether, there we"
+  },
+  {
+    "id": "2018-ga-07",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 7,
+    "subject": "General Aptitude",
+    "topic": "GA Q.7",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.7** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q07.png",
+      "alt": "GATE 2018 CS GA Question 7: Q.7 𝑝−𝑥 1 ,𝑞−𝑦 1 ,𝑟−𝑧 1 I f 𝑝𝑞𝑟 ≠ 0 and = = = , what is the value of the product 𝑥𝑦𝑧? 𝑞 𝑟 𝑝 (A) −1 1 (C) 1 (D) 𝑝𝑞𝑟 (B) 𝑝𝑞𝑟",
+      "caption": "GATE 2018 CS — GA Q.7 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.7 𝑝−𝑥 1 ,𝑞−𝑦 1 ,𝑟−𝑧 1 I f 𝑝𝑞𝑟 ≠ 0 and = = = , what is the value of the product 𝑥𝑦𝑧? 𝑞 𝑟 𝑝 (A) −1 1 (C) 1 (D) 𝑝𝑞𝑟 (B) 𝑝𝑞𝑟"
+  },
+  {
+    "id": "2018-ga-08",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 8,
+    "subject": "General Aptitude",
+    "topic": "GA Q.8",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.8** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q08.png",
+      "alt": "GATE 2018 CS GA Question 8: Q.8 I n a party, 60% of the invited guests are male and 40% are female. If 80% of the invited guests attended the party and if all the invit",
+      "caption": "GATE 2018 CS — GA Q.8 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.8 I n a party, 60% of the invited guests are male and 40% are female. If 80% of the invited guests attended the party and if all the invited female guests attended, what would be the ratio of males to females among the"
+  },
+  {
+    "id": "2018-ga-09",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 9,
+    "subject": "General Aptitude",
+    "topic": "GA Q.9",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.9** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q09.png",
+      "alt": "GATE 2018 CS GA Question 9: Q.9 I n the figure below, ∠𝐷𝐸𝐶 + ∠𝐵𝐹𝐶 is equal to ____________ . E D C F B A (A) ∠𝐵𝐶𝐷− ∠𝐵𝐴𝐷 (B) ∠𝐵𝐴𝐷+ ∠𝐵𝐶𝐹 (C) ∠𝐵𝐴𝐷+ ∠𝐵𝐶𝐷 (D) ∠𝐶𝐵𝐴+ ∠𝐴𝐷𝐶 GA ",
+      "caption": "GATE 2018 CS — GA Q.9 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.9 I n the figure below, ∠𝐷𝐸𝐶 + ∠𝐵𝐹𝐶 is equal to ____________ . E D C F B A (A) ∠𝐵𝐶𝐷− ∠𝐵𝐴𝐷 (B) ∠𝐵𝐴𝐷+ ∠𝐵𝐶𝐹 (C) ∠𝐵𝐴𝐷+ ∠𝐵𝐶𝐷 (D) ∠𝐶𝐵𝐴+ ∠𝐴𝐷𝐶 GA 2/3"
+  },
+  {
+    "id": "2018-ga-10",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "GA",
+    "questionNumber": 10,
+    "subject": "General Aptitude",
+    "topic": "GA Q.10",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · GA Q.10** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q10.png",
+      "alt": "GATE 2018 CS GA Question 10: Q.10 A six sided unbiased die with four green faces and two red faces is rolled seven times. Which of the following combinations is the most",
+      "caption": "GATE 2018 CS — GA Q.10 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.10 A six sided unbiased die with four green faces and two red faces is rolled seven times. Which of the following combinations is the most likely outcome of the experiment? (A) Three green faces and four red faces. (B)"
+  },
+  {
+    "id": "2018-cs-01",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 1,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.1 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.1** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q11.png",
+      "alt": "GATE 2018 CS CS Question 1: Q.1 W hich one of the following is a closed form expression for the generating function of the sequence {a }, where a = 2n + 3 for all n = 0",
+      "caption": "GATE 2018 CS — CS Q.1 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.1 W hich one of the following is a closed form expression for the generating function of the sequence {a }, where a = 2n + 3 for all n = 0, 1, 2,… ? n n 3 3 x 2  x 3  x (A) (B) (C) (D) ( 1  x ) 2 ( 1  x ) 2 ( 1  x"
+  },
+  {
+    "id": "2018-cs-02",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 2,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.2 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.2** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q12.png",
+      "alt": "GATE 2018 CS CS Question 2: Q.2 C onsider the following C program. #include<stdio.h> struct Ournode{ char x,y,z; }; int main(){ struct Ournode p = {'1', '0', 'a'+2}; st",
+      "caption": "GATE 2018 CS — CS Q.2 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.2 C onsider the following C program. #include<stdio.h> struct Ournode{ char x,y,z; }; int main(){ struct Ournode p = {'1', '0', 'a'+2}; struct Ournode *q = &p; printf (\"%c, %c\", *((char*)q+1), *((char*)q+2)); return 0;"
+  },
+  {
+    "id": "2018-cs-03",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 3,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.3 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.3** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q13.png",
+      "alt": "GATE 2018 CS CS Question 3: Q.3 A queue is implemented using a non-circular singly linked list. The queue has a head pointer and a tail pointer, as shown in the figure.",
+      "caption": "GATE 2018 CS — CS Q.3 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.3 A queue is implemented using a non-circular singly linked list. The queue has a head pointer and a tail pointer, as shown in the figure. Let n denote the number of nodes in the queue. Let enqueue be implemented by in"
+  },
+  {
+    "id": "2018-cs-04",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 4,
+    "subject": "Digital Logic",
+    "topic": "CS Q.4 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.4** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q14.png",
+      "alt": "GATE 2018 CS CS Question 4: Q.4 L et ⊕ and ⊙ denote the Exclusive OR and Exclusive NOR operations, respectively. Which one of the following is NOT CORRECT? (A) 𝑃̅̅̅⊕̅̅̅",
+      "caption": "GATE 2018 CS — CS Q.4 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.4 L et ⊕ and ⊙ denote the Exclusive OR and Exclusive NOR operations, respectively. Which one of the following is NOT CORRECT? (A) 𝑃̅̅̅⊕̅̅̅̅𝑄̅ = 𝑃⊙𝑄 (B) 𝑃̅ ⊕𝑄 = 𝑃⊙𝑄 (C) 𝑃̅ ⊕𝑄̅ = 𝑃⊕𝑄 (D) (𝑃⊕𝑃̅)⊕𝑄 = (𝑃⊙𝑃̅)⊙𝑄̅"
+  },
+  {
+    "id": "2018-cs-05",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 5,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.5 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.5** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q15.png",
+      "alt": "GATE 2018 CS CS Question 5: Q.5 C onsider the following processor design characteristics. I. Register-to-register arithmetic operations only II. Fixed-length instructio",
+      "caption": "GATE 2018 CS — CS Q.5 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.5 C onsider the following processor design characteristics. I. Register-to-register arithmetic operations only II. Fixed-length instruction format III. Hardwired control unit Which of the characteristics above are used"
+  },
+  {
+    "id": "2018-cs-06",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 6,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.6 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.6** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q16.png",
+      "alt": "GATE 2018 CS CS Question 6: Q.6 L et N be an NFA with n states. Let k be the number of states of a minimal DFA which is equivalent to N. Which one of the following is n",
+      "caption": "GATE 2018 CS — CS Q.6 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 L et N be an NFA with n states. Let k be the number of states of a minimal DFA which is equivalent to N. Which one of the following is necessarily true? (A) 𝑘 ≥ 2𝑛 (B) 𝑘 ≥ 𝑛 (C) 𝑘 ≤ 𝑛2 (D) 𝑘 ≤ 2𝑛"
+  },
+  {
+    "id": "2018-cs-07",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 7,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.7 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.7** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q17.png",
+      "alt": "GATE 2018 CS CS Question 7: Q.7 T he set of all recursively enumerable languages is (A) closed under complementation. (B) closed under intersection. (C) a subset of the",
+      "caption": "GATE 2018 CS — CS Q.7 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.7 T he set of all recursively enumerable languages is (A) closed under complementation. (B) closed under intersection. (C) a subset of the set of all recursive languages. (D) an uncountable set."
+  },
+  {
+    "id": "2018-cs-08",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 8,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.8 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.8** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q18.png",
+      "alt": "GATE 2018 CS CS Question 8: Q.8 W hich one of the following statements is FALSE? (A) Context-free grammar can be used to specify both lexical and syntax rules. (B) Type",
+      "caption": "GATE 2018 CS — CS Q.8 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.8 W hich one of the following statements is FALSE? (A) Context-free grammar can be used to specify both lexical and syntax rules. (B) Type checking is done before parsing. (C) High-level language programs can be transl"
+  },
+  {
+    "id": "2018-cs-09",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 9,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.9 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.9** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q19.png",
+      "alt": "GATE 2018 CS CS Question 9: Q.9 T he following are some events that occur after a device controller issues an interrupt while process L is under execution. (P) The proc",
+      "caption": "GATE 2018 CS — CS Q.9 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.9 T he following are some events that occur after a device controller issues an interrupt while process L is under execution. (P) The processor pushes the process status of L onto the control stack. (Q) The processor f"
+  },
+  {
+    "id": "2018-cs-10",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 10,
+    "subject": "Operating Systems",
+    "topic": "CS Q.10 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.10** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q20.png",
+      "alt": "GATE 2018 CS CS Question 10: Q.10 C onsider a process executing on an operating system that uses demand paging. The average time for a memory access in the system is M u",
+      "caption": "GATE 2018 CS — CS Q.10 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.10 C onsider a process executing on an operating system that uses demand paging. The average time for a memory access in the system is M units if the corresponding memory page is available in memory, and D units if the"
+  },
+  {
+    "id": "2018-cs-11",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 11,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.11 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.11** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q21.png",
+      "alt": "GATE 2018 CS CS Question 11: Q.11 I n an Entity-Relationship (ER) model, suppose 𝑅 is a many-to-one relationship from entity set E1 to entity set E2. Assume that E1 and ",
+      "caption": "GATE 2018 CS — CS Q.11 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.11 I n an Entity-Relationship (ER) model, suppose 𝑅 is a many-to-one relationship from entity set E1 to entity set E2. Assume that E1 and E2 participate totally in 𝑅 and that the cardinality of E1 is greater than the c"
+  },
+  {
+    "id": "2018-cs-12",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 12,
+    "subject": "DBMS",
+    "topic": "CS Q.12 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.12** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q22.png",
+      "alt": "GATE 2018 CS CS Question 12: Q.12 C onsider the following two tables and four queries in SQL. Book (isbn, bname), Stock (isbn, copies) Query 1: SELECT B.isbn, S.copies F",
+      "caption": "GATE 2018 CS — CS Q.12 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.12 C onsider the following two tables and four queries in SQL. Book (isbn, bname), Stock (isbn, copies) Query 1: SELECT B.isbn, S.copies FROM Book B INNER JOIN Stock S ON B.isbn = S.isbn; Query 2: SELECT B.isbn, S.copi"
+  },
+  {
+    "id": "2018-cs-13",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 13,
+    "subject": "Computer Networks",
+    "topic": "CS Q.13 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.13** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q23.png",
+      "alt": "GATE 2018 CS CS Question 13: Q.13 M atch the following: Field Length in bits P. UDP Header’s Port Number I. 48 Q. Ethernet MAC Address II. 8 R. IPv6 Next Header III. 32 ",
+      "caption": "GATE 2018 CS — CS Q.13 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.13 M atch the following: Field Length in bits P. UDP Header’s Port Number I. 48 Q. Ethernet MAC Address II. 8 R. IPv6 Next Header III. 32 S. TCP Header’s Sequence Number IV. 16 (A) P-III, Q-IV, R-II, S-I (B) P-II, Q-I,"
+  },
+  {
+    "id": "2018-cs-14",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 14,
+    "subject": "Computer Networks",
+    "topic": "CS Q.14 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.14** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q24.png",
+      "alt": "GATE 2018 CS CS Question 14: Q.14 C onsider the following statements regarding the slow start phase of the TCP congestion control algorithm. Note that cwnd stands for th",
+      "caption": "GATE 2018 CS — CS Q.14 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.14 C onsider the following statements regarding the slow start phase of the TCP congestion control algorithm. Note that cwnd stands for the TCP congestion window and MSS denotes the Maximum Segment Size. (i) The cwnd i"
+  },
+  {
+    "id": "2018-cs-15",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 15,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.15 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.15** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q25.png",
+      "alt": "GATE 2018 CS CS Question 15: Q.15 Two people, P and Q, decide to independently roll two identical dice, each with 6 faces, numbered 1 to 6. The person with the lower num",
+      "caption": "GATE 2018 CS — CS Q.15 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 0.021,
+      "max": 0.024
+    },
+    "solution": "Official answer key (CS2018.pdf): **`0.021 to 0.024`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.15 Two people, P and Q, decide to independently roll two identical dice, each with 6 faces, numbered 1 to 6. The person with the lower number wins. In case of a tie, they roll the dice repeatedly until there is no tie."
+  },
+  {
+    "id": "2018-cs-16",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 16,
+    "subject": "Algorithms",
+    "topic": "CS Q.16 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.16** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q26.png",
+      "alt": "GATE 2018 CS CS Question 16: Q.16 ∫𝜋/4 𝑥cos(𝑥2)𝑑𝑥 T he value of correct to three decimal places 0 (assuming that 𝜋 = 3.14 ) is _____.",
+      "caption": "GATE 2018 CS — CS Q.16 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 0.27,
+      "max": 0.3
+    },
+    "solution": "Official answer key (CS2018.pdf): **`0.27 to 0.30`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.16 ∫𝜋/4 𝑥cos(𝑥2)𝑑𝑥 T he value of correct to three decimal places 0 (assuming that 𝜋 = 3.14 ) is _____."
+  },
+  {
+    "id": "2018-cs-17",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 17,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.17 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.17** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q27.png",
+      "alt": "GATE 2018 CS CS Question 17: Q.17 T 1 1 A  u v v T Consider a matrix where u    , v  . Note that denotes the 2 1     transpose of v. The largest eigenvalu",
+      "caption": "GATE 2018 CS — CS Q.17 (1 mark, NAT)"
+    },
+    "answer": 3,
+    "solution": "Official answer key (CS2018.pdf): **`3 to 3`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.17 T 1 1 A  u v v T Consider a matrix where u    , v  . Note that denotes the 2 1     transpose of v. The largest eigenvalue of A is _____."
+  },
+  {
+    "id": "2018-cs-18",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 18,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.18 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.18** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q28.png",
+      "alt": "GATE 2018 CS CS Question 18: Q.18 T he chromatic number of the following graph is _______. CS 5/20",
+      "caption": "GATE 2018 CS — CS Q.18 (1 mark, NAT)"
+    },
+    "answer": 3,
+    "solution": "Official answer key (CS2018.pdf): **`3 to 3`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.18 T he chromatic number of the following graph is _______. CS 5/20"
+  },
+  {
+    "id": "2018-cs-19",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 19,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.19 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.19** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q29.png",
+      "alt": "GATE 2018 CS CS Question 19: Q.19 L et G be a finite group on 84 elements. The size of a largest possible proper subgroup of G is ________.",
+      "caption": "GATE 2018 CS — CS Q.19 (1 mark, NAT)"
+    },
+    "answer": 42,
+    "solution": "Official answer key (CS2018.pdf): **`42 to 42`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.19 L et G be a finite group on 84 elements. The size of a largest possible proper subgroup of G is ________."
+  },
+  {
+    "id": "2018-cs-20",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 20,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.20 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.20** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q30.png",
+      "alt": "GATE 2018 CS CS Question 20: Q.20 T he postorder traversal of a binary tree is 8,9,6,7,4,5,2,3,1. The inorder traversal of the same tree is 8,6,9,4,7,2,5,1,3. The height",
+      "caption": "GATE 2018 CS — CS Q.20 (1 mark, NAT)"
+    },
+    "answer": 4,
+    "solution": "Official answer key (CS2018.pdf): **`4 to 4`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.20 T he postorder traversal of a binary tree is 8,9,6,7,4,5,2,3,1. The inorder traversal of the same tree is 8,6,9,4,7,2,5,1,3. The height of a tree is the length of the longest path from the root to any leaf. The heig"
+  },
+  {
+    "id": "2018-cs-21",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 21,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.21 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.21** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q31.png",
+      "alt": "GATE 2018 CS CS Question 21: Q.21 C onsider the following C program: #include <stdio.h> int counter = 0; int calc (int a, int b) { int c; counter++; if (b==3) return (a*",
+      "caption": "GATE 2018 CS — CS Q.21 (1 mark, NAT)"
+    },
+    "answer": 4,
+    "solution": "Official answer key (CS2018.pdf): **`4 to 4`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.21 C onsider the following C program: #include <stdio.h> int counter = 0; int calc (int a, int b) { int c; counter++; if (b==3) return (a*a*a); else { c = calc(a, b/3); return (c*c*c); } } int main (){ calc(4, 81); pri"
+  },
+  {
+    "id": "2018-cs-22",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 22,
+    "subject": "Digital Logic",
+    "topic": "CS Q.22 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.22** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q32.png",
+      "alt": "GATE 2018 CS CS Question 22: Q.22 C onsider the sequential circuit shown in the figure, where both flip-flops used are positive edge-triggered D flip-flops. in out D Q D",
+      "caption": "GATE 2018 CS — CS Q.22 (1 mark, NAT)"
+    },
+    "answer": 2,
+    "solution": "Official answer key (CS2018.pdf): **`2 to 2`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.22 C onsider the sequential circuit shown in the figure, where both flip-flops used are positive edge-triggered D flip-flops. in out D Q D Q clock The number of states in the state transition diagram of this circuit th"
+  },
+  {
+    "id": "2018-cs-23",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 23,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.23 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.23** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q33.png",
+      "alt": "GATE 2018 CS CS Question 23: Q.23 A 32-bit wide main memory unit with a capacity of 1 GB is built using 256M × 4-bit DRAM chips. The number of rows of memory cells in th",
+      "caption": "GATE 2018 CS — CS Q.23 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 59.0,
+      "max": 60.0
+    },
+    "solution": "Official answer key (CS2018.pdf): **`59.0 to 60.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.23 A 32-bit wide main memory unit with a capacity of 1 GB is built using 256M × 4-bit DRAM chips. The number of rows of memory cells in the DRAM chip is 214. The time taken to perform one refresh operation is 50 nanose"
+  },
+  {
+    "id": "2018-cs-24",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 24,
+    "subject": "Operating Systems",
+    "topic": "CS Q.24 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.24** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q34.png",
+      "alt": "GATE 2018 CS CS Question 24: Q.24 C onsider a system with 3 processes that share 4 instances of the same resource type. Each process can request a maximum of 𝐾 instances",
+      "caption": "GATE 2018 CS — CS Q.24 (1 mark, NAT)"
+    },
+    "answer": 2,
+    "solution": "Official answer key (CS2018.pdf): **`2 to 2`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.24 C onsider a system with 3 processes that share 4 instances of the same resource type. Each process can request a maximum of 𝐾 instances. Resource instances can be requested and released only one at a time. The large"
+  },
+  {
+    "id": "2018-cs-25",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 25,
+    "subject": "Computer Networks",
+    "topic": "CS Q.25 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.25** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q35.png",
+      "alt": "GATE 2018 CS CS Question 25: Q.25 C onsider a long-lived TCP session with an end-to-end bandwidth of 1 Gbps (= 109 bits-per- second). The session starts with a sequence ",
+      "caption": "GATE 2018 CS — CS Q.25 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 34.0,
+      "max": 35.0
+    },
+    "solution": "Official answer key (CS2018.pdf): **`34 to 35`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.25 C onsider a long-lived TCP session with an end-to-end bandwidth of 1 Gbps (= 109 bits-per- second). The session starts with a sequence number of 1234. The minimum time (in seconds, rounded to the closest integer) be"
+  },
+  {
+    "id": "2018-cs-26",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 26,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.26 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.26** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q36.png",
+      "alt": "GATE 2018 CS CS Question 26: Q.26  1  Consider a matrix P whose only eigenvectors are the multiples of . 4 Consider the following statements. (I) P does not have a",
+      "caption": "GATE 2018 CS — CS Q.26 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.26  1  Consider a matrix P whose only eigenvectors are the multiples of . 4 Consider the following statements. (I) P does not have an inverse (II) P has a repeated eigenvalue (III) P cannot be diagonalized Which "
+  },
+  {
+    "id": "2018-cs-27",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 27,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.27 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.27** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q37.png",
+      "alt": "GATE 2018 CS CS Question 27: Q.27 L et N be the set of natural numbers. Consider the following sets. P: Set of Rational numbers (positive and negative) Q: Set of functio",
+      "caption": "GATE 2018 CS — CS Q.27 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.27 L et N be the set of natural numbers. Consider the following sets. P: Set of Rational numbers (positive and negative) Q: Set of functions from {0, 1} to N R: Set of functions from N to {0, 1} S: Set of finite subset"
+  },
+  {
+    "id": "2018-cs-28",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 28,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.28 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.28** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q38.png",
+      "alt": "GATE 2018 CS CS Question 28: Q.28 C onsider the first-order logic sentence 𝜑 ≡ ∃𝑠∃𝑡∃𝑢∀𝑣∀𝑤∀𝑥∀𝑦 𝜓(𝑠,𝑡,𝑢,𝑣,𝑤,𝑥,𝑦) where 𝜓(𝑠,𝑡,𝑢,𝑣,𝑤,𝑥,𝑦) is a quantifier-free first-order lo",
+      "caption": "GATE 2018 CS — CS Q.28 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.28 C onsider the first-order logic sentence 𝜑 ≡ ∃𝑠∃𝑡∃𝑢∀𝑣∀𝑤∀𝑥∀𝑦 𝜓(𝑠,𝑡,𝑢,𝑣,𝑤,𝑥,𝑦) where 𝜓(𝑠,𝑡,𝑢,𝑣,𝑤,𝑥,𝑦) is a quantifier-free first-order logic formula using only predicate symbols, and possibly equality, but no function"
+  },
+  {
+    "id": "2018-cs-29",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 29,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.29 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.29** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q39.png",
+      "alt": "GATE 2018 CS CS Question 29: Q.29 C onsider the following C program: #include<stdio.h> void fun1(char *s1, char *s2){ char *tmp; tmp = s1; s1 = s2; s2 = tmp; } void fun2",
+      "caption": "GATE 2018 CS — CS Q.29 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.29 C onsider the following C program: #include<stdio.h> void fun1(char *s1, char *s2){ char *tmp; tmp = s1; s1 = s2; s2 = tmp; } void fun2(char **s1, char **s2){ char *tmp; tmp = *s1; *s1 = *s2; *s2 = tmp; } int main()"
+  },
+  {
+    "id": "2018-cs-30",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 30,
+    "subject": "Digital Logic",
+    "topic": "CS Q.30 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.30** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q40.png",
+      "alt": "GATE 2018 CS CS Question 30: Q.30 L et G be a simple undirected graph. Let T be a depth first search tree of G. Let T be a D B breadth first search tree of G. Consider t",
+      "caption": "GATE 2018 CS — CS Q.30 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.30 L et G be a simple undirected graph. Let T be a depth first search tree of G. Let T be a D B breadth first search tree of G. Consider the following statements. (I) No edge of G is a cross edge with respect to T (A c"
+  },
+  {
+    "id": "2018-cs-31",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 31,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.31 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.31** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q41.png",
+      "alt": "GATE 2018 CS CS Question 31: Q.31 A ssume that multiplying a matrix G of dimension 𝑝 × 𝑞 with another matrix G of 1 2 dimension 𝑞 × 𝑟 requires 𝑝𝑞𝑟 scalar multiplications",
+      "caption": "GATE 2018 CS — CS Q.31 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.31 A ssume that multiplying a matrix G of dimension 𝑝 × 𝑞 with another matrix G of 1 2 dimension 𝑞 × 𝑟 requires 𝑝𝑞𝑟 scalar multiplications. Computing the product of n matrices G G G G can be done by parenthesizing in d"
+  },
+  {
+    "id": "2018-cs-32",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 32,
+    "subject": "Algorithms",
+    "topic": "CS Q.32 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.32** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q42.png",
+      "alt": "GATE 2018 CS CS Question 32: Q.32 C onsider the following C code. Assume that unsigned long int type length is 64 bits. unsigned long int fun(unsigned long int n){ unsig",
+      "caption": "GATE 2018 CS — CS Q.32 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.32 C onsider the following C code. Assume that unsigned long int type length is 64 bits. unsigned long int fun(unsigned long int n){ unsigned long int i, j = 0, sum = 0; for (i = n; i > 1; i = i/2) j++; for ( ; j > 1; "
+  },
+  {
+    "id": "2018-cs-33",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 33,
+    "subject": "Algorithms",
+    "topic": "CS Q.33 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.33** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q43.png",
+      "alt": "GATE 2018 CS CS Question 33: Q.33 C onsider the unsigned 8-bit fixed point binary number representation below, b b b b b . b b b 7 6 5 4 3 2 1 0 where the position of th",
+      "caption": "GATE 2018 CS — CS Q.33 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.33 C onsider the unsigned 8-bit fixed point binary number representation below, b b b b b . b b b 7 6 5 4 3 2 1 0 where the position of the binary point is between b and b . Assume b is the most significant 3 2 7 bit. "
+  },
+  {
+    "id": "2018-cs-34",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 34,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.34 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.34** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q44.png",
+      "alt": "GATE 2018 CS CS Question 34: Q.34 T he size of the physical address space of a processor is 2𝑃 bytes. The word length is 2𝑊 bytes. The capacity of cache memory is 2𝑁 byt",
+      "caption": "GATE 2018 CS — CS Q.34 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.34 T he size of the physical address space of a processor is 2𝑃 bytes. The word length is 2𝑊 bytes. The capacity of cache memory is 2𝑁 bytes. The size of each cache block is 2𝑀 words. For a 𝐾-way set-associative cache "
+  },
+  {
+    "id": "2018-cs-35",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 35,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.35 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.35** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q45.png",
+      "alt": "GATE 2018 CS CS Question 35: Q.35 C onsider the following languages: {𝑎𝑚𝑏𝑛𝑐𝑝𝑑𝑞| 𝑚 + 𝑝 = 𝑛 + 𝑞, where 𝑚,𝑛,𝑝,𝑞 ≥ 0} I. {𝑎𝑚𝑏𝑛𝑐𝑝𝑑𝑞| 𝑚 = 𝑛 and 𝑝 = 𝑞, where 𝑚,𝑛,𝑝,𝑞 ≥ 0} II. {",
+      "caption": "GATE 2018 CS — CS Q.35 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.35 C onsider the following languages: {𝑎𝑚𝑏𝑛𝑐𝑝𝑑𝑞| 𝑚 + 𝑝 = 𝑛 + 𝑞, where 𝑚,𝑛,𝑝,𝑞 ≥ 0} I. {𝑎𝑚𝑏𝑛𝑐𝑝𝑑𝑞| 𝑚 = 𝑛 and 𝑝 = 𝑞, where 𝑚,𝑛,𝑝,𝑞 ≥ 0} II. {𝑎𝑚𝑏𝑛𝑐𝑝𝑑𝑞| 𝑚 = 𝑛 = 𝑝 and 𝑝 ≠ 𝑞, where 𝑚,𝑛,𝑝,𝑞 ≥ 0} III. {𝑎𝑚𝑏𝑛𝑐𝑝𝑑𝑞| 𝑚𝑛 = 𝑝 + 𝑞, wh"
+  },
+  {
+    "id": "2018-cs-36",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 36,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.36 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.36** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q46.png",
+      "alt": "GATE 2018 CS CS Question 36: Q.36 C onsider the following problems. 𝐿(𝐺) denotes the language generated by a grammar 𝐺. 𝐿(𝑀) denotes the language accepted by a machine 𝑀",
+      "caption": "GATE 2018 CS — CS Q.36 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.36 C onsider the following problems. 𝐿(𝐺) denotes the language generated by a grammar 𝐺. 𝐿(𝑀) denotes the language accepted by a machine 𝑀. (I) For an unrestricted grammar 𝐺 and a string 𝑤, whether 𝑤 ∈ 𝐿(𝐺) (II) Given "
+  },
+  {
+    "id": "2018-cs-37",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 37,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.37 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.37** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q47.png",
+      "alt": "GATE 2018 CS CS Question 37: Q.37 A lexical analyzer uses the following patterns to recognize three tokens T , T , and T over 1 2 3 the alphabet {a,b,c}. 𝑇 : 𝑎?(𝑏|𝑐)∗𝑎 1",
+      "caption": "GATE 2018 CS — CS Q.37 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2018.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.37 A lexical analyzer uses the following patterns to recognize three tokens T , T , and T over 1 2 3 the alphabet {a,b,c}. 𝑇 : 𝑎?(𝑏|𝑐)∗𝑎 1 𝑇 : 𝑏?(𝑎|𝑐)∗𝑏 2 𝑇 : 𝑐?(𝑏|𝑎)∗𝑐 3 Note that ‘x?’ means 0 or 1 occurrence of the s"
+  },
+  {
+    "id": "2018-cs-38",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 38,
+    "subject": "Compiler Design",
+    "topic": "CS Q.38 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.38** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q48.png",
+      "alt": "GATE 2018 CS CS Question 38: Q.38 C onsider the following parse tree for the expression a#b$c$d#e#f, involving two binary operators $ and #. Which one of the following i",
+      "caption": "GATE 2018 CS — CS Q.38 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.38 C onsider the following parse tree for the expression a#b$c$d#e#f, involving two binary operators $ and #. Which one of the following is correct for the given parse tree? (A) $ has higher precedence and is left asso"
+  },
+  {
+    "id": "2018-cs-39",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 39,
+    "subject": "Operating Systems",
+    "topic": "CS Q.39 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.39** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q49.png",
+      "alt": "GATE 2018 CS CS Question 39: Q.39 I0n a system, there are three types of resources: E, F and G. Four processes P ,P ,P and P 0 1 2 3 execute concurrently. At the outset,",
+      "caption": "GATE 2018 CS — CS Q.39 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2018.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.39 I0n a system, there are three types of resources: E, F and G. Four processes P ,P ,P and P 0 1 2 3 execute concurrently. At the outset, the processes have declared their maximum resource requirements using a matrix "
+  },
+  {
+    "id": "2018-cs-40",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 40,
+    "subject": "Operating Systems",
+    "topic": "CS Q.40 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.40** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q50.png",
+      "alt": "GATE 2018 CS CS Question 40: Q.40 C onsider the following solution to the producer-consumer synchronization problem. The shared buffer size is 𝑁. Three semaphores empty,",
+      "caption": "GATE 2018 CS — CS Q.40 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.40 C onsider the following solution to the producer-consumer synchronization problem. The shared buffer size is 𝑁. Three semaphores empty, full and mutex are defined with respective initial values of 0, 𝑁 and 1. Semaph"
+  },
+  {
+    "id": "2018-cs-41",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 41,
+    "subject": "DBMS",
+    "topic": "CS Q.41 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.41** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q51.png",
+      "alt": "GATE 2018 CS CS Question 41: Q.41 C onsider the relations r(A, B) and s(B, C), where s.B is a primary key and r.B is a foreign key referencing s.B. Consider the query Q:",
+      "caption": "GATE 2018 CS — CS Q.41 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2018.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.41 C onsider the relations r(A, B) and s(B, C), where s.B is a primary key and r.B is a foreign key referencing s.B. Consider the query Q: 𝑟 ⋈ (𝜎 (𝑠)) 𝐵<5 Let LOJ denote the natural left outer-join operation. Assume th"
+  },
+  {
+    "id": "2018-cs-42",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 42,
+    "subject": "DBMS",
+    "topic": "CS Q.42 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.42** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q52.png",
+      "alt": "GATE 2018 CS CS Question 42: Q.42 C onsider the following four relational schemas. For each schema, all non-trivial functional dependencies are listed. The underlined at",
+      "caption": "GATE 2018 CS — CS Q.42 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2018.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.42 C onsider the following four relational schemas. For each schema, all non-trivial functional dependencies are listed. The underlined attributes are the respective primary keys. Schema I: Registration (rollno, course"
+  },
+  {
+    "id": "2018-cs-43",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 43,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.43 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.43** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q53.png",
+      "alt": "GATE 2018 CS CS Question 43: Q.43 L et Gbe a graph with 100! vertices, with each vertex labelled by a distinct permutation of the numbers 1,2,…,100. There is an edge bet",
+      "caption": "GATE 2018 CS — CS Q.43 (2 marks, NAT)"
+    },
+    "answer": 109,
+    "solution": "Official answer key (CS2018.pdf): **`109 to 109`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.43 L et Gbe a graph with 100! vertices, with each vertex labelled by a distinct permutation of the numbers 1,2,…,100. There is an edge between vertices 𝑢 and 𝑣 if and only if the label of 𝑢 can be obtained by swapping "
+  },
+  {
+    "id": "2018-cs-44",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 44,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.44 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.44** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q54.png",
+      "alt": "GATE 2018 CS CS Question 44: Q.44 C onsider Guwahati (G) and Delhi (D) whose temperatures can be classified as high (𝐻), medium (𝑀) and low (𝐿). Let 𝑃(𝐻 ) denote the pro",
+      "caption": "GATE 2018 CS — CS Q.44 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 0.6,
+      "max": 0.62
+    },
+    "solution": "Official answer key (CS2018.pdf): **`0.60 to 0.62`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.44 C onsider Guwahati (G) and Delhi (D) whose temperatures can be classified as high (𝐻), medium (𝑀) and low (𝐿). Let 𝑃(𝐻 ) denote the probability that Guwahati has high 𝐺 temperature. Similarly, 𝑃(𝑀 ) and 𝑃(𝐿 ) denote"
+  },
+  {
+    "id": "2018-cs-45",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 45,
+    "subject": "Algorithms",
+    "topic": "CS Q.45 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.45** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q55.png",
+      "alt": "GATE 2018 CS CS Question 45: Q.45 C onsider the following program written in pseudo-code. Assume that x and y are integers. Count(x,y) { if (y != 1){ if (x != 1) { print",
+      "caption": "GATE 2018 CS — CS Q.45 (2 marks, NAT)"
+    },
+    "answer": 10230,
+    "solution": "Official answer key (CS2018.pdf): **`10230 to 10230`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.45 C onsider the following program written in pseudo-code. Assume that x and y are integers. Count(x,y) { if (y != 1){ if (x != 1) { print(\"*\"); Count(x/2, y); } else { y = y-1; Count(1024, y); } } } The number of time"
+  },
+  {
+    "id": "2018-cs-46",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 46,
+    "subject": "Algorithms",
+    "topic": "CS Q.46 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.46** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q56.png",
+      "alt": "GATE 2018 CS CS Question 46: Q.46 T he number of possible min-heaps containing each value from {1,2,3,4,5,6,7}exactly once is _____. CS 16/20",
+      "caption": "GATE 2018 CS — CS Q.46 (2 marks, NAT)"
+    },
+    "answer": 80,
+    "solution": "Official answer key (CS2018.pdf): **`80 to 80`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.46 T he number of possible min-heaps containing each value from {1,2,3,4,5,6,7}exactly once is _____. CS 16/20"
+  },
+  {
+    "id": "2018-cs-47",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 47,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.47 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.47** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q57.png",
+      "alt": "GATE 2018 CS CS Question 47: Q.47 C onsider the following undirected graph G: 4 x 1 3 4 5 4 Choose a value for x that will maximize the number of minimum weight spanning",
+      "caption": "GATE 2018 CS — CS Q.47 (2 marks, NAT)"
+    },
+    "answer": 4,
+    "solution": "Official answer key (CS2018.pdf): **`4 to 4`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.47 C onsider the following undirected graph G: 4 x 1 3 4 5 4 Choose a value for x that will maximize the number of minimum weight spanning trees (MWSTs) of G. The number of MWSTs of G for this value of x is ______."
+  },
+  {
+    "id": "2018-cs-48",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 48,
+    "subject": "Algorithms",
+    "topic": "CS Q.48 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.48** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q58.png",
+      "alt": "GATE 2018 CS CS Question 48: Q.48 C onsider the weights and values of items listed below. Note that there is only one unit of each item. Item number Weight Value (in Kgs",
+      "caption": "GATE 2018 CS — CS Q.48 (2 marks, NAT)"
+    },
+    "answer": 16,
+    "solution": "Official answer key (CS2018.pdf): **`16 to 16`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.48 C onsider the weights and values of items listed below. Note that there is only one unit of each item. Item number Weight Value (in Kgs) (in Rupees) 1 10 60 2 7 28 3 4 20 4 2 24 The task is to pick a subset of these"
+  },
+  {
+    "id": "2018-cs-49",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 49,
+    "subject": "Digital Logic",
+    "topic": "CS Q.49 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.49** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q59.png",
+      "alt": "GATE 2018 CS CS Question 49: Q.49 C onsider the minterm list form of a Boolean function 𝐹 given below. 𝐹(𝑃,𝑄,𝑅,𝑆) = ∑𝑚(0,2,5,7,9,11)+𝑑(3,8,10,12,14) Here, 𝑚 denotes a mi",
+      "caption": "GATE 2018 CS — CS Q.49 (2 marks, NAT)"
+    },
+    "answer": 3,
+    "solution": "Official answer key (CS2018.pdf): **`3 to 3`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.49 C onsider the minterm list form of a Boolean function 𝐹 given below. 𝐹(𝑃,𝑄,𝑅,𝑆) = ∑𝑚(0,2,5,7,9,11)+𝑑(3,8,10,12,14) Here, 𝑚 denotes a minterm and 𝑑 denotes a don’t care term. The number of essential prime implicants "
+  },
+  {
+    "id": "2018-cs-50",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 50,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.50 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.50** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q60.png",
+      "alt": "GATE 2018 CS CS Question 50: Q.50 T he instruction pipeline of a RISC processor has the following stages: Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch ",
+      "caption": "GATE 2018 CS — CS Q.50 (2 marks, NAT)"
+    },
+    "answer": 219,
+    "solution": "Official answer key (CS2018.pdf): **`219 to 219`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.50 T he instruction pipeline of a RISC processor has the following stages: Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), Perform Operation (PO) and Writeback (WB). The IF, ID, OF and WB stages ta"
+  },
+  {
+    "id": "2018-cs-51",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 51,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.51 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.51** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q61.png",
+      "alt": "GATE 2018 CS CS Question 51: Q.51 A processor has 16 integer registers (R0, R1, .. , R15) and 64 floating point registers (F0, F1,… , F63). It uses a 2-byte instruction ",
+      "caption": "GATE 2018 CS — CS Q.51 (2 marks, NAT)"
+    },
+    "answer": 32,
+    "solution": "Official answer key (CS2018.pdf): **`32 to 32`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.51 A processor has 16 integer registers (R0, R1, .. , R15) and 64 floating point registers (F0, F1,… , F63). It uses a 2-byte instruction format. There are four categories of instructions: Type-1, Type-2, Type-3, and T"
+  },
+  {
+    "id": "2018-cs-52",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 52,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.52 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.52** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q62.png",
+      "alt": "GATE 2018 CS CS Question 52: Q.52 𝐿, 𝐿𝑖 G iven a language define as follows: 𝐿0 = {𝜀} 𝐿𝑖 = 𝐿𝑖−1 ⋅ 𝐿 𝑓𝑜𝑟 𝑎𝑙𝑙 𝑖 > 0 L 𝐿𝑘 = 𝐿𝑘+1. The order of a language is defined as the ",
+      "caption": "GATE 2018 CS — CS Q.52 (2 marks, NAT)"
+    },
+    "answer": 2,
+    "solution": "Official answer key (CS2018.pdf): **`2 to 2`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.52 𝐿, 𝐿𝑖 G iven a language define as follows: 𝐿0 = {𝜀} 𝐿𝑖 = 𝐿𝑖−1 ⋅ 𝐿 𝑓𝑜𝑟 𝑎𝑙𝑙 𝑖 > 0 L 𝐿𝑘 = 𝐿𝑘+1. The order of a language is defined as the smallest k such that Consider the language L (over alphabet 0) accepted by the f"
+  },
+  {
+    "id": "2018-cs-53",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 53,
+    "subject": "Operating Systems",
+    "topic": "CS Q.53 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.53** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q63.png",
+      "alt": "GATE 2018 CS CS Question 53: Q.53 C onsider a storage disk with 4 platters (numbered as 0, 1, 2 and 3), 200 cylinders (numbered as 0, 1, … , 199), and 256 sectors per tr",
+      "caption": "GATE 2018 CS — CS Q.53 (2 marks, NAT)"
+    },
+    "answer": 85,
+    "solution": "Official answer key (CS2018.pdf): **`85 to 85`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.53 C onsider a storage disk with 4 platters (numbered as 0, 1, 2 and 3), 200 cylinders (numbered as 0, 1, … , 199), and 256 sectors per track (numbered as 0, 1, … , 255). The following 6 disk requests of the form [sect"
+  },
+  {
+    "id": "2018-cs-54",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 54,
+    "subject": "Computer Networks",
+    "topic": "CS Q.54 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.54** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q64.png",
+      "alt": "GATE 2018 CS CS Question 54: Q.54 C onsider an IP packet with a length of 4,500 bytes that includes a 20-byte IPv4 header and a 40-byte TCP header. The packet is forward",
+      "caption": "GATE 2018 CS — CS Q.54 (2 marks, NAT)"
+    },
+    "answer": 144,
+    "solution": "Official answer key (CS2018.pdf): **`144 to 144`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.54 C onsider an IP packet with a length of 4,500 bytes that includes a 20-byte IPv4 header and a 40-byte TCP header. The packet is forwarded to an IPv4 router that supports a Maximum Transmission Unit (MTU) of 600 byte"
+  },
+  {
+    "id": "2018-cs-55",
+    "year": 2018,
+    "paperLabel": "GATE 2018 CS",
+    "section": "CS",
+    "questionNumber": 55,
+    "subject": "Computer Networks",
+    "topic": "CS Q.55 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2018.pdf",
+    "question": "**GATE 2018 CS · CS Q.55** *(cropped directly from `CS2018.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2018/q65.png",
+      "alt": "GATE 2018 CS CS Question 55: Q.55 C onsider a simple communication system where multiple nodes are connected by a shared broadcast medium (like Ethernet or wireless). Th",
+      "caption": "GATE 2018 CS — CS Q.55 (2 marks, NAT)"
+    },
+    "answer": 50,
+    "solution": "Official answer key (CS2018.pdf): **`50 to 50`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.55 C onsider a simple communication system where multiple nodes are connected by a shared broadcast medium (like Ethernet or wireless). The nodes in the system use the following carrier-sense based medium access protoc"
+  }
+]

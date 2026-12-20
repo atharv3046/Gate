@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "2020-ga-01",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 1,
+    "subject": "General Aptitude",
+    "topic": "GA Q.1",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.1** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q01.png",
+      "alt": "GATE 2020 CS GA Question 1: Q.No. 1 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.1 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 1 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-02",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 2,
+    "subject": "General Aptitude",
+    "topic": "GA Q.2",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.2** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q02.png",
+      "alt": "GATE 2020 CS GA Question 2: Q.No. 2 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.2 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 2 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-03",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 3,
+    "subject": "General Aptitude",
+    "topic": "GA Q.3",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.3** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q03.png",
+      "alt": "GATE 2020 CS GA Question 3: Q.No. 3 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.3 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 3 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-04",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 4,
+    "subject": "General Aptitude",
+    "topic": "GA Q.4",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.4** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q04.png",
+      "alt": "GATE 2020 CS GA Question 4: Q.No. 4 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.4 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 4 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-05",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 5,
+    "subject": "General Aptitude",
+    "topic": "GA Q.5",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.5** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q05.png",
+      "alt": "GATE 2020 CS GA Question 5: Q.No. 5 (A) (B) (C) (D) Q6 - Q10 carry two marks each.",
+      "caption": "GATE 2020 CS — GA Q.5 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 5 (A) (B) (C) (D) Q6 - Q10 carry two marks each."
+  },
+  {
+    "id": "2020-ga-06",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 6,
+    "subject": "General Aptitude",
+    "topic": "GA Q.6",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.6** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q06.png",
+      "alt": "GATE 2020 CS GA Question 6: Q.No. 6 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.6 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 6 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-07",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 7,
+    "subject": "General Aptitude",
+    "topic": "GA Q.7",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.7** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q07.png",
+      "alt": "GATE 2020 CS GA Question 7: Q.No. 7 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.7 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 7 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-08",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 8,
+    "subject": "General Aptitude",
+    "topic": "GA Q.8",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.8** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q08.png",
+      "alt": "GATE 2020 CS GA Question 8: Q.No. 8 (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.8 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 8 (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-09",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 9,
+    "subject": "General Aptitude",
+    "topic": "GA Q.9",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.9** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q09.png",
+      "alt": "GATE 2020 CS GA Question 9: Q.No. 9 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — GA Q.9 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 9 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-ga-10",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "GA",
+    "questionNumber": 10,
+    "subject": "General Aptitude",
+    "topic": "GA Q.10",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · GA Q.10** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q10.png",
+      "alt": "GATE 2020 CS GA Question 10: Q.No. 10 (A) (B) (C) (D) CS: Computer Sc. and Information Technology Q1 - Q25 carry one mark each. Q.No. 1 (A) (B) (C) (D) Q.No. 2",
+      "caption": "GATE 2020 CS — GA Q.10 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 10 (A) (B) (C) (D) CS: Computer Sc. and Information Technology Q1 - Q25 carry one mark each. Q.No. 1 (A) (B) (C) (D) Q.No. 2"
+  },
+  {
+    "id": "2020-cs-01",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 1,
+    "subject": "Algorithms",
+    "topic": "CS Q.1 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.1** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q11.png",
+      "alt": "GATE 2020 CS CS Question 1: Q.No. 1 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.1 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 1 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-02",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 2,
+    "subject": "Algorithms",
+    "topic": "CS Q.2 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.2** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q12.png",
+      "alt": "GATE 2020 CS CS Question 2: Q.No. 2 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.2 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 2 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-03",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 3,
+    "subject": "Algorithms",
+    "topic": "CS Q.3 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.3** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q13.png",
+      "alt": "GATE 2020 CS CS Question 3: Q.No. 3 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.3 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 3 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-04",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 4,
+    "subject": "Algorithms",
+    "topic": "CS Q.4 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.4** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q14.png",
+      "alt": "GATE 2020 CS CS Question 4: Q.No. 4 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.4 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 4 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-05",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 5,
+    "subject": "Algorithms",
+    "topic": "CS Q.5 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.5** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q15.png",
+      "alt": "GATE 2020 CS CS Question 5: Q.No. 5 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.5 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 5 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-06",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 6,
+    "subject": "Algorithms",
+    "topic": "CS Q.6 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.6** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q16.png",
+      "alt": "GATE 2020 CS CS Question 6: Q.No. 6 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.6 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 6 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-07",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 7,
+    "subject": "Algorithms",
+    "topic": "CS Q.7 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.7** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q17.png",
+      "alt": "GATE 2020 CS CS Question 7: Q.No. 7 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.7 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **Marks to All (MTA)** — full 1 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.No. 7 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-08",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 8,
+    "subject": "Algorithms",
+    "topic": "CS Q.8 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.8** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q18.png",
+      "alt": "GATE 2020 CS CS Question 8: Q.No. 8 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.8 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 8 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-09",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 9,
+    "subject": "Algorithms",
+    "topic": "CS Q.9 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.9** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q19.png",
+      "alt": "GATE 2020 CS CS Question 9: Q.No. 9 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.9 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 9 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-10",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 10,
+    "subject": "Algorithms",
+    "topic": "CS Q.10 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.10** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q20.png",
+      "alt": "GATE 2020 CS CS Question 10: Q.No. 10 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.10 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 10 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-11",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 11,
+    "subject": "Algorithms",
+    "topic": "CS Q.11 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.11** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q21.png",
+      "alt": "GATE 2020 CS CS Question 11: Q.No. 11 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.11 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 11 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-12",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 12,
+    "subject": "Algorithms",
+    "topic": "CS Q.12 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.12** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q22.png",
+      "alt": "GATE 2020 CS CS Question 12: Q.No. 12 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.12 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 12 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-13",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 13,
+    "subject": "Algorithms",
+    "topic": "CS Q.13 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.13** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q23.png",
+      "alt": "GATE 2020 CS CS Question 13: Q.No. 13 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.13 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 13 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-14",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 14,
+    "subject": "Algorithms",
+    "topic": "CS Q.14 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.14** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q24.png",
+      "alt": "GATE 2020 CS CS Question 14: Q.No. 14 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.14 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 14 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-15",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 15,
+    "subject": "Algorithms",
+    "topic": "CS Q.15 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.15** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q25.png",
+      "alt": "GATE 2020 CS CS Question 15: Q.No. 15 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.15 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 15 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-16",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 16,
+    "subject": "Algorithms",
+    "topic": "CS Q.16 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.16** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q26.png",
+      "alt": "GATE 2020 CS CS Question 16: Q.No. 16 (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.16 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 16 (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-17",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 17,
+    "subject": "Algorithms",
+    "topic": "CS Q.17 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.17** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q27.png",
+      "alt": "GATE 2020 CS CS Question 17: Q.No. 17",
+      "caption": "GATE 2020 CS — CS Q.17 (1 mark, NAT)"
+    },
+    "answer": 0.125,
+    "solution": "Official answer key (CS2020.pdf): **`0.125 to 0.125`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 17"
+  },
+  {
+    "id": "2020-cs-18",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 18,
+    "subject": "Algorithms",
+    "topic": "CS Q.18 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.18** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q28.png",
+      "alt": "GATE 2020 CS CS Question 18: Q.No. 18",
+      "caption": "GATE 2020 CS — CS Q.18 (1 mark, NAT)"
+    },
+    "answer": 7,
+    "solution": "Official answer key (CS2020.pdf): **`7 to 7`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 18"
+  },
+  {
+    "id": "2020-cs-19",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 19,
+    "subject": "Algorithms",
+    "topic": "CS Q.19 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.19** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q29.png",
+      "alt": "GATE 2020 CS CS Question 19: Q.No. 19",
+      "caption": "GATE 2020 CS — CS Q.19 (1 mark, NAT)"
+    },
+    "answer": 5,
+    "solution": "Official answer key (CS2020.pdf): **`5 to 5`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 19"
+  },
+  {
+    "id": "2020-cs-20",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 20,
+    "subject": "Algorithms",
+    "topic": "CS Q.20 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.20** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q30.png",
+      "alt": "GATE 2020 CS CS Question 20: Q.No. 20",
+      "caption": "GATE 2020 CS — CS Q.20 (1 mark, NAT)"
+    },
+    "answer": 1034,
+    "solution": "Official answer key (CS2020.pdf): **`1034 to 1034`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 20"
+  },
+  {
+    "id": "2020-cs-21",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 21,
+    "subject": "Algorithms",
+    "topic": "CS Q.21 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.21** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q31.png",
+      "alt": "GATE 2020 CS CS Question 21: Q.No. 21",
+      "caption": "GATE 2020 CS — CS Q.21 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 13.3,
+      "max": 13.3
+    },
+    "solution": "Official answer key (CS2020.pdf): `13.3` to `13.3` or `13.5` to `13.5`. No written step-by-step explanation is included in the uploaded PDF.",
+    "natAlternatives": [
+      {
+        "min": 13.3,
+        "max": 13.3
+      },
+      {
+        "min": 13.5,
+        "max": 13.5
+      }
+    ],
+    "searchText": "Q.No. 21"
+  },
+  {
+    "id": "2020-cs-22",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 22,
+    "subject": "Algorithms",
+    "topic": "CS Q.22 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.22** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q32.png",
+      "alt": "GATE 2020 CS CS Question 22: Q.No. 22",
+      "caption": "GATE 2020 CS — CS Q.22 (1 mark, NAT)"
+    },
+    "answer": 19,
+    "solution": "Official answer key (CS2020.pdf): **`19 to 19`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 22"
+  },
+  {
+    "id": "2020-cs-23",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 23,
+    "subject": "Algorithms",
+    "topic": "CS Q.23 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.23** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q33.png",
+      "alt": "GATE 2020 CS CS Question 23: Q.No. 23",
+      "caption": "GATE 2020 CS — CS Q.23 (1 mark, NAT)"
+    },
+    "answer": 13,
+    "solution": "Official answer key (CS2020.pdf): **`13 to 13`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 23"
+  },
+  {
+    "id": "2020-cs-24",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 24,
+    "subject": "Algorithms",
+    "topic": "CS Q.24 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.24** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q34.png",
+      "alt": "GATE 2020 CS CS Question 24: Q.No. 24",
+      "caption": "GATE 2020 CS — CS Q.24 (1 mark, NAT)"
+    },
+    "answer": 7,
+    "solution": "Official answer key (CS2020.pdf): **`7 to 7`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 24"
+  },
+  {
+    "id": "2020-cs-25",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 25,
+    "subject": "Algorithms",
+    "topic": "CS Q.25 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.25** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q35.png",
+      "alt": "GATE 2020 CS CS Question 25: Q.No. 25 Q26 - Q55 carry two marks each.",
+      "caption": "GATE 2020 CS — CS Q.25 (1 mark, NAT)"
+    },
+    "answer": 6,
+    "solution": "Official answer key (CS2020.pdf): **`6 to 6`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 25 Q26 - Q55 carry two marks each."
+  },
+  {
+    "id": "2020-cs-26",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 26,
+    "subject": "Algorithms",
+    "topic": "CS Q.26 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.26** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q36.png",
+      "alt": "GATE 2020 CS CS Question 26: Q.No. 26 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.26 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 26 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-27",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 27,
+    "subject": "Algorithms",
+    "topic": "CS Q.27 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.27** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q37.png",
+      "alt": "GATE 2020 CS CS Question 27: Q.No. 27 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.27 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 27 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-28",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 28,
+    "subject": "Algorithms",
+    "topic": "CS Q.28 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.28** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q38.png",
+      "alt": "GATE 2020 CS CS Question 28: Q.No. 28 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.28 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 28 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-29",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 29,
+    "subject": "Algorithms",
+    "topic": "CS Q.29 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.29** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q39.png",
+      "alt": "GATE 2020 CS CS Question 29: Q.No. 29 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.29 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 29 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-30",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 30,
+    "subject": "Algorithms",
+    "topic": "CS Q.30 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.30** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q40.png",
+      "alt": "GATE 2020 CS CS Question 30: Q.No. 30 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.30 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 30 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-31",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 31,
+    "subject": "Algorithms",
+    "topic": "CS Q.31 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.31** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q41.png",
+      "alt": "GATE 2020 CS CS Question 31: Q.No. 31 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.31 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2020.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 31 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-32",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 32,
+    "subject": "Algorithms",
+    "topic": "CS Q.32 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.32** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q42.png",
+      "alt": "GATE 2020 CS CS Question 32: Q.No. 32 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.32 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 32 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-33",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 33,
+    "subject": "Algorithms",
+    "topic": "CS Q.33 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.33** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q43.png",
+      "alt": "GATE 2020 CS CS Question 33: Q.No. 33 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.33 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 33 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-34",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 34,
+    "subject": "Algorithms",
+    "topic": "CS Q.34 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.34** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q44.png",
+      "alt": "GATE 2020 CS CS Question 34: Q.No. 34 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.34 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 34 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-35",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 35,
+    "subject": "Algorithms",
+    "topic": "CS Q.35 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.35** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q45.png",
+      "alt": "GATE 2020 CS CS Question 35: Q.No. 35 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.35 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 35 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-36",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 36,
+    "subject": "Algorithms",
+    "topic": "CS Q.36 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.36** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q46.png",
+      "alt": "GATE 2020 CS CS Question 36: Q.No. 36 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.36 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 36 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-37",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 37,
+    "subject": "Algorithms",
+    "topic": "CS Q.37 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.37** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q47.png",
+      "alt": "GATE 2020 CS CS Question 37: Q.No. 37 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.37 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 37 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-38",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 38,
+    "subject": "Algorithms",
+    "topic": "CS Q.38 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.38** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q48.png",
+      "alt": "GATE 2020 CS CS Question 38: Q.No. 38 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.38 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 38 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-39",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 39,
+    "subject": "Algorithms",
+    "topic": "CS Q.39 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.39** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q49.png",
+      "alt": "GATE 2020 CS CS Question 39: Q.No. 39 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.39 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2020.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 39 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-40",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 40,
+    "subject": "Algorithms",
+    "topic": "CS Q.40 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.40** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q50.png",
+      "alt": "GATE 2020 CS CS Question 40: Q.No. 40 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.40 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2020.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 40 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-41",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 41,
+    "subject": "Algorithms",
+    "topic": "CS Q.41 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.41** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q51.png",
+      "alt": "GATE 2020 CS CS Question 41: Q.No. 41 (A) (B) (C) (D)",
+      "caption": "GATE 2020 CS — CS Q.41 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2020.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.No. 41 (A) (B) (C) (D)"
+  },
+  {
+    "id": "2020-cs-42",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 42,
+    "subject": "Algorithms",
+    "topic": "CS Q.42 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.42** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q52.png",
+      "alt": "GATE 2020 CS CS Question 42: Q.No. 42",
+      "caption": "GATE 2020 CS — CS Q.42 (2 marks, NAT)"
+    },
+    "answer": 12,
+    "solution": "Official answer key (CS2020.pdf): **`12 to 12`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 42"
+  },
+  {
+    "id": "2020-cs-43",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 43,
+    "subject": "Algorithms",
+    "topic": "CS Q.43 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.43** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q53.png",
+      "alt": "GATE 2020 CS CS Question 43: Q.No. 43",
+      "caption": "GATE 2020 CS — CS Q.43 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 2.15,
+      "max": 2.18
+    },
+    "solution": "Official answer key (CS2020.pdf): **`2.15 to 2.18`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 43"
+  },
+  {
+    "id": "2020-cs-44",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 44,
+    "subject": "Algorithms",
+    "topic": "CS Q.44 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.44** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q54.png",
+      "alt": "GATE 2020 CS CS Question 44: Q.No. 44",
+      "caption": "GATE 2020 CS — CS Q.44 (2 marks, NAT)"
+    },
+    "answer": 14,
+    "solution": "Official answer key (CS2020.pdf): **`14 to 14`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 44"
+  },
+  {
+    "id": "2020-cs-45",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 45,
+    "subject": "Algorithms",
+    "topic": "CS Q.45 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.45** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q55.png",
+      "alt": "GATE 2020 CS CS Question 45: Q.No. 45",
+      "caption": "GATE 2020 CS — CS Q.45 (2 marks, NAT)"
+    },
+    "answer": 0.5,
+    "solution": "Official answer key (CS2020.pdf): **`0.5 to 0.5`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 45"
+  },
+  {
+    "id": "2020-cs-46",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 46,
+    "subject": "Algorithms",
+    "topic": "CS Q.46 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.46** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q56.png",
+      "alt": "GATE 2020 CS CS Question 46: Q.No. 46",
+      "caption": "GATE 2020 CS — CS Q.46 (2 marks, NAT)"
+    },
+    "answer": 55,
+    "solution": "Official answer key (CS2020.pdf): **`55 to 55`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 46"
+  },
+  {
+    "id": "2020-cs-47",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 47,
+    "subject": "Algorithms",
+    "topic": "CS Q.47 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.47** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q57.png",
+      "alt": "GATE 2020 CS CS Question 47: Q.No. 47",
+      "caption": "GATE 2020 CS — CS Q.47 (2 marks, NAT)"
+    },
+    "answer": 511,
+    "solution": "Official answer key (CS2020.pdf): **`511 to 511`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 47"
+  },
+  {
+    "id": "2020-cs-48",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 48,
+    "subject": "Algorithms",
+    "topic": "CS Q.48 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.48** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q58.png",
+      "alt": "GATE 2020 CS CS Question 48: Q.No. 48",
+      "caption": "GATE 2020 CS — CS Q.48 (2 marks, NAT)"
+    },
+    "answer": 81,
+    "solution": "Official answer key (CS2020.pdf): **`81 to 81`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 48"
+  },
+  {
+    "id": "2020-cs-49",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 49,
+    "subject": "Algorithms",
+    "topic": "CS Q.49 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.49** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q59.png",
+      "alt": "GATE 2020 CS CS Question 49: Q.No. 49",
+      "caption": "GATE 2020 CS — CS Q.49 (2 marks, NAT)"
+    },
+    "answer": 99,
+    "solution": "Official answer key (CS2020.pdf): **`99 to 99`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 49"
+  },
+  {
+    "id": "2020-cs-50",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 50,
+    "subject": "Algorithms",
+    "topic": "CS Q.50 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.50** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q60.png",
+      "alt": "GATE 2020 CS CS Question 50: Q.No. 50",
+      "caption": "GATE 2020 CS — CS Q.50 (2 marks, NAT)"
+    },
+    "answer": 5.25,
+    "solution": "Official answer key (CS2020.pdf): **`5.25 to 5.25`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 50"
+  },
+  {
+    "id": "2020-cs-51",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 51,
+    "subject": "Algorithms",
+    "topic": "CS Q.51 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.51** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q61.png",
+      "alt": "GATE 2020 CS CS Question 51: Q.No. 51",
+      "caption": "GATE 2020 CS — CS Q.51 (2 marks, NAT)"
+    },
+    "answer": 6,
+    "solution": "Official answer key (CS2020.pdf): **`6 to 6`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 51"
+  },
+  {
+    "id": "2020-cs-52",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 52,
+    "subject": "Algorithms",
+    "topic": "CS Q.52 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.52** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q62.png",
+      "alt": "GATE 2020 CS CS Question 52: Q.No. 52",
+      "caption": "GATE 2020 CS — CS Q.52 (2 marks, NAT)"
+    },
+    "answer": 7,
+    "solution": "Official answer key (CS2020.pdf): **`7 to 7`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 52"
+  },
+  {
+    "id": "2020-cs-53",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 53,
+    "subject": "Algorithms",
+    "topic": "CS Q.53 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.53** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q63.png",
+      "alt": "GATE 2020 CS CS Question 53: Q.No. 53",
+      "caption": "GATE 2020 CS — CS Q.53 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 154.5,
+      "max": 155.5
+    },
+    "solution": "Official answer key (CS2020.pdf): **`154.5 to 155.5`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 53"
+  },
+  {
+    "id": "2020-cs-54",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 54,
+    "subject": "Algorithms",
+    "topic": "CS Q.54 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.54** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q64.png",
+      "alt": "GATE 2020 CS CS Question 54: Q.No. 54",
+      "caption": "GATE 2020 CS — CS Q.54 (2 marks, NAT)"
+    },
+    "answer": 4,
+    "solution": "Official answer key (CS2020.pdf): **`4 to 4`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 54"
+  },
+  {
+    "id": "2020-cs-55",
+    "year": 2020,
+    "paperLabel": "GATE 2020 CS",
+    "section": "CS",
+    "questionNumber": 55,
+    "subject": "Algorithms",
+    "topic": "CS Q.55 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2020.pdf",
+    "question": "**GATE 2020 CS · CS Q.55** *(cropped directly from `CS2020.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2020/q65.png",
+      "alt": "GATE 2020 CS CS Question 55: Q.No. 55 Copyright : GATE 2020, IIT Delhi",
+      "caption": "GATE 2020 CS — CS Q.55 (2 marks, NAT)"
+    },
+    "answer": 44,
+    "solution": "Official answer key (CS2020.pdf): **`44 to 44`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.No. 55 Copyright : GATE 2020, IIT Delhi"
+  }
+]

@@ -1,0 +1,1763 @@
+[
+  {
+    "id": "2012-cs-01",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 1,
+    "subject": "Algorithms",
+    "topic": "CS Q.1 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.1** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q01.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 1: Q.1 C onsider the following logical inferences. I : If it rains then the cricket match will not be played. 1 The cricket match was played. I",
+      "caption": "GATE 2012 CS (Code A) — CS Q.1 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.1 C onsider the following logical inferences. I : If it rains then the cricket match will not be played. 1 The cricket match was played. Inference: There was no rain. I : If it rains then the cricket match will not be "
+  },
+  {
+    "id": "2012-cs-02",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 2,
+    "subject": "DBMS",
+    "topic": "CS Q.2 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.2** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q02.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 2: Q.2 W hich of the following is TRUE? (A) Every relation in 3NF is also in BCNF (B) A relation R is in 3NF if every non-prime attribute of R ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.2 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.2 W hich of the following is TRUE? (A) Every relation in 3NF is also in BCNF (B) A relation R is in 3NF if every non-prime attribute of R is fully functionally dependent on every key of R (C) Every relation in BCNF is "
+  },
+  {
+    "id": "2012-cs-03",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 3,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.3 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.3** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q03.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 3: Q.3 W hat will be the output of the following C program segment? char inChar = ‘A’ ; switch ( inChar ) { case ‘A’ : printf (“Choice A\\ n”) ;",
+      "caption": "GATE 2012 CS (Code A) — CS Q.3 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **Marks to All (MTA)** — full 1 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.3 W hat will be the output of the following C program segment? char inChar = ‘A’ ; switch ( inChar ) { case ‘A’ : printf (“Choice A\\ n”) ; case ‘B’ : case ‘C’ : printf (“Choice B”) ; case ‘D’ : case ‘E’ : default : pri"
+  },
+  {
+    "id": "2012-cs-04",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 4,
+    "subject": "Algorithms",
+    "topic": "CS Q.4 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.4** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q04.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 4: Q.4 A ssuming P ≠ NP, which of the following is TRUE? (A) NP-complete = NP (B) NP-complete ∩ P =  (C) NP-hard = NP (D) P = NP-complete",
+      "caption": "GATE 2012 CS (Code A) — CS Q.4 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.4 A ssuming P ≠ NP, which of the following is TRUE? (A) NP-complete = NP (B) NP-complete ∩ P =  (C) NP-hard = NP (D) P = NP-complete"
+  },
+  {
+    "id": "2012-cs-05",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 5,
+    "subject": "Algorithms",
+    "topic": "CS Q.5 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.5** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q05.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 5: Q.5 T he worst case running time to search for an element in a balanced binary search tree with n2n elements is (A) Θ (n log n) (B) Θ (n2n) ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.5 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.5 T he worst case running time to search for an element in a balanced binary search tree with n2n elements is (A) Θ (n log n) (B) Θ (n2n) (C) Θ (n) (D) Θ (log n) CS-A 2/20 2012 COMPUTER SCIENCE & INFORMATION TECH. – CS"
+  },
+  {
+    "id": "2012-cs-06",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 6,
+    "subject": "Digital Logic",
+    "topic": "CS Q.6 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.6** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q06.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 6: Q.6 T he truth table X Y f (X, Y) 0 0 0 0 1 0 1 0 1 1 1 1 represents the Boolean function (A) X (B) X + Y (C) X  Y (D) Y",
+      "caption": "GATE 2012 CS (Code A) — CS Q.6 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 T he truth table X Y f (X, Y) 0 0 0 0 1 0 1 0 1 1 1 1 represents the Boolean function (A) X (B) X + Y (C) X  Y (D) Y"
+  },
+  {
+    "id": "2012-cs-07",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 7,
+    "subject": "Algorithms",
+    "topic": "CS Q.7 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.7** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q07.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 7: Q.7 T he decimal value 0.5 in IEEE single precision floating point representation has (A) fraction bits of 000…000 and exponent value of 0 (",
+      "caption": "GATE 2012 CS (Code A) — CS Q.7 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.7 T he decimal value 0.5 in IEEE single precision floating point representation has (A) fraction bits of 000…000 and exponent value of 0 (B) fraction bits of 000…000 and exponent value of −1 (C) fraction bits of 100…00"
+  },
+  {
+    "id": "2012-cs-08",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 8,
+    "subject": "Operating Systems",
+    "topic": "CS Q.8 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.8** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q08.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 8: Q.8 A process executes the code fork(); fork(); fork(); The total number of child processes created is (A) 3 (B) 4 (C) 7 (D) 8",
+      "caption": "GATE 2012 CS (Code A) — CS Q.8 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.8 A process executes the code fork(); fork(); fork(); The total number of child processes created is (A) 3 (B) 4 (C) 7 (D) 8"
+  },
+  {
+    "id": "2012-cs-09",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 9,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.9 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.9** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q09.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 9: Q.9 C onsider the function f(x) = sin(x) in the interval x  [π/4, 7π/4]. The number and location(s) of the local minima of this function ar",
+      "caption": "GATE 2012 CS (Code A) — CS Q.9 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.9 C onsider the function f(x) = sin(x) in the interval x  [π/4, 7π/4]. The number and location(s) of the local minima of this function are (A) One, at π/2 (B) One, at 3π/2 (C) Two, at π/2 and 3π/2 (D) Two, at π/4 and "
+  },
+  {
+    "id": "2012-cs-10",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 10,
+    "subject": "Computer Networks",
+    "topic": "CS Q.10 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.10** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q10.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 10: Q.10 T he protocol data unit (PDU) for the application layer in the Internet stack is (A) Segment (B) Datagram (C) Message (D) Frame",
+      "caption": "GATE 2012 CS (Code A) — CS Q.10 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.10 T he protocol data unit (PDU) for the application layer in the Internet stack is (A) Segment (B) Datagram (C) Message (D) Frame"
+  },
+  {
+    "id": "2012-cs-11",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 11,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.11 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.11** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q11.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 11: Q.11 L et A be the 2 × 2 matrix with elements a = a = a = +1 and a = −1. Then the eigenvalues of 11 12 21 22 the matrix A19 are (A) 1024 and",
+      "caption": "GATE 2012 CS (Code A) — CS Q.11 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.11 L et A be the 2 × 2 matrix with elements a = a = a = +1 and a = −1. Then the eigenvalues of 11 12 21 22 the matrix A19 are (A) 1024 and −1024 (B) 1024√2 and −1024√2 (C) 4√2 and −4√2 (D) 512√2 and −512√2"
+  },
+  {
+    "id": "2012-cs-12",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 12,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.12 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.12** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q12.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 12: Q.12 W hat is the complement of the language accepted by the NFA shown below? Assume  = {a} and  is the empty string. a   (A)  (B) {} ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.12 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.12 W hat is the complement of the language accepted by the NFA shown below? Assume  = {a} and  is the empty string. a   (A)  (B) {} (C) a* (D) {a , } CS-A 3/20 2012 COMPUTER SCIENCE & INFORMATION TECH. – CS"
+  },
+  {
+    "id": "2012-cs-13",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 13,
+    "subject": "Algorithms",
+    "topic": "CS Q.13 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.13** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q13.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 13: Q.13 W hat is the correct translation of the following statement into mathematical logic? “Some real numbers are rational” (A) x (real(x) ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.13 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.13 W hat is the correct translation of the following statement into mathematical logic? “Some real numbers are rational” (A) x (real(x)  rational(x)) (B) x (real(x)  rational(x)) (C) x (real(x)  rational(x)) (D) "
+  },
+  {
+    "id": "2012-cs-14",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 14,
+    "subject": "DBMS",
+    "topic": "CS Q.14 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.14** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q14.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 14: Q.14 G iven the basic ER and relational models, which of the following is INCORRECT? (A) An attribute of an entity can have more than one va",
+      "caption": "GATE 2012 CS (Code A) — CS Q.14 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.14 G iven the basic ER and relational models, which of the following is INCORRECT? (A) An attribute of an entity can have more than one value (B) An attribute of an entity can be composite (C) In a row of a relational "
+  },
+  {
+    "id": "2012-cs-15",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 15,
+    "subject": "DBMS",
+    "topic": "CS Q.15 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.15** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q15.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 15: Q.15 W hich of the following statements are TRUE about an SQL query? P : An SQL query can contain a HAVING clause even if it does not have a",
+      "caption": "GATE 2012 CS (Code A) — CS Q.15 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.15 W hich of the following statements are TRUE about an SQL query? P : An SQL query can contain a HAVING clause even if it does not have a GROUP BY clause Q : An SQL query can contain a HAVING clause only if it has a G"
+  },
+  {
+    "id": "2012-cs-16",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 16,
+    "subject": "DBMS",
+    "topic": "CS Q.16 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.16** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q16.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 16: Q.16 T he recurrence relation capturing the optimal execution time of the Towers of Hanoi problem with n discs is (A) T(n) = 2T(n − 2) + 2 (",
+      "caption": "GATE 2012 CS (Code A) — CS Q.16 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.16 T he recurrence relation capturing the optimal execution time of the Towers of Hanoi problem with n discs is (A) T(n) = 2T(n − 2) + 2 (B) T(n) = 2T(n − 1) + n (C) T(n) = 2T(n/2) + 1 (D) T(n) = 2T(n − 1) + 1"
+  },
+  {
+    "id": "2012-cs-17",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 17,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.17 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.17** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q17.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 17: Q.17 L et G be a simple undirected planar graph on 10 vertices with 15 edges. If G is a connected graph, then the number of bounded faces in",
+      "caption": "GATE 2012 CS (Code A) — CS Q.17 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.17 L et G be a simple undirected planar graph on 10 vertices with 15 edges. If G is a connected graph, then the number of bounded faces in any embedding of G on the plane is equal to (A) 3 (B) 4 (C) 5 (D) 6"
+  },
+  {
+    "id": "2012-cs-18",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 18,
+    "subject": "Algorithms",
+    "topic": "CS Q.18 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.18** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q18.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 18: Q.18 L et W(n) and A(n) denote respectively, the worst case and average case running time of an algorithm executed on an input of size n. Wh",
+      "caption": "GATE 2012 CS (Code A) — CS Q.18 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.18 L et W(n) and A(n) denote respectively, the worst case and average case running time of an algorithm executed on an input of size n. Which of the following is ALWAYS TRUE? (A) A(n) = Ω (W(n)) (B) A(n) = Θ (W(n)) (C)"
+  },
+  {
+    "id": "2012-cs-19",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 19,
+    "subject": "Algorithms",
+    "topic": "CS Q.19 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.19** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q19.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 19: Q.19 T he amount of ROM needed to implement a 4 bit multiplier is (A) 64 bits (B) 128 bits (C) 1 Kbits (D) 2 Kbits",
+      "caption": "GATE 2012 CS (Code A) — CS Q.19 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.19 T he amount of ROM needed to implement a 4 bit multiplier is (A) 64 bits (B) 128 bits (C) 1 Kbits (D) 2 Kbits"
+  },
+  {
+    "id": "2012-cs-20",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 20,
+    "subject": "Compiler Design",
+    "topic": "CS Q.20 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.20** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q20.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 20: Q.20 R egister renaming is done in pipelined processors (A) as an alternative to register allocation at compile time (B) for efficient acces",
+      "caption": "GATE 2012 CS (Code A) — CS Q.20 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.20 R egister renaming is done in pipelined processors (A) as an alternative to register allocation at compile time (B) for efficient access to function parameters and local variables (C) to handle certain kinds of haza"
+  },
+  {
+    "id": "2012-cs-21",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 21,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.21 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.21** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q21.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 21: Q.21 C onsider a random variable X that takes values +1 and −1 with probability 0.5 each. The values of the cumulative distribution function",
+      "caption": "GATE 2012 CS (Code A) — CS Q.21 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.21 C onsider a random variable X that takes values +1 and −1 with probability 0.5 each. The values of the cumulative distribution function F(x) at x = −1 and +1 are (A) 0 and 0.5 (B) 0 and 1 (C) 0.5 and 1 (D) 0.25 and "
+  },
+  {
+    "id": "2012-cs-22",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 22,
+    "subject": "Computer Networks",
+    "topic": "CS Q.22 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.22** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q22.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 22: Q.22 W hich of the following transport layer protocols is used to support electronic mail? (A) SMTP (B) IP (C) TCP (D) UDP",
+      "caption": "GATE 2012 CS (Code A) — CS Q.22 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.22 W hich of the following transport layer protocols is used to support electronic mail? (A) SMTP (B) IP (C) TCP (D) UDP"
+  },
+  {
+    "id": "2012-cs-23",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 23,
+    "subject": "Computer Networks",
+    "topic": "CS Q.23 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.23** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q23.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 23: Q.23 I n the IPv4 addressing format, the number of networks allowed under Class C addresses is (A) 214 (B) 27 (C) 221 (D) 224",
+      "caption": "GATE 2012 CS (Code A) — CS Q.23 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.23 I n the IPv4 addressing format, the number of networks allowed under Class C addresses is (A) 214 (B) 27 (C) 221 (D) 224"
+  },
+  {
+    "id": "2012-cs-24",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 24,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.24 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.24** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q24.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 24: Q.24 W hich of the following problems are decidable? 1) Does a given program ever produce an output? 2) If L is a context-free language, the",
+      "caption": "GATE 2012 CS (Code A) — CS Q.24 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.24 W hich of the following problems are decidable? 1) Does a given program ever produce an output? 2) If L is a context-free language, then, is L also context-free? 3) If L is a regular language, then, is L also regula"
+  },
+  {
+    "id": "2012-cs-25",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 25,
+    "subject": "Algorithms",
+    "topic": "CS Q.25 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.25** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q25.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 25: Q.25 G iven the language L = {ab, aa, baa}, which of the following strings are in L*? 1) abaabaaabaa 2) aaaabaaaa 3) baaaaabaaaab 4) baaaaab",
+      "caption": "GATE 2012 CS (Code A) — CS Q.25 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.25 G iven the language L = {ab, aa, baa}, which of the following strings are in L*? 1) abaabaaabaa 2) aaaabaaaa 3) baaaaabaaaab 4) baaaaabaa (A) 1, 2 and 3 (B) 2, 3 and 4 (C) 1, 2 and 4 (D) 1, 3 and 4 CS-A 5/20 2012 CO"
+  },
+  {
+    "id": "2012-cs-26",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 26,
+    "subject": "Algorithms",
+    "topic": "CS Q.26 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.26** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q26.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 26: Q.26 W hich of the following graphs is isomorphic to (A) (B) (C) (D)",
+      "caption": "GATE 2012 CS (Code A) — CS Q.26 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.26 W hich of the following graphs is isomorphic to (A) (B) (C) (D)"
+  },
+  {
+    "id": "2012-cs-27",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 27,
+    "subject": "DBMS",
+    "topic": "CS Q.27 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.27** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q27.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 27: Q.27 C onsider the following transactions with data items P and Q initialized to zero: T :read (P); 1 read (Q); if P = 0 then Q := Q + 1 ; w",
+      "caption": "GATE 2012 CS (Code A) — CS Q.27 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.27 C onsider the following transactions with data items P and Q initialized to zero: T :read (P); 1 read (Q); if P = 0 then Q := Q + 1 ; write (Q). T : read (Q); 2 read (P); if Q = 0 then P := P + 1 ; write (P). Any no"
+  },
+  {
+    "id": "2012-cs-28",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 28,
+    "subject": "Algorithms",
+    "topic": "CS Q.28 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.28** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q28.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 28: Q.28 T he bisection method is applied to compute a zero of the function f(x) = x4 – x3 – x2 – 4 in the interval [1,9]. The method converges ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.28 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.28 T he bisection method is applied to compute a zero of the function f(x) = x4 – x3 – x2 – 4 in the interval [1,9]. The method converges to a solution after ––––– iterations. (A) 1 (B) 3 (C) 5 (D) 7"
+  },
+  {
+    "id": "2012-cs-29",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 29,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.29 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.29** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q29.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 29: Q.29 L et G be a weighted graph with edge weights greater than one and G be the graph constructed by squaring the weights of edges in G. Le",
+      "caption": "GATE 2012 CS (Code A) — CS Q.29 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **Marks to All (MTA)** — full 2 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.29 L et G be a weighted graph with edge weights greater than one and G be the graph constructed by squaring the weights of edges in G. Let T and T be the minimum spanning trees of G and G, respectively, with total w"
+  },
+  {
+    "id": "2012-cs-30",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 30,
+    "subject": "Digital Logic",
+    "topic": "CS Q.30 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.30** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q30.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 30: Q.30 W hat is the minimal form of the Karnaugh map shown below? Assume that X denotes a don’t care term. ab cd 00 01 11 10 00 1 X X 1 01 X 1",
+      "caption": "GATE 2012 CS (Code A) — CS Q.30 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.30 W hat is the minimal form of the Karnaugh map shown below? Assume that X denotes a don’t care term. ab cd 00 01 11 10 00 1 X X 1 01 X 1 11 10 1 X (A) bd (B) bdbc (C) bdabcd (D) bdbccd"
+  },
+  {
+    "id": "2012-cs-31",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 31,
+    "subject": "Operating Systems",
+    "topic": "CS Q.31 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.31** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q31.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 31: Q.31 C onsider the 3 processes, P1, P2 and P3 shown in the table. Process Arrival Time Units time Required P1 0 5 P2 1 7 P3 3 4 The completi",
+      "caption": "GATE 2012 CS (Code A) — CS Q.31 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.31 C onsider the 3 processes, P1, P2 and P3 shown in the table. Process Arrival Time Units time Required P1 0 5 P2 1 7 P3 3 4 The completion order of the 3 processes under the policies FCFS and RR2 (round robin schedul"
+  },
+  {
+    "id": "2012-cs-32",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 32,
+    "subject": "Operating Systems",
+    "topic": "CS Q.32 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.32** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q32.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 32: Q.32 F etch_And_Add(X,i) is an atomic Read-Modify-Write instruction that reads the value of memory location X, increments it by the value i,",
+      "caption": "GATE 2012 CS (Code A) — CS Q.32 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.32 F etch_And_Add(X,i) is an atomic Read-Modify-Write instruction that reads the value of memory location X, increments it by the value i, and returns the old value of X. It is used in the pseudocode shown below to imp"
+  },
+  {
+    "id": "2012-cs-33",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 33,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.33 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.33** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q33.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 33: Q.33 S uppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a second time. What is the proba",
+      "caption": "GATE 2012 CS (Code A) — CS Q.33 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.33 S uppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a second time. What is the probability that the sum total of values that turn up is at least 6? (A) 10/21 (B) 5/"
+  },
+  {
+    "id": "2012-cs-34",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 34,
+    "subject": "Computer Networks",
+    "topic": "CS Q.34 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.34** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q34.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 34: Q.34 A n Internet Service Provider (ISP) has the following chunk of CIDR-based IP addresses available with it: 245.248.128.0/20. The ISP wan",
+      "caption": "GATE 2012 CS (Code A) — CS Q.34 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.34 A n Internet Service Provider (ISP) has the following chunk of CIDR-based IP addresses available with it: 245.248.128.0/20. The ISP wants to give half of this chunk of addresses to Organization A, and a quarter to O"
+  },
+  {
+    "id": "2012-cs-35",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 35,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.35 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.35** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q35.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 35: Q.35 S uppose a circular queue of capacity (n −1) elements is implemented with an array of n elements. Assume that the insertion and deletio",
+      "caption": "GATE 2012 CS (Code A) — CS Q.35 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.35 S uppose a circular queue of capacity (n −1) elements is implemented with an array of n elements. Assume that the insertion and deletion operations are carried out using REAR and FRONT as array index variables, resp"
+  },
+  {
+    "id": "2012-cs-36",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 36,
+    "subject": "Compiler Design",
+    "topic": "CS Q.36 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.36** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q36.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 36: Q.36 C onsider the program given below, in a block-structured pseudo-language with lexical scoping and nesting of procedures permitted. Prog",
+      "caption": "GATE 2012 CS (Code A) — CS Q.36 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.36 C onsider the program given below, in a block-structured pseudo-language with lexical scoping and nesting of procedures permitted. Program main; Var ... Procedure A1; Var ... Call A2; End A1 Procedure A2; Var ... Pr"
+  },
+  {
+    "id": "2012-cs-37",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 37,
+    "subject": "Algorithms",
+    "topic": "CS Q.37 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.37** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q37.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 37: Q.37 H ow many onto (or surjective) functions are there from an n-element (n  2) set to a 2-element set? (A) 2n (B) 2n − 1 (C) 2n − 2 (D) 2",
+      "caption": "GATE 2012 CS (Code A) — CS Q.37 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.37 H ow many onto (or surjective) functions are there from an n-element (n  2) set to a 2-element set? (A) 2n (B) 2n − 1 (C) 2n − 2 (D) 2(2n – 2)"
+  },
+  {
+    "id": "2012-cs-38",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 38,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.38 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.38** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q38.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 38: Q.38 L et G be a complete undirected graph on 6 vertices. If vertices of G are labeled, then the number of distinct cycles of length 4 in G ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.38 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **Marks to All (MTA)** — full 2 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.38 L et G be a complete undirected graph on 6 vertices. If vertices of G are labeled, then the number of distinct cycles of length 4 in G is equal to (A) 15 (B) 30 (C) 90 (D) 360"
+  },
+  {
+    "id": "2012-cs-39",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 39,
+    "subject": "Algorithms",
+    "topic": "CS Q.39 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.39** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q39.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 39: Q.39 A list of n strings, each of length n, is sorted into lexicographic order using the merge-sort algorithm. The worst case running time o",
+      "caption": "GATE 2012 CS (Code A) — CS Q.39 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **Marks to All (MTA)** — full 2 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.39 A list of n strings, each of length n, is sorted into lexicographic order using the merge-sort algorithm. The worst case running time of this computation is (A) O (n log n) (B) O (n2 log n) (C) O (n2 + log n) (D) O "
+  },
+  {
+    "id": "2012-cs-40",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 40,
+    "subject": "Algorithms",
+    "topic": "CS Q.40 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.40** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q40.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 40: Q.40 C onsider the directed graph shown in the figure below. There are multiple shortest paths between vertices S and T. Which one will be r",
+      "caption": "GATE 2012 CS (Code A) — CS Q.40 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.40 C onsider the directed graph shown in the figure below. There are multiple shortest paths between vertices S and T. Which one will be reported by Dijkstra’s shortest path algorithm? Assume that, in any iteration, th"
+  },
+  {
+    "id": "2012-cs-41",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 41,
+    "subject": "Operating Systems",
+    "topic": "CS Q.41 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.41** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q41.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 41: Q.41 A file system with 300 GByte disk uses a file descriptor with 8 direct block addresses, 1 indirect block address and 1 doubly indirect ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.41 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.41 A file system with 300 GByte disk uses a file descriptor with 8 direct block addresses, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each dis"
+  },
+  {
+    "id": "2012-cs-42",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 42,
+    "subject": "Operating Systems",
+    "topic": "CS Q.42 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.42** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q42.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 42: Q.42 C onsider the virtual page reference string 1, 2, 3, 2, 4, 1, 3, 2, 4, 1 on a demand paged virtual memory system running on a computer ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.42 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.42 C onsider the virtual page reference string 1, 2, 3, 2, 4, 1, 3, 2, 4, 1 on a demand paged virtual memory system running on a computer system that has main memory size of 3 page frames which are initially empty. Let"
+  },
+  {
+    "id": "2012-cs-43",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 43,
+    "subject": "DBMS",
+    "topic": "CS Q.43 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.43** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q43.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 43: Q.43 S uppose R (A, B) and R (C, D) are two relation schemas. Let r and r be the corresponding 1 2 1 2 relation instances. B is a foreign ke",
+      "caption": "GATE 2012 CS (Code A) — CS Q.43 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.43 S uppose R (A, B) and R (C, D) are two relation schemas. Let r and r be the corresponding 1 2 1 2 relation instances. B is a foreign key that refers to C in R . If data in r and r satisfy referential 2 1 2 integrity"
+  },
+  {
+    "id": "2012-cs-44",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 44,
+    "subject": "Computer Networks",
+    "topic": "CS Q.44 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.44** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q44.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 44: Q.44 C onsider a source computer (S) transmitting a file of size 106 bits to a destination computer (D) over a network of two routers (R and",
+      "caption": "GATE 2012 CS (Code A) — CS Q.44 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.44 C onsider a source computer (S) transmitting a file of size 106 bits to a destination computer (D) over a network of two routers (R and R ) and three links (L , L , and L ). L connects S to R ; L 1 2 1 2 3 1 1 2 con"
+  },
+  {
+    "id": "2012-cs-45",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 45,
+    "subject": "Computer Networks",
+    "topic": "CS Q.45 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.45** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q45.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 45: Q.45 C onsider an instance of TCP’s Additive Increase Multiplicative Decrease (AIMD) algorithm where the window size at the start of the slo",
+      "caption": "GATE 2012 CS (Code A) — CS Q.45 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **Marks to All (MTA)** — full 2 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.45 C onsider an instance of TCP’s Additive Increase Multiplicative Decrease (AIMD) algorithm where the window size at the start of the slow start phase is 2 MSS and the threshold at the start of the first transmission "
+  },
+  {
+    "id": "2012-cs-46",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 46,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.46 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.46** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q46.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 46: Q.46 Consider the set of strings on {0,1} in which, every substring of 3 symbols has at most two zeros. For example, 001110 and 011001 are i",
+      "caption": "GATE 2012 CS (Code A) — CS Q.46 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.46 Consider the set of strings on {0,1} in which, every substring of 3 symbols has at most two zeros. For example, 001110 and 011001 are in the language, but 100010 is not. All strings of length less than 3 are also in"
+  },
+  {
+    "id": "2012-cs-47",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 47,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.47 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.47** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q47.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 47: Q.47 T he height of a tree is defined as the number of edges on the longest path in the tree. The function shown in the pseudocode below is ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.47 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.47 T he height of a tree is defined as the number of edges on the longest path in the tree. The function shown in the pseudocode below is invoked as height(root) to compute the height of a binary tree rooted at the tre"
+  },
+  {
+    "id": "2012-cs-48",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 48,
+    "subject": "Algorithms",
+    "topic": "CS Q.48 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.48** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q48.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 48: Q.48 What output will be generated by the given code segment? (A) (B) (C) (D) 3 1 4 2 4 2 3 1 4 1 6 1 6 2 5 2 4 2 6 1 2 0 5 2",
+      "caption": "GATE 2012 CS (Code A) — CS Q.48 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.48 What output will be generated by the given code segment? (A) (B) (C) (D) 3 1 4 2 4 2 3 1 4 1 6 1 6 2 5 2 4 2 6 1 2 0 5 2"
+  },
+  {
+    "id": "2012-cs-49",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 49,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.49 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.49** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q49.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 49: Q.49 What output will be generated by the given code segment if: Line 1 is replaced by auto int a = 1; Line 2 is replaced by register int a ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.49 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.49 What output will be generated by the given code segment if: Line 1 is replaced by auto int a = 1; Line 2 is replaced by register int a = 2; (A) (B) (C) (D) 3 1 4 2 4 2 4 2 4 1 6 1 6 2 4 2 4 2 6 1 2 0 2 0 CS-A 13/20 "
+  },
+  {
+    "id": "2012-cs-50",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 50,
+    "subject": "DBMS",
+    "topic": "CS Q.50 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.50** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q50.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 50: Q.50 H ow many tuples does the result of the following relational algebra expression contain? Assume that the schema of A∪B is the same as t",
+      "caption": "GATE 2012 CS (Code A) — CS Q.50 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.50 H ow many tuples does the result of the following relational algebra expression contain? Assume that the schema of A∪B is the same as that of A. (A∪B) ⋈ C A.Id > 40  C.Id < 15 (A) 7 (B) 4 (C) 5 (D) 9"
+  },
+  {
+    "id": "2012-cs-51",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 51,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.51 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.51** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q51.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 51: Q.51 H ow many tuples does the result of the following SQL query contain? SELECT A.Id FROM A WHERE A.Age > ALL (SELECT B.Age FROM B WHERE B.",
+      "caption": "GATE 2012 CS (Code A) — CS Q.51 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.51 H ow many tuples does the result of the following SQL query contain? SELECT A.Id FROM A WHERE A.Age > ALL (SELECT B.Age FROM B WHERE B.Name = ‘Arun’) (A) 4 (B) 3 (C) 0 (D) 1 CS-A 14/20 2012 COMPUTER SCIENCE & INFORM"
+  },
+  {
+    "id": "2012-cs-52",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 52,
+    "subject": "Compiler Design",
+    "topic": "CS Q.52 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.52** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q52.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 52: Q.52 T he FIRST and FOLLOW sets for the non-terminals A and B are (A) FIRST(A) = {a, b, } = FIRST(B) (B) FIRST(A) = {a, b, $} FOLLOW(A) = {",
+      "caption": "GATE 2012 CS (Code A) — CS Q.52 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.52 T he FIRST and FOLLOW sets for the non-terminals A and B are (A) FIRST(A) = {a, b, } = FIRST(B) (B) FIRST(A) = {a, b, $} FOLLOW(A) = {a, b} FIRST(B) = {a, b, } FOLLOW(B) = {a, b, $} FOLLOW(A) = {a, b} FOLLOW(B) = "
+  },
+  {
+    "id": "2012-cs-53",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 53,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.53 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.53** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q53.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 53: Q.53 T he appropriate entries for E1, E2, and E3 are (A) E1: S  aAbB, A  S (B) E1: S  aAbB, S   E2: S  bAaB, B  S E2: S  bAaB, S  ",
+      "caption": "GATE 2012 CS (Code A) — CS Q.53 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.53 T he appropriate entries for E1, E2, and E3 are (A) E1: S  aAbB, A  S (B) E1: S  aAbB, S   E2: S  bAaB, B  S E2: S  bAaB, S   E3: B  S E3: S   (C) E1: S  aAbB, S   (D) E1: A  S, S   E2: S  bAaB, "
+  },
+  {
+    "id": "2012-cs-54",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 54,
+    "subject": "Algorithms",
+    "topic": "CS Q.54 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.54** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q54.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 54: Q.54 T he number of bits in the tag field of an address is (A) 11 (B) 14 (C) 16 (D) 27",
+      "caption": "GATE 2012 CS (Code A) — CS Q.54 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.54 T he number of bits in the tag field of an address is (A) 11 (B) 14 (C) 16 (D) 27"
+  },
+  {
+    "id": "2012-cs-55",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "CS",
+    "questionNumber": 55,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.55 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · CS Q.55** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q55.png",
+      "alt": "GATE 2012 CS (Code A) CS Question 55: Q.55 T he size of the cache tag directory is (A) 160 Kbits (B) 136 Kbits (C) 40 Kbits (D) 32 Kbits CS-A 15/20",
+      "caption": "GATE 2012 CS (Code A) — CS Q.55 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.55 T he size of the cache tag directory is (A) 160 Kbits (B) 136 Kbits (C) 40 Kbits (D) 32 Kbits CS-A 15/20"
+  },
+  {
+    "id": "2012-ga-56",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 56,
+    "subject": "General Aptitude",
+    "topic": "GA Q.56",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.56** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q56.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 56: Q.56 T he cost function for a product in a firm is given by 5q2, where q is the amount of production. The firm can sell the product at a mar",
+      "caption": "GATE 2012 CS (Code A) — GA Q.56 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.56 T he cost function for a product in a firm is given by 5q2, where q is the amount of production. The firm can sell the product at a market price of 50 per unit. The number of units to be produced by the firm such th"
+  },
+  {
+    "id": "2012-ga-57",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 57,
+    "subject": "General Aptitude",
+    "topic": "GA Q.57",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.57** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q57.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 57: Q.57 C hoose the most appropriate alternative from the options given below to complete the following sentence: Despite several ––––––––– the",
+      "caption": "GATE 2012 CS (Code A) — GA Q.57 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.57 C hoose the most appropriate alternative from the options given below to complete the following sentence: Despite several ––––––––– the mission succeeded in its attempt to resolve the conflict. (A) attempts (B) setb"
+  },
+  {
+    "id": "2012-ga-58",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 58,
+    "subject": "General Aptitude",
+    "topic": "GA Q.58",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.58** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q58.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 58: Q.58 W hich one of the following options is the closest in meaning to the word given below? Mitigate (A) Diminish (B) Divulge (C) Dedicate (",
+      "caption": "GATE 2012 CS (Code A) — GA Q.58 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.58 W hich one of the following options is the closest in meaning to the word given below? Mitigate (A) Diminish (B) Divulge (C) Dedicate (D) Denote"
+  },
+  {
+    "id": "2012-ga-59",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 59,
+    "subject": "General Aptitude",
+    "topic": "GA Q.59",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.59** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q59.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 59: Q.59 C hoose the grammatically INCORRECT sentence: (A) They gave us the money back less the service charges of Three Hundred rupees. (B) Thi",
+      "caption": "GATE 2012 CS (Code A) — GA Q.59 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.59 C hoose the grammatically INCORRECT sentence: (A) They gave us the money back less the service charges of Three Hundred rupees. (B) This country’s expenditure is not less than that of Bangladesh. (C) The committee i"
+  },
+  {
+    "id": "2012-ga-60",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 60,
+    "subject": "General Aptitude",
+    "topic": "GA Q.60",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.60** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q60.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 60: Q.60 C hoose the most appropriate alternative from the options given below to complete the following sentence: Suresh’s dog is the one –––––",
+      "caption": "GATE 2012 CS (Code A) — GA Q.60 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **Marks to All (MTA)** — full 1 mark(s) awarded regardless of response.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mta": true,
+    "searchText": "Q.60 C hoose the most appropriate alternative from the options given below to complete the following sentence: Suresh’s dog is the one ––––––––– was hurt in the stampede. (A) that (B) which (C) who (D) whom Q. 61 - Q. 65"
+  },
+  {
+    "id": "2012-ga-61",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 61,
+    "subject": "General Aptitude",
+    "topic": "GA Q.61",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.61** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q61.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 61: Q.61 W anted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic d",
+      "caption": "GATE 2012 CS (Code A) — GA Q.61 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2012.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.61 W anted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Satu"
+  },
+  {
+    "id": "2012-ga-62",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 62,
+    "subject": "General Aptitude",
+    "topic": "GA Q.62",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.62** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q62.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 62: Q.62 A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch f",
+      "caption": "GATE 2012 CS (Code A) — GA Q.62 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.62 A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation y = 2x – 0.1x2 where y is the height of the arch in meters. "
+  },
+  {
+    "id": "2012-ga-63",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 63,
+    "subject": "General Aptitude",
+    "topic": "GA Q.63",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.63** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q63.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 63: Q.63 A n automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absor",
+      "caption": "GATE 2012 CS (Code A) — GA Q.63 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2012.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.63 A n automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absorbers. All shock absorbers are subjected to a quality test. The ones that pass th"
+  },
+  {
+    "id": "2012-ga-64",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 64,
+    "subject": "General Aptitude",
+    "topic": "GA Q.64",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.64** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q64.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 64: Q.64 W hich of the following assertions are CORRECT? P: Adding 7 to each entry in a list adds 7 to the mean of the list Q: Adding 7 to each ",
+      "caption": "GATE 2012 CS (Code A) — GA Q.64 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2012.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.64 W hich of the following assertions are CORRECT? P: Adding 7 to each entry in a list adds 7 to the mean of the list Q: Adding 7 to each entry in a list adds 7 to the standard deviation of the list R: Doubling each en"
+  },
+  {
+    "id": "2012-ga-65",
+    "year": 2012,
+    "paperLabel": "GATE 2012 CS (Code A)",
+    "section": "GA",
+    "questionNumber": 65,
+    "subject": "General Aptitude",
+    "topic": "GA Q.65",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2012.pdf",
+    "question": "**GATE 2012 CS (Code A) · GA Q.65** *(cropped directly from `CS2012.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2012/q65.png",
+      "alt": "GATE 2012 CS (Code A) GA Question 65: Q.65 G iven the sequence of terms, AD CG FK JP, the next term is (A) OV (B) OW (C) PV (D) PW END OF THE QUESTION PAPER CS-A 17/20",
+      "caption": "GATE 2012 CS (Code A) — GA Q.65 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2012.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.65 G iven the sequence of terms, AD CG FK JP, the next term is (A) OV (B) OW (C) PV (D) PW END OF THE QUESTION PAPER CS-A 17/20"
+  }
+]

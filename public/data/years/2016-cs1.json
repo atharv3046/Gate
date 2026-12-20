@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "2016-cs1-ga-01",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 1,
+    "subject": "General Aptitude",
+    "topic": "GA Q.1",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.1** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q01.png",
+      "alt": "GATE 2016 CS-1 GA Question 1: Q.1 O ut of the following four sentences, select the most suitable sentence with respect to grammar and usage. (A) I will not leave the plac",
+      "caption": "GATE 2016 CS-1 — GA Q.1 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.1 O ut of the following four sentences, select the most suitable sentence with respect to grammar and usage. (A) I will not leave the place until the minister does not meet me. (B) I will not leave the place until the "
+  },
+  {
+    "id": "2016-cs1-ga-02",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 2,
+    "subject": "General Aptitude",
+    "topic": "GA Q.2",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.2** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q02.png",
+      "alt": "GATE 2016 CS-1 GA Question 2: Q.2 A rewording of something written or spoken is a ______________. (A) paraphrase (B) paradox (C) paradigm (D) paraffin",
+      "caption": "GATE 2016 CS-1 — GA Q.2 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.2 A rewording of something written or spoken is a ______________. (A) paraphrase (B) paradox (C) paradigm (D) paraffin"
+  },
+  {
+    "id": "2016-cs1-ga-03",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 3,
+    "subject": "General Aptitude",
+    "topic": "GA Q.3",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.3** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q03.png",
+      "alt": "GATE 2016 CS-1 GA Question 3: Q.3 A rchimedes said, “Give me a lever long enough and a fulcrum on which to place it, and I will move the world.” The sentence above is an ",
+      "caption": "GATE 2016 CS-1 — GA Q.3 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.3 A rchimedes said, “Give me a lever long enough and a fulcrum on which to place it, and I will move the world.” The sentence above is an example of a ___________ statement. (A) figurative (B) collateral (C) literal (D"
+  },
+  {
+    "id": "2016-cs1-ga-04",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 4,
+    "subject": "General Aptitude",
+    "topic": "GA Q.4",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.4** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q04.png",
+      "alt": "GATE 2016 CS-1 GA Question 4: Q.4 I f ‘relftaga’ means carefree, ‘otaga’ means careful and ‘fertaga’ means careless, which of the following could mean ‘aftercare’? (A) ze",
+      "caption": "GATE 2016 CS-1 — GA Q.4 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2016.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.4 I f ‘relftaga’ means carefree, ‘otaga’ means careful and ‘fertaga’ means careless, which of the following could mean ‘aftercare’? (A) zentaga (B) tagafer (C) tagazen (D) relffer"
+  },
+  {
+    "id": "2016-cs1-ga-05",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 5,
+    "subject": "General Aptitude",
+    "topic": "GA Q.5",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.5** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q05.png",
+      "alt": "GATE 2016 CS-1 GA Question 5: Q.5 A cube is built using 64 cubic blocks of side one unit. After it is built, one cubic block is removed from every corner of the cube. The",
+      "caption": "GATE 2016 CS-1 — GA Q.5 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.5 A cube is built using 64 cubic blocks of side one unit. After it is built, one cubic block is removed from every corner of the cube. The resulting surface area of the body (in square units) after the removal is _____"
+  },
+  {
+    "id": "2016-cs1-ga-06",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 6,
+    "subject": "General Aptitude",
+    "topic": "GA Q.6",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.6** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q06.png",
+      "alt": "GATE 2016 CS-1 GA Question 6: Q.6 A shaving set company sells 4 different types of razors, Elegance, Smooth, Soft and Executive. Elegance sells at Rs. 48, Smooth at Rs. 6",
+      "caption": "GATE 2016 CS-1 — GA Q.6 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 A shaving set company sells 4 different types of razors, Elegance, Smooth, Soft and Executive. Elegance sells at Rs. 48, Smooth at Rs. 63, Soft at Rs. 78 and Executive at Rs. 173 per piece. The table below shows the "
+  },
+  {
+    "id": "2016-cs1-ga-07",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 7,
+    "subject": "General Aptitude",
+    "topic": "GA Q.7",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.7** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q07.png",
+      "alt": "GATE 2016 CS-1 GA Question 7: Q.7 I ndian currency notes show the denomination indicated in at least seventeen languages. If this is not an indication of the nation’s div",
+      "caption": "GATE 2016 CS-1 — GA Q.7 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.7 I ndian currency notes show the denomination indicated in at least seventeen languages. If this is not an indication of the nation’s diversity, nothing else is. Which of the following can be logically inferred from t"
+  },
+  {
+    "id": "2016-cs1-ga-08",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 8,
+    "subject": "General Aptitude",
+    "topic": "GA Q.8",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.8** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q08.png",
+      "alt": "GATE 2016 CS-1 GA Question 8: Q.8 C onsider the following statements relating to the level of poker play of four players P, Q, R and S. I. P always beats Q II. R always b",
+      "caption": "GATE 2016 CS-1 — GA Q.8 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.8 C onsider the following statements relating to the level of poker play of four players P, Q, R and S. I. P always beats Q II. R always beats S III. S loses to P only sometimes IV. R always loses to Q Which of the fol"
+  },
+  {
+    "id": "2016-cs1-ga-09",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 9,
+    "subject": "General Aptitude",
+    "topic": "GA Q.9",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.9** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q09.png",
+      "alt": "GATE 2016 CS-1 GA Question 9: Q.9 I f which of the following is a factor of f(x)? (x3 7 (B) (x-1) (C) (2x-5) (D) (x+1) (A) +8) f(𝑥𝑥) = 2𝑥𝑥 +3𝑥𝑥−5, 2/3",
+      "caption": "GATE 2016 CS-1 — GA Q.9 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.9 I f which of the following is a factor of f(x)? (x3 7 (B) (x-1) (C) (2x-5) (D) (x+1) (A) +8) f(𝑥𝑥) = 2𝑥𝑥 +3𝑥𝑥−5, 2/3"
+  },
+  {
+    "id": "2016-cs1-ga-10",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "GA",
+    "questionNumber": 10,
+    "subject": "General Aptitude",
+    "topic": "GA Q.10",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · GA Q.10** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q10.png",
+      "alt": "GATE 2016 CS-1 GA Question 10: Q.10 I n a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cy",
+      "caption": "GATE 2016 CS-1 — GA Q.10 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.10 I n a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cycles for failure. When the load is halved, it takes 10000 cycles for failure. Th"
+  },
+  {
+    "id": "2016-cs1-cs-01",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 1,
+    "subject": "Algorithms",
+    "topic": "CS Q.1 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.1** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q11.png",
+      "alt": "GATE 2016 CS-1 CS Question 1: Q.1-Q.25carryonemarkeach. Q.1 Let p,q,r,srepresentthefollowingpropositions. p: x∈{8,9,10,11,12} q: x isacompositenumber r: x isaperfectsquar",
+      "caption": "GATE 2016 CS-1 — CS Q.1 (1 mark, NAT)"
+    },
+    "answer": 11,
+    "solution": "Official answer key (CS2016.pdf): **`11.0 : 11.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.1-Q.25carryonemarkeach. Q.1 Let p,q,r,srepresentthefollowingpropositions. p: x∈{8,9,10,11,12} q: x isacompositenumber r: x isaperfectsquare s: x isaprimenumber Theintegerx≥2whichsatisfies¬((p⇒q)∧(¬r∨¬s))is ."
+  },
+  {
+    "id": "2016-cs1-cs-02",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 2,
+    "subject": "Algorithms",
+    "topic": "CS Q.2 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.2** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q12.png",
+      "alt": "GATE 2016 CS-1 CS Question 2: Q.2 Let a be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of n thefollowingistherecurrencerelationfora ? n ",
+      "caption": "GATE 2016 CS-1 — CS Q.2 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.2 Let a be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of n thefollowingistherecurrencerelationfora ? n (A) a =a +2a n n−1 n−2 (B) a =a +a n n−1 n−2 (C) a =2a +a n n−1 n−2 (D) a =2a +2"
+  },
+  {
+    "id": "2016-cs1-cs-03",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 3,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.3 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.3** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q13.png",
+      "alt": "GATE 2016 CS-1 CS Question 3: Q.3 sin(x−4) lim = . x→4 x−4",
+      "caption": "GATE 2016 CS-1 — CS Q.3 (1 mark, NAT)"
+    },
+    "answer": 1,
+    "solution": "Official answer key (CS2016.pdf): **`1.0 : 1.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.3 sin(x−4) lim = . x→4 x−4"
+  },
+  {
+    "id": "2016-cs1-cs-04",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 4,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.4 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.4** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q14.png",
+      "alt": "GATE 2016 CS-1 CS Question 4: Q.4 A probability density function on the interval [a,1] is given by 1/x2 and outside this interval thevalueofthefunctioniszero. Thevalueofa",
+      "caption": "GATE 2016 CS-1 — CS Q.4 (1 mark, NAT)"
+    },
+    "answer": 0.5,
+    "solution": "Official answer key (CS2016.pdf): **`0.5 : 0.5`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.4 A probability density function on the interval [a,1] is given by 1/x2 and outside this interval thevalueofthefunctioniszero. Thevalueofais . √"
+  },
+  {
+    "id": "2016-cs1-cs-05",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 5,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.5 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.5** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q15.png",
+      "alt": "GATE 2016 CS-1 CS Question 5: Q.5 Two eigenvalues of a 3×3 real matrix P are (2+ −1) and 3. The determinant of P is . CS(SetA) 1/17",
+      "caption": "GATE 2016 CS-1 — CS Q.5 (1 mark, NAT)"
+    },
+    "answer": 15,
+    "solution": "Official answer key (CS2016.pdf): **`15.0 : 15.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.5 Two eigenvalues of a 3×3 real matrix P are (2+ −1) and 3. The determinant of P is . CS(SetA) 1/17"
+  },
+  {
+    "id": "2016-cs1-cs-06",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 6,
+    "subject": "Algorithms",
+    "topic": "CS Q.6 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.6** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q16.png",
+      "alt": "GATE 2016 CS-1 CS Question 6: Q.6 ConsidertheBooleanoperator#withthefollowingproperties: x#0=x,x#1=x¯,x#x=0andx#x¯=1. Thenx#yisequivalentto (A) xy¯+x¯y (B) xy¯+x¯y¯ (C) x",
+      "caption": "GATE 2016 CS-1 — CS Q.6 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 ConsidertheBooleanoperator#withthefollowingproperties: x#0=x,x#1=x¯,x#x=0andx#x¯=1. Thenx#yisequivalentto (A) xy¯+x¯y (B) xy¯+x¯y¯ (C) x¯y+xy (D) xy+x¯y¯"
+  },
+  {
+    "id": "2016-cs1-cs-07",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 7,
+    "subject": "Digital Logic",
+    "topic": "CS Q.7 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.7** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q17.png",
+      "alt": "GATE 2016 CS-1 CS Question 7: Q.7 The 16-bit 2’s complement representation of an integer is 1111 1111 1111 0101; its decimal representationis .",
+      "caption": "GATE 2016 CS-1 — CS Q.7 (1 mark, NAT)"
+    },
+    "answer": -11,
+    "solution": "Official answer key (CS2016.pdf): **`-11.0 : -11.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.7 The 16-bit 2’s complement representation of an integer is 1111 1111 1111 0101; its decimal representationis ."
+  },
+  {
+    "id": "2016-cs1-cs-08",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 8,
+    "subject": "Digital Logic",
+    "topic": "CS Q.8 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.8** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q18.png",
+      "alt": "GATE 2016 CS-1 CS Question 8: Q.8 We want to design a synchronous counter that counts the sequence 0-1-0-2-0-3 and then repeats. The minimum number of J-K flip-flops requ",
+      "caption": "GATE 2016 CS-1 — CS Q.8 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 3.0,
+      "max": 4.0
+    },
+    "solution": "Official answer key (CS2016.pdf): **`3.0 : 4.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.8 We want to design a synchronous counter that counts the sequence 0-1-0-2-0-3 and then repeats. The minimum number of J-K flip-flops required to implement this counter is ."
+  },
+  {
+    "id": "2016-cs1-cs-09",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 9,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.9 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.9** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q19.png",
+      "alt": "GATE 2016 CS-1 CS Question 9: Q.9 Aprocessorcansupportamaximummemoryof4GB,wherethememoryisword-addressable (a word consists of two bytes). The size of the address bus of ",
+      "caption": "GATE 2016 CS-1 — CS Q.9 (1 mark, NAT)"
+    },
+    "answer": 31,
+    "solution": "Official answer key (CS2016.pdf): **`31.0 : 31.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.9 Aprocessorcansupportamaximummemoryof4GB,wherethememoryisword-addressable (a word consists of two bytes). The size of the address bus of the processor is at least bits."
+  },
+  {
+    "id": "2016-cs1-cs-10",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 10,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.10 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.10** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q20.png",
+      "alt": "GATE 2016 CS-1 CS Question 10: Q.10 A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following st",
+      "caption": "GATE 2016 CS-1 — CS Q.10 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.10 A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT (n refers to the numberofitemsinthequeue)? (A) Bothoperation"
+  },
+  {
+    "id": "2016-cs1-cs-11",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 11,
+    "subject": "Algorithms",
+    "topic": "CS Q.11 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.11** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q21.png",
+      "alt": "GATE 2016 CS-1 CS Question 11: Q.11 Considerthefollowingdirectedgraph: b c a f d e Thenumberofdifferenttopologicalorderingsoftheverticesofthegraphis .",
+      "caption": "GATE 2016 CS-1 — CS Q.11 (1 mark, NAT)"
+    },
+    "answer": 6,
+    "solution": "Official answer key (CS2016.pdf): **`6.0 : 6.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.11 Considerthefollowingdirectedgraph: b c a f d e Thenumberofdifferenttopologicalorderingsoftheverticesofthegraphis ."
+  },
+  {
+    "id": "2016-cs1-cs-12",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 12,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.12 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.12** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q22.png",
+      "alt": "GATE 2016 CS-1 CS Question 12: Q.12 ConsiderthefollowingCprogram. void f(int, short); void main() { int i = 100; short s = 12; short *p = &s; __________ ; // call to f() }",
+      "caption": "GATE 2016 CS-1 — CS Q.12 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.12 ConsiderthefollowingCprogram. void f(int, short); void main() { int i = 100; short s = 12; short *p = &s; __________ ; // call to f() } Which one of the following expressions, when placed in the blank above, will NO"
+  },
+  {
+    "id": "2016-cs1-cs-13",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 13,
+    "subject": "Algorithms",
+    "topic": "CS Q.13 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.13** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q23.png",
+      "alt": "GATE 2016 CS-1 CS Question 13: Q.13 TheworstcaserunningtimesofInsertionsort,Mergesort andQuicksort,respectively,are: (A) Θ(nlogn),Θ(nlogn),andΘ(n2) (B) Θ(n2),Θ(n2),andΘ(nl",
+      "caption": "GATE 2016 CS-1 — CS Q.13 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.13 TheworstcaserunningtimesofInsertionsort,Mergesort andQuicksort,respectively,are: (A) Θ(nlogn),Θ(nlogn),andΘ(n2) (B) Θ(n2),Θ(n2),andΘ(nlogn) (C) Θ(n2),Θ(nlogn),andΘ(nlogn) (D) Θ(n2),Θ(nlogn),andΘ(n2)"
+  },
+  {
+    "id": "2016-cs1-cs-14",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 14,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.14 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.14** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q24.png",
+      "alt": "GATE 2016 CS-1 CS Question 14: Q.14 Let G be a weighted connected undirected graph with distinct positive edge weights. If every edge weight is increased by the same value",
+      "caption": "GATE 2016 CS-1 — CS Q.14 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.14 Let G be a weighted connected undirected graph with distinct positive edge weights. If every edge weight is increased by the same value, then which of the following statements is/are TRUE? P: MinimumspanningtreeofGd"
+  },
+  {
+    "id": "2016-cs1-cs-15",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 15,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.15 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.15** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q25.png",
+      "alt": "GATE 2016 CS-1 CS Question 15: Q.15 ConsiderthefollowingCprogram. #include<stdio.h> void mystery(int *ptra, int *ptrb) { int *temp; temp = ptrb; ptrb = ptra; ptra = temp; ",
+      "caption": "GATE 2016 CS-1 — CS Q.15 (1 mark, NAT)"
+    },
+    "answer": 2016,
+    "solution": "Official answer key (CS2016.pdf): **`2016.0 : 2016.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.15 ConsiderthefollowingCprogram. #include<stdio.h> void mystery(int *ptra, int *ptrb) { int *temp; temp = ptrb; ptrb = ptra; ptra = temp; } int main() { int a=2016, b=0, c=4, d=42; mystery(&a, &b); if (a < c) mystery(&"
+  },
+  {
+    "id": "2016-cs1-cs-16",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 16,
+    "subject": "Algorithms",
+    "topic": "CS Q.16 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.16** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q26.png",
+      "alt": "GATE 2016 CS-1 CS Question 16: Q.16 Whichofthefollowinglanguagesisgeneratedbythegivengrammar? S −→ aS |bS |ε (A) {anbm |n,m≥0} (B) {w∈{a,b}∗ | whasequalnumberofa’sandb’s} ",
+      "caption": "GATE 2016 CS-1 — CS Q.16 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.16 Whichofthefollowinglanguagesisgeneratedbythegivengrammar? S −→ aS |bS |ε (A) {anbm |n,m≥0} (B) {w∈{a,b}∗ | whasequalnumberofa’sandb’s} (C) {an |n≥0}∪{bn |n≥0}∪{anbn |n≥0} (D) {a,b}∗ CS(SetA) 5/17"
+  },
+  {
+    "id": "2016-cs1-cs-17",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 17,
+    "subject": "Algorithms",
+    "topic": "CS Q.17 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.17** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q27.png",
+      "alt": "GATE 2016 CS-1 CS Question 17: Q.17 Whichofthefollowingdecisionproblemsareundecidable? I. GivenNFAsN andN ,isL(N )∩L(N )=Φ? 1 2 1 2 II. GivenaCFGG=(N,Σ,P,S)andastringx∈Σ∗,",
+      "caption": "GATE 2016 CS-1 — CS Q.17 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2016.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.17 Whichofthefollowingdecisionproblemsareundecidable? I. GivenNFAsN andN ,isL(N )∩L(N )=Φ? 1 2 1 2 II. GivenaCFGG=(N,Σ,P,S)andastringx∈Σ∗,doesx∈L(G)? III. GivenCFGsG andG ,isL(G )=L(G )? 1 2 1 2 IV. GivenaTMM,isL(M)=Φ?"
+  },
+  {
+    "id": "2016-cs1-cs-18",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 18,
+    "subject": "Algorithms",
+    "topic": "CS Q.18 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.18** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q28.png",
+      "alt": "GATE 2016 CS-1 CS Question 18: Q.18 Which one of the following regular expressions represents the language: the set of all binary stringshavingtwoconsecutive0sandtwoconsec",
+      "caption": "GATE 2016 CS-1 — CS Q.18 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.18 Which one of the following regular expressions represents the language: the set of all binary stringshavingtwoconsecutive0sandtwoconsecutive1s? (A) (0+1)∗0011(0+1)∗+(0+1)∗1100(0+1)∗ (B) (0+1)∗(00(0+1)∗11+11(0+1)∗00)"
+  },
+  {
+    "id": "2016-cs1-cs-19",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 19,
+    "subject": "Algorithms",
+    "topic": "CS Q.19 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.19** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q29.png",
+      "alt": "GATE 2016 CS-1 CS Question 19: Q.19 Considerthefollowingcodesegment. x = u - t; y = x * v; x = y + w; y = t - z; y = x * y; The minimum number of total variables required ",
+      "caption": "GATE 2016 CS-1 — CS Q.19 (1 mark, NAT)"
+    },
+    "answer": 10,
+    "solution": "Official answer key (CS2016.pdf): **`10.0 : 10.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.19 Considerthefollowingcodesegment. x = u - t; y = x * v; x = y + w; y = t - z; y = x * y; The minimum number of total variables required to convert the above code segment to static singleassignment formis . CS(SetA) 6"
+  },
+  {
+    "id": "2016-cs1-cs-20",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 20,
+    "subject": "Operating Systems",
+    "topic": "CS Q.20 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.20** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q30.png",
+      "alt": "GATE 2016 CS-1 CS Question 20: Q.20 Consider an arbitrary set of CPU-bound processes with unequal CPU burst lengths submitted at the same time to a computer system. Which ",
+      "caption": "GATE 2016 CS-1 — CS Q.20 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.20 Consider an arbitrary set of CPU-bound processes with unequal CPU burst lengths submitted at the same time to a computer system. Which one of the following process schedulingalgorithmswouldminimizetheaveragewaitingt"
+  },
+  {
+    "id": "2016-cs1-cs-21",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 21,
+    "subject": "DBMS",
+    "topic": "CS Q.21 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.21** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q31.png",
+      "alt": "GATE 2016 CS-1 CS Question 21: Q.21 Which of the following is NOT a superkey in a relational schema with attributes V,W,X,Y,Z andprimarykeyVY? (A) VXYZ (B) VWXZ (C) VWXY (",
+      "caption": "GATE 2016 CS-1 — CS Q.21 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.21 Which of the following is NOT a superkey in a relational schema with attributes V,W,X,Y,Z andprimarykeyVY? (A) VXYZ (B) VWXZ (C) VWXY (D) VWXYZ"
+  },
+  {
+    "id": "2016-cs1-cs-22",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 22,
+    "subject": "Operating Systems",
+    "topic": "CS Q.22 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.22** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q32.png",
+      "alt": "GATE 2016 CS-1 CS Question 22: Q.22 WhichoneofthefollowingisNOTapartoftheACIDpropertiesofdatabasetransactions? (A) Atomicity (B) Consistency (C) Isolation (D) Deadlock-fre",
+      "caption": "GATE 2016 CS-1 — CS Q.22 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.22 WhichoneofthefollowingisNOTapartoftheACIDpropertiesofdatabasetransactions? (A) Atomicity (B) Consistency (C) Isolation (D) Deadlock-freedom CS(SetA) 7/17"
+  },
+  {
+    "id": "2016-cs1-cs-23",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 23,
+    "subject": "DBMS",
+    "topic": "CS Q.23 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.23** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q33.png",
+      "alt": "GATE 2016 CS-1 CS Question 23: Q.23 Adatabaseofresearcharticlesinajournalusesthefollowingschema. (VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, YEAR, PRICE) The primary key i",
+      "caption": "GATE 2016 CS-1 — CS Q.23 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.23 Adatabaseofresearcharticlesinajournalusesthefollowingschema. (VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, YEAR, PRICE) The primary key is (VOLUME, NUMBER, STARTPAGE, ENDPAGE) and the following functionaldependenciese"
+  },
+  {
+    "id": "2016-cs1-cs-24",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 24,
+    "subject": "Computer Networks",
+    "topic": "CS Q.24 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.24** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q34.png",
+      "alt": "GATE 2016 CS-1 CS Question 24: Q.24 Which one of the following protocols is NOT used to resolve one form of address to another one? (A) DNS (B) ARP (C) DHCP (D) RARP",
+      "caption": "GATE 2016 CS-1 — CS Q.24 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2016.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.24 Which one of the following protocols is NOT used to resolve one form of address to another one? (A) DNS (B) ARP (C) DHCP (D) RARP"
+  },
+  {
+    "id": "2016-cs1-cs-25",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 25,
+    "subject": "Computer Networks",
+    "topic": "CS Q.25 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.25** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q35.png",
+      "alt": "GATE 2016 CS-1 CS Question 25: Q.25 Whichofthefollowingis/areexample(s)ofstatefulapplicationlayerprotocols? (i) HTTP (ii) FTP (iii) TCP (iv) POP3 (A) (i)and(ii)only (B) (i",
+      "caption": "GATE 2016 CS-1 — CS Q.25 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2016.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.25 Whichofthefollowingis/areexample(s)ofstatefulapplicationlayerprotocols? (i) HTTP (ii) FTP (iii) TCP (iv) POP3 (A) (i)and(ii)only (B) (ii)and(iii)only (C) (ii)and(iv)only (D) (iv)only CS(SetA) 8/17"
+  },
+  {
+    "id": "2016-cs1-cs-26",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 26,
+    "subject": "Algorithms",
+    "topic": "CS Q.26 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.26** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q36.png",
+      "alt": "GATE 2016 CS-1 CS Question 26: Q.26-Q.55carrytwomarkseach. Q.26 Thecoefficientofx12 in(x3+x4+x5+x6+···)3 is .",
+      "caption": "GATE 2016 CS-1 — CS Q.26 (2 marks, NAT)"
+    },
+    "answer": 10,
+    "solution": "Official answer key (CS2016.pdf): **`10.0 : 10.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.26-Q.55carrytwomarkseach. Q.26 Thecoefficientofx12 in(x3+x4+x5+x6+···)3 is ."
+  },
+  {
+    "id": "2016-cs1-cs-27",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 27,
+    "subject": "DBMS",
+    "topic": "CS Q.27 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.27** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q37.png",
+      "alt": "GATE 2016 CS-1 CS Question 27: Q.27 Consider the recurrence relation a =8, a =6n2+2n+a . Let a =K×104. The value 1 n n−1 99 ofK is .",
+      "caption": "GATE 2016 CS-1 — CS Q.27 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 197.9,
+      "max": 198.1
+    },
+    "solution": "Official answer key (CS2016.pdf): **`197.9 : 198.1`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.27 Consider the recurrence relation a =8, a =6n2+2n+a . Let a =K×104. The value 1 n n−1 99 ofK is ."
+  },
+  {
+    "id": "2016-cs1-cs-28",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 28,
+    "subject": "Algorithms",
+    "topic": "CS Q.28 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.28** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q38.png",
+      "alt": "GATE 2016 CS-1 CS Question 28: Q.28 A function f : N+ → N+, defined on the set of positive integers N+, satisfies the following properties: f(n)= f(n/2) ifnis even f(n)= f",
+      "caption": "GATE 2016 CS-1 — CS Q.28 (2 marks, NAT)"
+    },
+    "answer": 2,
+    "solution": "Official answer key (CS2016.pdf): **`2.0 : 2.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.28 A function f : N+ → N+, defined on the set of positive integers N+, satisfies the following properties: f(n)= f(n/2) ifnis even f(n)= f(n+5) ifnis odd LetR={i|∃j: f(j)=i}bethesetofdistinctvaluesthat f takes. Themaxi"
+  },
+  {
+    "id": "2016-cs1-cs-29",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 29,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.29 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.29** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q39.png",
+      "alt": "GATE 2016 CS-1 CS Question 29: Q.29 Considerthefollowingexperiment. Step1. Flipafaircointwice. Step2. Iftheoutcomesare(TAILS, HEADS)thenoutputY andstop. Step3. If the outc",
+      "caption": "GATE 2016 CS-1 — CS Q.29 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 0.33,
+      "max": 0.34
+    },
+    "solution": "Official answer key (CS2016.pdf): **`0.33 : 0.34`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.29 Considerthefollowingexperiment. Step1. Flipafaircointwice. Step2. Iftheoutcomesare(TAILS, HEADS)thenoutputY andstop. Step3. If the outcomes are either (HEADS, HEADS) or (HEADS, TAILS), then output N and stop. Step4."
+  },
+  {
+    "id": "2016-cs1-cs-30",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 30,
+    "subject": "Digital Logic",
+    "topic": "CS Q.30 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.30** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q40.png",
+      "alt": "GATE 2016 CS-1 CS Question 30: Q.30 Considerthetwocascaded2-to-1multiplexersasshowninthefigure. R 0 0 2−to−1 0 2−to−1 X 1 MUX 1 MUX R s s P Q Theminimalsumofproductsformof",
+      "caption": "GATE 2016 CS-1 — CS Q.30 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.30 Considerthetwocascaded2-to-1multiplexersasshowninthefigure. R 0 0 2−to−1 0 2−to−1 X 1 MUX 1 MUX R s s P Q TheminimalsumofproductsformoftheoutputX is (A) P¯Q¯+PQR (B) P¯Q+QR (C) PQ+P¯Q¯R (D) Q¯R¯+PQR"
+  },
+  {
+    "id": "2016-cs1-cs-31",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 31,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.31 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.31** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q41.png",
+      "alt": "GATE 2016 CS-1 CS Question 31: Q.31 The size of the data count register of a DMA controller is 16 bits. The processor needs to transferafileof29,154kilobytesfromdisktomain",
+      "caption": "GATE 2016 CS-1 — CS Q.31 (2 marks, NAT)"
+    },
+    "answer": 456,
+    "solution": "Official answer key (CS2016.pdf): **`456.0 : 456.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.31 The size of the data count register of a DMA controller is 16 bits. The processor needs to transferafileof29,154kilobytesfromdisktomainmemory. Thememoryisbyteaddressable. TheminimumnumberoftimestheDMAcontrollerneeds"
+  },
+  {
+    "id": "2016-cs1-cs-32",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 32,
+    "subject": "Computer Networks",
+    "topic": "CS Q.32 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.32** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q42.png",
+      "alt": "GATE 2016 CS-1 CS Question 32: Q.32 The stage delays in a 4-stage pipeline are 800, 500, 400 and 300 picoseconds. The first stage(withdelay800picoseconds)isreplacedwithafu",
+      "caption": "GATE 2016 CS-1 — CS Q.32 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 33.0,
+      "max": 34.0
+    },
+    "solution": "Official answer key (CS2016.pdf): **`33.0 : 34.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.32 The stage delays in a 4-stage pipeline are 800, 500, 400 and 300 picoseconds. The first stage(withdelay800picoseconds)isreplacedwithafunctionallyequivalentdesigninvolving two stages with respective delays 600 and 35"
+  },
+  {
+    "id": "2016-cs1-cs-33",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 33,
+    "subject": "Algorithms",
+    "topic": "CS Q.33 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.33** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q43.png",
+      "alt": "GATE 2016 CS-1 CS Question 33: Q.33 Consider a carry lookahead adder for adding two n-bit integers, built using gates of fan-in at mosttwo. Thetimetoperformadditionusingth",
+      "caption": "GATE 2016 CS-1 — CS Q.33 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.33 Consider a carry lookahead adder for adding two n-bit integers, built using gates of fan-in at mosttwo. Thetimetoperformadditionusingthisadderis (A) Θ(1) (B) Θ(log(n)) √ (C) Θ( n) (D) Θ(n) CS(SetA) 10/17"
+  },
+  {
+    "id": "2016-cs1-cs-34",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 34,
+    "subject": "Algorithms",
+    "topic": "CS Q.34 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.34** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q44.png",
+      "alt": "GATE 2016 CS-1 CS Question 34: Q.34 Thefollowingfunctioncomputesthemaximumvaluecontainedinanintegerarrayp[]ofsize n (n >= 1). int max(int *p, int n) { int a=0, b=n-1; whil",
+      "caption": "GATE 2016 CS-1 — CS Q.34 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.34 Thefollowingfunctioncomputesthemaximumvaluecontainedinanintegerarrayp[]ofsize n (n >= 1). int max(int *p, int n) { int a=0, b=n-1; while (__________) { if (p[a] <= p[b]) { a = a+1; } else { b = b-1; } } return p[a];"
+  },
+  {
+    "id": "2016-cs1-cs-35",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 35,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.35 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.35** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q45.png",
+      "alt": "GATE 2016 CS-1 CS Question 35: Q.35 WhatwillbetheoutputofthefollowingCprogram? void count(int n){ static int d=1; printf(\"%d \", n); printf(\"%d \", d); d++; if(n>1) count(n-",
+      "caption": "GATE 2016 CS-1 — CS Q.35 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.35 WhatwillbetheoutputofthefollowingCprogram? void count(int n){ static int d=1; printf(\"%d \", n); printf(\"%d \", d); d++; if(n>1) count(n-1); printf(\"%d \", d); } void main(){ count(3); } (A) 312213444 (B) 312111222 (C)"
+  },
+  {
+    "id": "2016-cs1-cs-36",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 36,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.36 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.36** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q46.png",
+      "alt": "GATE 2016 CS-1 CS Question 36: Q.36 Whatwillbetheoutputofthefollowingpseudo-codewhenparametersarepassedbyreference anddynamicscopingisassumed? a=3; void n(x) {x = x * a; p",
+      "caption": "GATE 2016 CS-1 — CS Q.36 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.36 Whatwillbetheoutputofthefollowingpseudo-codewhenparametersarepassedbyreference anddynamicscopingisassumed? a=3; void n(x) {x = x * a; print(x);} void m(y) {a = 1; a = y - a; n(a); print(a);} void main() {m(a);} (A) "
+  },
+  {
+    "id": "2016-cs1-cs-37",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 37,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.37 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.37** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q47.png",
+      "alt": "GATE 2016 CS-1 CS Question 37: Q.37 An operator delete(i) for a binary heap data structure is to be designed to delete the item in the i-th node. Assume that the heap is i",
+      "caption": "GATE 2016 CS-1 — CS Q.37 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.37 An operator delete(i) for a binary heap data structure is to be designed to delete the item in the i-th node. Assume that the heap is implemented in an array and i refers to the i-th index of the array. If the heap "
+  },
+  {
+    "id": "2016-cs1-cs-38",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 38,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.38 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.38** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q48.png",
+      "alt": "GATE 2016 CS-1 CS Question 38: Q.38 Consider the weighted undirected graph with 4 vertices, where the weight of edge {i, j} is givenbytheentryW inthematrixW. ij   0 2 8 ",
+      "caption": "GATE 2016 CS-1 — CS Q.38 (2 marks, NAT)"
+    },
+    "answer": 12,
+    "solution": "Official answer key (CS2016.pdf): **`12.0 : 12.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.38 Consider the weighted undirected graph with 4 vertices, where the weight of edge {i, j} is givenbytheentryW inthematrixW. ij   0 2 8 5  2 0 5 8  W =   8 5 0 x  5 8 x 0 The largest possible integer value of x"
+  },
+  {
+    "id": "2016-cs1-cs-39",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 39,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.39 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.39** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q49.png",
+      "alt": "GATE 2016 CS-1 CS Question 39: Q.39 Let G be a complete undirected graph on 4 vertices, having 6 edges with weights being 1, 2, 3, 4, 5, and 6. The maximum possible weight",
+      "caption": "GATE 2016 CS-1 — CS Q.39 (2 marks, NAT)"
+    },
+    "answer": 7,
+    "solution": "Official answer key (CS2016.pdf): **`7.0 : 7.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.39 Let G be a complete undirected graph on 4 vertices, having 6 edges with weights being 1, 2, 3, 4, 5, and 6. The maximum possible weight that a minimum weight spanning tree of G can haveis . CS(SetA) 12/17"
+  },
+  {
+    "id": "2016-cs1-cs-40",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 40,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.40 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.40** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q50.png",
+      "alt": "GATE 2016 CS-1 CS Question 40: Q.40 G=(V,E) is an undirected simple graph in which each edge has a distinct weight, and e is a particular edge of G. Which of the following",
+      "caption": "GATE 2016 CS-1 — CS Q.40 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.40 G=(V,E) is an undirected simple graph in which each edge has a distinct weight, and e is a particular edge of G. Which of the following statements about the minimum spanning trees (MSTs)ofGis/areTRUE? I. Ifeisthelig"
+  },
+  {
+    "id": "2016-cs1-cs-41",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 41,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.41 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.41** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q51.png",
+      "alt": "GATE 2016 CS-1 CS Question 41: Q.41 Let Q denote a queue containing sixteen numbers and S be an empty stack. Head(Q) returns the element at the head of the queue Q without",
+      "caption": "GATE 2016 CS-1 — CS Q.41 (2 marks, NAT)"
+    },
+    "answer": 256,
+    "solution": "Official answer key (CS2016.pdf): **`256.0 : 256.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.41 Let Q denote a queue containing sixteen numbers and S be an empty stack. Head(Q) returns the element at the head of the queue Q without removing it from Q. Similarly Top(S) returns theelementatthetopofS withoutremov"
+  },
+  {
+    "id": "2016-cs1-cs-42",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 42,
+    "subject": "Algorithms",
+    "topic": "CS Q.42 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.42** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q52.png",
+      "alt": "GATE 2016 CS-1 CS Question 42: Q.42 Considerthefollowingcontext-freegrammars: G : S→aS|B, B→b|bB 1 G : S→aA|bB, A→aA|B|ε, B→bB|ε 2 Whichoneofthefollowingpairsoflanguagesis",
+      "caption": "GATE 2016 CS-1 — CS Q.42 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.42 Considerthefollowingcontext-freegrammars: G : S→aS|B, B→b|bB 1 G : S→aA|bB, A→aA|B|ε, B→bB|ε 2 WhichoneofthefollowingpairsoflanguagesisgeneratedbyG andG ,respectively? 1 2 (A) {ambn|m>0orn>0}and{ambn|m>0andn>0} (B) "
+  },
+  {
+    "id": "2016-cs1-cs-43",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 43,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.43 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.43** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q53.png",
+      "alt": "GATE 2016 CS-1 CS Question 43: Q.43 Consider the transition diagram of a PDA given below with input alphabet Σ = {a,b} and stack alphabet Γ={X,Z}. Z is the initial stack s",
+      "caption": "GATE 2016 CS-1 — CS Q.43 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2016.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.43 Consider the transition diagram of a PDA given below with input alphabet Σ = {a,b} and stack alphabet Γ={X,Z}. Z is the initial stack symbol. Let L denote the language accepted bythePDA. a,X/XX a,Z/XZ b,X/ε b,X/ε ε,"
+  },
+  {
+    "id": "2016-cs1-cs-44",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 44,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.44 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.44** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q54.png",
+      "alt": "GATE 2016 CS-1 CS Question 44: Q.44 Let X be a recursive language andY be a recursively enumerable but not recursive language. LetW andZ betwolanguagessuchthatY reducestoW",
+      "caption": "GATE 2016 CS-1 — CS Q.44 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2016.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.44 Let X be a recursive language andY be a recursively enumerable but not recursive language. LetW andZ betwolanguagessuchthatY reducestoW,andZ reducestoX (reductionmeans thestandardmany-onereduction). Whichoneofthefol"
+  },
+  {
+    "id": "2016-cs1-cs-45",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 45,
+    "subject": "Algorithms",
+    "topic": "CS Q.45 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.45** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q55.png",
+      "alt": "GATE 2016 CS-1 CS Question 45: Q.45 Theattributesofthreearithmeticoperatorsinsomeprogramminglanguagearegivenbelow. Operator Precedence Associativity Arity + High Left Bina",
+      "caption": "GATE 2016 CS-1 — CS Q.45 (2 marks, NAT)"
+    },
+    "answer": 9,
+    "solution": "Official answer key (CS2016.pdf): **`9.0 : 9.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.45 Theattributesofthreearithmeticoperatorsinsomeprogramminglanguagearegivenbelow. Operator Precedence Associativity Arity + High Left Binary − Medium Right Binary ∗ Low Left Binary Thevalueoftheexpression2−5+1−7∗3inthi"
+  },
+  {
+    "id": "2016-cs1-cs-46",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 46,
+    "subject": "Compiler Design",
+    "topic": "CS Q.46 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.46** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q56.png",
+      "alt": "GATE 2016 CS-1 CS Question 46: Q.46 Consider the following Syntax Directed Translation Scheme (SDTS), with non-terminals {S,A}andterminals{a,b}. S −→ aA {print1} S −→ a {p",
+      "caption": "GATE 2016 CS-1 — CS Q.46 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2016.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.46 Consider the following Syntax Directed Translation Scheme (SDTS), with non-terminals {S,A}andterminals{a,b}. S −→ aA {print1} S −→ a {print2} A −→ Sb {print3} UsingtheaboveSDTS,theoutputprintedbyabottom-upparser,for"
+  },
+  {
+    "id": "2016-cs1-cs-47",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 47,
+    "subject": "Operating Systems",
+    "topic": "CS Q.47 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.47** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q57.png",
+      "alt": "GATE 2016 CS-1 CS Question 47: Q.47 Consider a computer system with 40-bit virtual addressing and page size of sixteen kilobytes. If the computer system has a one-level pa",
+      "caption": "GATE 2016 CS-1 — CS Q.47 (2 marks, NAT)"
+    },
+    "answer": 384,
+    "solution": "Official answer key (CS2016.pdf): **`384.0 : 384.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.47 Consider a computer system with 40-bit virtual addressing and page size of sixteen kilobytes. If the computer system has a one-level page table per process and each page table entryrequires48bits,thenthesizeoftheper"
+  },
+  {
+    "id": "2016-cs1-cs-48",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 48,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.48 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.48** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q58.png",
+      "alt": "GATE 2016 CS-1 CS Question 48: Q.48 Consider a disk queue with requests for I/O to blocks on cylinders 47, 38, 121, 191, 87, 11, 92, 10. The C-LOOK scheduling algorithm is",
+      "caption": "GATE 2016 CS-1 — CS Q.48 (2 marks, NAT)"
+    },
+    "answer": 346,
+    "solution": "Official answer key (CS2016.pdf): **`346.0 : 346.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.48 Consider a disk queue with requests for I/O to blocks on cylinders 47, 38, 121, 191, 87, 11, 92, 10. The C-LOOK scheduling algorithm is used. The head is initially at cylinder number 63,movingtowardslargercylindernu"
+  },
+  {
+    "id": "2016-cs1-cs-49",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 49,
+    "subject": "Algorithms",
+    "topic": "CS Q.49 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.49** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q59.png",
+      "alt": "GATE 2016 CS-1 CS Question 49: Q.49 Consider a computer system with ten physical page frames. The system is provided with an access sequence (a ,a ,...,a ,a ,a ,...,a ), w",
+      "caption": "GATE 2016 CS-1 — CS Q.49 (2 marks, NAT)"
+    },
+    "answer": 1,
+    "solution": "Official answer key (CS2016.pdf): **`1.0 : 1.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.49 Consider a computer system with ten physical page frames. The system is provided with an access sequence (a ,a ,...,a ,a ,a ,...,a ), where each a is a distinct virtual page 1 2 20 1 2 20 i number. The difference in"
+  },
+  {
+    "id": "2016-cs1-cs-50",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 50,
+    "subject": "Operating Systems",
+    "topic": "CS Q.50 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.50** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q60.png",
+      "alt": "GATE 2016 CS-1 CS Question 50: Q.50 Consider the following proposed solution for the critical section problem. There are n processes: P ...P . In the code, function pmax r",
+      "caption": "GATE 2016 CS-1 — CS Q.50 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.50 Consider the following proposed solution for the critical section problem. There are n processes: P ...P . In the code, function pmax returns an integer not smaller than any 0 n−1 ofitsarguments. Foralli,t[i]isiniti"
+  },
+  {
+    "id": "2016-cs1-cs-51",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 51,
+    "subject": "DBMS",
+    "topic": "CS Q.51 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.51** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q61.png",
+      "alt": "GATE 2016 CS-1 CS Question 51: Q.51 Consider the following two phase locking protocol. Suppose a transaction T accesses (for read or write operations), a certain set of ob",
+      "caption": "GATE 2016 CS-1 — CS Q.51 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2016.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.51 Consider the following two phase locking protocol. Suppose a transaction T accesses (for read or write operations), a certain set of objects {O ,...,O }. This is done in the following 1 k manner: Step1. T acquiresex"
+  },
+  {
+    "id": "2016-cs1-cs-52",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 52,
+    "subject": "Algorithms",
+    "topic": "CS Q.52 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.52** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q62.png",
+      "alt": "GATE 2016 CS-1 CS Question 52: Q.52 ConsiderthatBwantstosendamessagemthatisdigitallysignedtoA.Letthepairofprivate and public keys for A and B be denoted by K− and K+ for x",
+      "caption": "GATE 2016 CS-1 — CS Q.52 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2016.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.52 ConsiderthatBwantstosendamessagemthatisdigitallysignedtoA.Letthepairofprivate and public keys for A and B be denoted by K− and K+ for x=A,B, respectively. Let K (m) x x x representtheoperationofencryptingmwithakeyK "
+  },
+  {
+    "id": "2016-cs1-cs-53",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 53,
+    "subject": "Computer Networks",
+    "topic": "CS Q.53 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.53** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q63.png",
+      "alt": "GATE 2016 CS-1 CS Question 53: Q.53 AnIPdatagramofsize1000bytesarrivesatarouter. Therouterhastoforwardthispacketon a link whose MTU (maximum transmission unit) is 100 byte",
+      "caption": "GATE 2016 CS-1 — CS Q.53 (2 marks, NAT)"
+    },
+    "answer": 13,
+    "solution": "Official answer key (CS2016.pdf): **`13.0 : 13.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.53 AnIPdatagramofsize1000bytesarrivesatarouter. Therouterhastoforwardthispacketon a link whose MTU (maximum transmission unit) is 100 bytes. Assume that the size of the IP headeris20bytes. The number of fragments that "
+  },
+  {
+    "id": "2016-cs1-cs-54",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 54,
+    "subject": "Computer Networks",
+    "topic": "CS Q.54 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.54** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q64.png",
+      "alt": "GATE 2016 CS-1 CS Question 54: Q.54 For a host machine that uses the token bucket algorithm for congestion control, the token buckethasacapacityof1megabyteandthemaximumout",
+      "caption": "GATE 2016 CS-1 — CS Q.54 (2 marks, NAT)"
+    },
+    "answer": 1.1,
+    "solution": "Official answer key (CS2016.pdf): **`1.1 : 1.1`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.54 For a host machine that uses the token bucket algorithm for congestion control, the token buckethasacapacityof1megabyteandthemaximumoutputrateis20megabytespersecond. Tokensarriveataratetosustainoutputatarateof10mega"
+  },
+  {
+    "id": "2016-cs1-cs-55",
+    "year": 2016,
+    "paperLabel": "GATE 2016 CS-1",
+    "section": "CS",
+    "questionNumber": 55,
+    "subject": "Computer Networks",
+    "topic": "CS Q.55 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2016.pdf",
+    "question": "**GATE 2016 CS-1 · CS Q.55** *(cropped directly from `CS2016.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2016-cs1/q65.png",
+      "alt": "GATE 2016 CS-1 CS Question 55: Q.55 A sender uses the Stop-and-Wait ARQ protocol for reliable transmission of frames. Frames are of size 1000 bytes and the transmission ra",
+      "caption": "GATE 2016 CS-1 — CS Q.55 (2 marks, NAT)"
+    },
+    "answer": 2500,
+    "solution": "Official answer key (CS2016.pdf): **`2500.0 : 2500.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.55 A sender uses the Stop-and-Wait ARQ protocol for reliable transmission of frames. Frames are of size 1000 bytes and the transmission rate at the sender is 80 Kbps (1Kbps = 1000 bits/second). Sizeofanacknowledgementi"
+  }
+]

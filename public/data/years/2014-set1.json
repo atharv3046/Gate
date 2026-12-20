@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "2014-set1-ga-01",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 1,
+    "subject": "General Aptitude",
+    "topic": "GA Q.1",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.1** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q01.png",
+      "alt": "GATE 2014 Set 1 GA Question 1: Q.1 W hich of the following options is the closest in meaning to the phrase underlined in the sentence below? It is fascinating to see life ",
+      "caption": "GATE 2014 Set 1 — GA Q.1 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.1 W hich of the following options is the closest in meaning to the phrase underlined in the sentence below? It is fascinating to see life forms cope with varied environmental conditions. (A) adopt to (B) adapt to (C) a"
+  },
+  {
+    "id": "2014-set1-ga-02",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 2,
+    "subject": "General Aptitude",
+    "topic": "GA Q.2",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.2** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q02.png",
+      "alt": "GATE 2014 Set 1 GA Question 2: Q.2 C hoose the most appropriate word from the options given below to complete the following sentence. ) 4 He could not understand the judge",
+      "caption": "GATE 2014 Set 1 — GA Q.2 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.2 C hoose the most appropriate word from the options given below to complete the following sentence. ) 4 He could not understand the judges awarding her the first prize, because he thought that her performance was quit"
+  },
+  {
+    "id": "2014-set1-ga-03",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 3,
+    "subject": "General Aptitude",
+    "topic": "GA Q.3",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.3** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q03.png",
+      "alt": "GATE 2014 Set 1 GA Question 3: Q.3 I n a press meet on the recent scam, the minister said, \"The buck stops here\". What did the minister convey by the statement? 2 (A) He w",
+      "caption": "GATE 2014 Set 1 — GA Q.3 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.3 I n a press meet on the recent scam, the minister said, \"The buck stops here\". What did the minister convey by the statement? 2 (A) He wants all the money (B) He will return the money (C) He will assume final respons"
+  },
+  {
+    "id": "2014-set1-ga-04",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 4,
+    "subject": "General Aptitude",
+    "topic": "GA Q.4",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.4** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q04.png",
+      "alt": "GATE 2014 Set 1 GA Question 4: Q.4 I f compute . 2 2 2 T (𝑧𝑧+1/𝑧𝑧) = 98, (𝑧𝑧 +1/𝑧𝑧 )",
+      "caption": "GATE 2014 Set 1 — GA Q.4 (1 mark, NAT)"
+    },
+    "answer": 96,
+    "solution": "Official answer key (CS2014.pdf): **`96 to 96`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.4 I f compute . 2 2 2 T (𝑧𝑧+1/𝑧𝑧) = 98, (𝑧𝑧 +1/𝑧𝑧 )"
+  },
+  {
+    "id": "2014-set1-ga-05",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 5,
+    "subject": "General Aptitude",
+    "topic": "GA Q.5",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.5** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q05.png",
+      "alt": "GATE 2014 Set 1 GA Question 5: Q.5 T he roots of are real and positive. a, b and c are real. Then has 2 A 2 𝑎𝑎𝑥𝑥 +𝑏𝑏𝑥𝑥+𝑐𝑐 = 0 𝑎𝑎𝑥𝑥 +𝑏𝑏|𝑥𝑥|+𝑐𝑐 = 0 (A) no roots (B) 2 real r",
+      "caption": "GATE 2014 Set 1 — GA Q.5 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.5 T he roots of are real and positive. a, b and c are real. Then has 2 A 2 𝑎𝑎𝑥𝑥 +𝑏𝑏𝑥𝑥+𝑐𝑐 = 0 𝑎𝑎𝑥𝑥 +𝑏𝑏|𝑥𝑥|+𝑐𝑐 = 0 (A) no roots (B) 2 real roots (C) 3 real roots G (D) 4 real roots ( Q. 6 – Q. 10 carry two marks each. 7 "
+  },
+  {
+    "id": "2014-set1-ga-06",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 6,
+    "subject": "General Aptitude",
+    "topic": "GA Q.6",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.6** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q06.png",
+      "alt": "GATE 2014 Set 1 GA Question 6: Q.6 T he Palghat Gap (or Palakkad Gap), a region about 30 km wide in the southern part of the Western A Ghats in India, is lower than the hi",
+      "caption": "GATE 2014 Set 1 — GA Q.6 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 T he Palghat Gap (or Palakkad Gap), a region about 30 km wide in the southern part of the Western A Ghats in India, is lower than the hilly terrain to its north and south. The exact reasons for the formation of this "
+  },
+  {
+    "id": "2014-set1-ga-07",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 7,
+    "subject": "General Aptitude",
+    "topic": "GA Q.7",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.7** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q07.png",
+      "alt": "GATE 2014 Set 1 GA Question 7: Q.7 G eneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such as depression and schizophrenia,",
+      "caption": "GATE 2014 Set 1 — GA Q.7 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.7 G eneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such as depression and schizophrenia, and consequently, that doctors will be able to eradicate these diseases through"
+  },
+  {
+    "id": "2014-set1-ga-08",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 8,
+    "subject": "General Aptitude",
+    "topic": "GA Q.8",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.8** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q08.png",
+      "alt": "GATE 2014 Set 1 GA Question 8: Q.8 R ound-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare. In 4 addition, groups of 4 or more ge",
+      "caption": "GATE 2014 Set 1 — GA Q.8 (2 marks, NAT)"
+    },
+    "answer": 850,
+    "solution": "Official answer key (CS2014.pdf): **`850 to 850`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.8 R ound-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare. In 4 addition, groups of 4 or more get a discount of 5% on the total fare. If the one way single person fare is Rs 10"
+  },
+  {
+    "id": "2014-set1-ga-09",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 9,
+    "subject": "General Aptitude",
+    "topic": "GA Q.9",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.9** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q09.png",
+      "alt": "GATE 2014 Set 1 GA Question 9: Q.9 I n a survey, 300 respondents were asked whether they own a vehicle 0or not. If yes, they were further asked to mention whether they own",
+      "caption": "GATE 2014 Set 1 — GA Q.9 (2 marks, NAT)"
+    },
+    "answer": 48,
+    "solution": "Official answer key (CS2014.pdf): **`48 to 48`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.9 I n a survey, 300 respondents were asked whether they own a vehicle 0or not. If yes, they were further asked to mention whether they own a car or scooter or both. Their responses are tabulated below. What percent of "
+  },
+  {
+    "id": "2014-set1-ga-10",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "GA",
+    "questionNumber": 10,
+    "subject": "General Aptitude",
+    "topic": "GA Q.10",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · GA Q.10** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q10.png",
+      "alt": "GATE 2014 Set 1 GA Question 10: Q.10 W hen a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight lines to its corners, how many (",
+      "caption": "GATE 2014 Set 1 — GA Q.10 (2 marks, NAT)"
+    },
+    "answer": 6,
+    "solution": "Official answer key (CS2014.pdf): **`6 to 6`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.10 W hen a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight lines to its corners, how many (new) Ginternal planes are created with these lines? _____________ ( END OF THE Q"
+  },
+  {
+    "id": "2014-set1-cs-01",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 1,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.1 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.1** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q11.png",
+      "alt": "GATE 2014 Set 1 CS Question 1: Q.1 Consider the statement “Not all that glitters is gold” Predicate (cid:1859)(cid:1864)(cid:1861)(cid:1872)(cid:1872)(cid:1857)(cid:1870)(",
+      "caption": "GATE 2014 Set 1 — CS Q.1 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.1 Consider the statement “Not all that glitters is gold” Predicate (cid:1859)(cid:1864)(cid:1861)(cid:1872)(cid:1872)(cid:1857)(cid:1870)(cid:1871)((cid:1876)) is true if (cid:1876) glitters and predicate (cid:1859)(ci"
+  },
+  {
+    "id": "2014-set1-cs-02",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 2,
+    "subject": "Algorithms",
+    "topic": "CS Q.2 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.2** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q12.png",
+      "alt": "GATE 2014 Set 1 CS Question 2: Q.2 Suppose you break a stick of unit length at a point chosen unifo rmly at random. Then the expected length of the shorter stick is ______",
+      "caption": "GATE 2014 Set 1 — CS Q.2 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": 0.24,
+      "max": 0.27
+    },
+    "solution": "Official answer key (CS2014.pdf): **`0.24 to 0.27`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.2 Suppose you break a stick of unit length at a point chosen unifo rmly at random. Then the expected length of the shorter stick is ________ . E"
+  },
+  {
+    "id": "2014-set1-cs-03",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 3,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.3 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.3** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q13.png",
+      "alt": "GATE 2014 Set 1 CS Question 3: Q.3 Let G=(V,E) be a directed graph where V is the set of vertices and E the set of edges. Then which T one of the following graphs has the ",
+      "caption": "GATE 2014 Set 1 — CS Q.3 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.3 Let G=(V,E) be a directed graph where V is the set of vertices and E the set of edges. Then which T one of the following graphs has the same strongly connected components as G ? (A) (cid:1833) =((cid:1848),(cid:1831)"
+  },
+  {
+    "id": "2014-set1-cs-04",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 4,
+    "subject": "Algorithms",
+    "topic": "CS Q.4 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.4** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q14.png",
+      "alt": "GATE 2014 Set 1 CS Question 4: Q.4 Consider the following system of equations: 3x + 2y = 1 1 4x + 7z = 1 x + y + z = 3 0 x – 2y + 7z = 0 S The number of solutions for this",
+      "caption": "GATE 2014 Set 1 — CS Q.4 (1 mark, NAT)"
+    },
+    "answer": 1,
+    "solution": "Official answer key (CS2014.pdf): **`1 to 1`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.4 Consider the following system of equations: 3x + 2y = 1 1 4x + 7z = 1 x + y + z = 3 0 x – 2y + 7z = 0 S The number of solutions for this system is __________________"
+  },
+  {
+    "id": "2014-set1-cs-05",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 5,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.5 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.5** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q15.png",
+      "alt": "GATE 2014 Set 1 CS Question 5: Q.5 CThe value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues of a 4-by-4 symmetric positive defi",
+      "caption": "GATE 2014 Set 1 — CS Q.5 (1 mark, NAT)"
+    },
+    "answer": 0,
+    "solution": "Official answer key (CS2014.pdf): **`0 to 0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.5 CThe value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues of a 4-by-4 symmetric positive definite matrix is _____________________. CS 1/14"
+  },
+  {
+    "id": "2014-set1-cs-06",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 6,
+    "subject": "Digital Logic",
+    "topic": "CS Q.6 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.6** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q16.png",
+      "alt": "GATE 2014 Set 1 CS Question 6: Q.6 Let the function sinθ cos (cid:2016) tan(cid:2016) (cid:1858)((cid:2016))=(cid:4718)sin( (cid:2024) 6) cos( (cid:2024) 6) tan( (cid:2024",
+      "caption": "GATE 2014 Set 1 — CS Q.6 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.6 Let the function sinθ cos (cid:2016) tan(cid:2016) (cid:1858)((cid:2016))=(cid:4718)sin( (cid:2024) 6) cos( (cid:2024) 6) tan( (cid:2024) 6) (cid:3415) (cid:3415) (cid:3415) (cid:4718) sin( (cid:2024) ) cos( (cid:202"
+  },
+  {
+    "id": "2014-set1-cs-07",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 7,
+    "subject": "Digital Logic",
+    "topic": "CS Q.7 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.7** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q17.png",
+      "alt": "GATE 2014 Set 1 CS Question 7: Q.7 Consider the following Boolean expression for F: 2 (cid:1832)((cid:1842),(cid:1843),(cid:1844),(cid:1845))=(cid:1842)(cid:1843)+(cid:184",
+      "caption": "GATE 2014 Set 1 — CS Q.7 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.7 Consider the following Boolean expression for F: 2 (cid:1832)((cid:1842),(cid:1843),(cid:1844),(cid:1845))=(cid:1842)(cid:1843)+(cid:1842)(cid:3364)(cid:1843)(cid:1844)+(cid:1842) (cid:3364)(cid:1843)(cid:1844)(cid:3"
+  },
+  {
+    "id": "2014-set1-cs-08",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 8,
+    "subject": "Digital Logic",
+    "topic": "CS Q.8 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.8** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q18.png",
+      "alt": "GATE 2014 Set 1 CS Question 8: Q.8 The base (or radix) of the number system suAch that the following equation holds is____________. 312 G =13.1 20",
+      "caption": "GATE 2014 Set 1 — CS Q.8 (1 mark, NAT)"
+    },
+    "answer": 5,
+    "solution": "Official answer key (CS2014.pdf): **`5 to 5`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.8 The base (or radix) of the number system suAch that the following equation holds is____________. 312 G =13.1 20"
+  },
+  {
+    "id": "2014-set1-cs-09",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 9,
+    "subject": "Algorithms",
+    "topic": "CS Q.9 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.9** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q19.png",
+      "alt": "GATE 2014 Set 1 CS Question 9: Q.9 A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of ( which is 32 bits long. It needs to su",
+      "caption": "GATE 2014 Set 1 — CS Q.9 (1 mark, NAT)"
+    },
+    "answer": 16383,
+    "solution": "Official answer key (CS2014.pdf): **`16383 to 16383`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.9 A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of ( which is 32 bits long. It needs to support 45 instructions, which have an immediate operand in addition to two regist"
+  },
+  {
+    "id": "2014-set1-cs-10",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 10,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.10 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.10** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q20.png",
+      "alt": "GATE 2014 Set 1 CS Question 10: Q.10 Consider the0 following program in C language: #include <stdio.h> S main() C { int i; int *pi = &i; scanf(“%d”,pi); printf(“%d\\n”, i+5)",
+      "caption": "GATE 2014 Set 1 — CS Q.10 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.10 Consider the0 following program in C language: #include <stdio.h> S main() C { int i; int *pi = &i; scanf(“%d”,pi); printf(“%d\\n”, i+5); } Which one of the following statements is TRUE? (A) Compilation fails. (B) Ex"
+  },
+  {
+    "id": "2014-set1-cs-11",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 11,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.11 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.11** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q21.png",
+      "alt": "GATE 2014 Set 1 CS Question 11: Q.11 Let (cid:1833)(cid:1833) be a graph wwith (cid:1866) verticees and (cid:1865) edgges. What is thhe tightest uppper bound onn the runnin",
+      "caption": "GATE 2014 Set 1 — CS Q.11 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.11 Let (cid:1833)(cid:1833) be a graph wwith (cid:1866) verticees and (cid:1865) edgges. What is thhe tightest uppper bound onn the running time of Deepth First Seaarch on (cid:1833), whhen (cid:1833) is repreesented a"
+  },
+  {
+    "id": "2014-set1-cs-12",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 12,
+    "subject": "Algorithms",
+    "topic": "CS Q.12 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.12** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q22.png",
+      "alt": "GATE 2014 Set 1 CS Question 12: Q.12 Conssider a rootedd (cid:1866) node binarry tree repressented using ppointers. Thee best upper bbound on the time requiired to determmi",
+      "caption": "GATE 2014 Set 1 — CS Q.12 (1 mark, NAT)"
+    },
+    "answer": 1,
+    "solution": "Official answer key (CS2014.pdf): **`1 to 1`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.12 Conssider a rootedd (cid:1866) node binarry tree repressented using ppointers. Thee best upper bbound on the time requiired to determmine the nummber of subtreees having exxactly 4 nodees is (cid:1841)((cid:1866)(ci"
+  },
+  {
+    "id": "2014-set1-cs-13",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 13,
+    "subject": "Algorithms",
+    "topic": "CS Q.13 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.13** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q23.png",
+      "alt": "GATE 2014 Set 1 CS Question 13: Q.13 Conssider the direccted graph givven below. 0 2 E T Whicch one of the following is TTRUE? A (A) The graph ddoes not have any topologica",
+      "caption": "GATE 2014 Set 1 — CS Q.13 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.13 Conssider the direccted graph givven below. 0 2 E T Whicch one of the following is TTRUE? A (A) The graph ddoes not have any topological ordering. G (B) Both PQRS and SRQP arre topologicall orderings. (C) Both PSRQ "
+  },
+  {
+    "id": "2014-set1-cs-14",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 14,
+    "subject": "Algorithms",
+    "topic": "CS Q.14 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.14** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q24.png",
+      "alt": "GATE 2014 Set 1 CS Question 14: Q.14 Let (cid:1842)(cid:1842) be a quicksoo1rt program to sort numbers in ascendinng order usingg the first elemment as the pivott. Let (cid",
+      "caption": "GATE 2014 Set 1 — CS Q.14 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.14 Let (cid:1842)(cid:1842) be a quicksoo1rt program to sort numbers in ascendinng order usingg the first elemment as the pivott. Let (cid:1872) and (cid:1872) be the nummber of compparisons madee by (cid:1842) for the"
+  },
+  {
+    "id": "2014-set1-cs-15",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 15,
+    "subject": "Algorithms",
+    "topic": "CS Q.15 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.15** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q25.png",
+      "alt": "GATE 2014 Set 1 CS Question 15: Q.15 CWhicch one of the following is TTRUE? (A) TThe language (cid:1838) ={(cid:1853)(cid:3041)(cid:1854)(cid:3041) | (cid:1866) ≥0}is reegu",
+      "caption": "GATE 2014 Set 1 — CS Q.15 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.15 CWhicch one of the following is TTRUE? (A) TThe language (cid:1838) ={(cid:1853)(cid:3041)(cid:1854)(cid:3041) | (cid:1866) ≥0}is reegular. (B) TThe language (cid:1838) ={(cid:1853)(cid:3041) | (cid:1866) (cid:1861)"
+  },
+  {
+    "id": "2014-set1-cs-16",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 16,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.16 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.16** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q26.png",
+      "alt": "GATE 2014 Set 1 CS Question 16: Q.16 Consider the finite automaton in the following figure. 0,1 1 1 0,1 0,1 (cid:1869) (cid:1869) (cid:1869) (cid:1869) (cid:2868) (cid:2869",
+      "caption": "GATE 2014 Set 1 — CS Q.16 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.16 Consider the finite automaton in the following figure. 0,1 1 1 0,1 0,1 (cid:1869) (cid:1869) (cid:1869) (cid:1869) (cid:2868) (cid:2869) (cid:2870) (cid:2871) ) What is the set of reachable states for the input stri"
+  },
+  {
+    "id": "2014-set1-cs-17",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 17,
+    "subject": "Compiler Design",
+    "topic": "CS Q.17 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.17** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q27.png",
+      "alt": "GATE 2014 Set 1 CS Question 17: Q.17 Which one of the following is FALSE? T (A) A basic block is a sequence of instructions where control enters the sequence at the beginni",
+      "caption": "GATE 2014 Set 1 — CS Q.17 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.17 Which one of the following is FALSE? T (A) A basic block is a sequence of instructions where control enters the sequence at the beginning and exits at the end. A (B) Available expression analysis can be used for com"
+  },
+  {
+    "id": "2014-set1-cs-18",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 18,
+    "subject": "Algorithms",
+    "topic": "CS Q.18 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.18** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q28.png",
+      "alt": "GATE 2014 Set 1 CS Question 18: Q.18 Match the following: 1 1) Waterfall model a) Specifications can be developed 0 incrementally 2) Evolutionary model b) Requirements comp",
+      "caption": "GATE 2014 Set 1 — CS Q.18 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.18 Match the following: 1 1) Waterfall model a) Specifications can be developed 0 incrementally 2) Evolutionary model b) Requirements compromises are inevitable S 3) Component-based software engineering c) Explicit rec"
+  },
+  {
+    "id": "2014-set1-cs-19",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 19,
+    "subject": "Operating Systems",
+    "topic": "CS Q.19 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.19** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q29.png",
+      "alt": "GATE 2014 Set 1 CS Question 19: Q.19 Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder 100, and there is a queue of disk ac",
+      "caption": "GATE 2014 Set 1 — CS Q.19 (1 mark, NAT)"
+    },
+    "answer": 3,
+    "solution": "Official answer key (CS2014.pdf): **`3 to 3`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.19 Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder 100, and there is a queue of disk access requests for cylinders 30, 85, 90, 100, 105, 110, 135 and 145. If Shortest-"
+  },
+  {
+    "id": "2014-set1-cs-20",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 20,
+    "subject": "Operating Systems",
+    "topic": "CS Q.20 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.20** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q30.png",
+      "alt": "GATE 2014 Set 1 CS Question 20: Q.20 Which one of the following is FALSE? ) (A) User level threads are not scheduled by the kernel. 4 (B) When a user level thread is blocke",
+      "caption": "GATE 2014 Set 1 — CS Q.20 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.20 Which one of the following is FALSE? ) (A) User level threads are not scheduled by the kernel. 4 (B) When a user level thread is blocked, all other threads of its process are blocked. (C) Context switching between u"
+  },
+  {
+    "id": "2014-set1-cs-21",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 21,
+    "subject": "DBMS",
+    "topic": "CS Q.21 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.21** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q31.png",
+      "alt": "GATE 2014 Set 1 CS Question 21: Q.21 Consider the relation scheme (cid:1844) =((cid:1831),(cid:1832),(cid:1833),(cid:1834),(cid:1835),(cid:1836),(cid:1837),(cid:1838),(cid:",
+      "caption": "GATE 2014 Set 1 — CS Q.21 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.21 Consider the relation scheme (cid:1844) =((cid:1831),(cid:1832),(cid:1833),(cid:1834),(cid:1835),(cid:1836),(cid:1837),(cid:1838),(cid:1839),(cid:1840)) and the2 set of functional dependencies {{(cid:1831),(cid:1832"
+  },
+  {
+    "id": "2014-set1-cs-22",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 22,
+    "subject": "DBMS",
+    "topic": "CS Q.22 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.22** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q32.png",
+      "alt": "GATE 2014 Set 1 CS Question 22: Q.22 Given the following statements: S1: A foreign key declaration caAn always be replaced by an equivalent check assertion in SQL. S2: Give",
+      "caption": "GATE 2014 Set 1 — CS Q.22 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.22 Given the following statements: S1: A foreign key declaration caAn always be replaced by an equivalent check assertion in SQL. S2: Given the table R(aG,b,c) where a and b together form the primary key, the following"
+  },
+  {
+    "id": "2014-set1-cs-23",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 23,
+    "subject": "Computer Networks",
+    "topic": "CS Q.23 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.23** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q33.png",
+      "alt": "GATE 2014 Set 1 CS Question 23: Q.23 Consider the following three statements about link state and distance vector routing protocols, for a large network with 500 network no",
+      "caption": "GATE 2014 Set 1 — CS Q.23 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.23 Consider the following three statements about link state and distance vector routing protocols, for a large network with 500 network nodes and 4000 links. [S1] The computational overhead in link state protocols is h"
+  },
+  {
+    "id": "2014-set1-cs-24",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 24,
+    "subject": "Algorithms",
+    "topic": "CS Q.24 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.24** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q34.png",
+      "alt": "GATE 2014 Set 1 CS Question 24: Q.24 Which of the following are used to generate a message digest by the network security protocols? 2 (P) RSA (Q) SHA-1 (R) DES (S) MD5 (A)",
+      "caption": "GATE 2014 Set 1 — CS Q.24 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.24 Which of the following are used to generate a message digest by the network security protocols? 2 (P) RSA (Q) SHA-1 (R) DES (S) MD5 (A) P and R only (B) Q and R only E (C) Q and S only (D) R and S only T"
+  },
+  {
+    "id": "2014-set1-cs-25",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 25,
+    "subject": "Computer Networks",
+    "topic": "CS Q.25 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.25** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q35.png",
+      "alt": "GATE 2014 Set 1 CS Question 25: Q.25 Identify the correct order in which the following actions take place in an interaction between a web browser and a web server. A 1. The",
+      "caption": "GATE 2014 Set 1 — CS Q.25 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.25 Identify the correct order in which the following actions take place in an interaction between a web browser and a web server. A 1. The web browser requests a webpage using HTTP. 2. The web browser establishes a TCP"
+  },
+  {
+    "id": "2014-set1-cs-26",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 26,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.26 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.26** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q36.png",
+      "alt": "GATE 2014 Set 1 CS Question 26: Q.26 Consider a token ring network with a length of 2 km having 10 stations including a monitoring Cstation. The propagation speed of the si",
+      "caption": "GATE 2014 Set 1 — CS Q.26 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 28.0,
+      "max": 30.0
+    },
+    "solution": "Official answer key (CS2014.pdf): **`28 to 30`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.26 Consider a token ring network with a length of 2 km having 10 stations including a monitoring Cstation. The propagation speed of the signal is 2×10(cid:2876) m/s and the token transmission time is ignored. If each s"
+  },
+  {
+    "id": "2014-set1-cs-27",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 27,
+    "subject": "Computer Networks",
+    "topic": "CS Q.27 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.27** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q37.png",
+      "alt": "GATE 2014 Set 1 CS Question 27: Q.27 Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round trip time of the connection is 100 msec",
+      "caption": "GATE 2014 Set 1 — CS Q.27 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 1100.0,
+      "max": 1300.0
+    },
+    "solution": "Official answer key (CS2014.pdf): **`1100 to 1300`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.27 Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round trip time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken (in msec) by the TCP "
+  },
+  {
+    "id": "2014-set1-cs-28",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 28,
+    "subject": "Computer Networks",
+    "topic": "CS Q.28 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.28** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q38.png",
+      "alt": "GATE 2014 Set 1 CS Question 28: Q.28 Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a 1.5 Mbps link with a one-way laten",
+      "caption": "GATE 2014 Set 1 — CS Q.28 (2 marks, NAT)"
+    },
+    "answer": 5,
+    "solution": "Official answer key (CS2014.pdf): **`5 to 5`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.28 Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a 1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the minimum number of bits "
+  },
+  {
+    "id": "2014-set1-cs-29",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 29,
+    "subject": "DBMS",
+    "topic": "CS Q.29 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.29** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q39.png",
+      "alt": "GATE 2014 Set 1 CS Question 29: Q.29 Consider the following four schedules due to three transactions (indicated by the subscript) using read and write on a data item x, den",
+      "caption": "GATE 2014 Set 1 — CS Q.29 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.29 Consider the following four schedules due to three transactions (indicated by the subscript) using read and write on a data item x, denoted by r(x) and w(x) respectively. Which one of them is conflict serializable? "
+  },
+  {
+    "id": "2014-set1-cs-30",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 30,
+    "subject": "DBMS",
+    "topic": "CS Q.30 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.30** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q40.png",
+      "alt": "GATE 2014 Set 1 CS Question 30: Q.30 Given the following two statements: 2 S1: Every table with two single-valued attributes is in 1NF, 2NF, 3NF and BCNF. S2: AB→C, D→E, E→",
+      "caption": "GATE 2014 Set 1 — CS Q.30 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.30 Given the following two statements: 2 S1: Every table with two single-valued attributes is in 1NF, 2NF, 3NF and BCNF. S2: AB→C, D→E, E→C is a minimal cover for the set of func tional dependencies AB→C, D→E, AB→E, E→"
+  },
+  {
+    "id": "2014-set1-cs-31",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 31,
+    "subject": "Operating Systems",
+    "topic": "CS Q.31 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.31** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q41.png",
+      "alt": "GATE 2014 Set 1 CS Question 31: Q.31 An operating system uses the Banker’s algorithm for deadlock avoidance when managing the allocation of three resource types X, Y, and Z",
+      "caption": "GATE 2014 Set 1 — CS Q.31 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.31 An operating system uses the Banker’s algorithm for deadlock avoidance when managing the allocation of three resource types X, Y, and Z to three processes P0, P1, and P2. The table given below presents the current s"
+  },
+  {
+    "id": "2014-set1-cs-32",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 32,
+    "subject": "Operating Systems",
+    "topic": "CS Q.32 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.32** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q42.png",
+      "alt": "GATE 2014 Set 1 CS Question 32: Q.32 Consider the following set of procesG ses that need to be scheduled on a single CPU. All the times are given in milliseconds. Proc(ess ",
+      "caption": "GATE 2014 Set 1 — CS Q.32 (2 marks, NAT)"
+    },
+    "answer": 7.2,
+    "solution": "Official answer key (CS2014.pdf): **`7.2 to 7.2`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.32 Consider the following set of procesG ses that need to be scheduled on a single CPU. All the times are given in milliseconds. Proc(ess Name Arrival Time Execution Time A 0 6 1 B 3 2 C 5 4 0 D 7 6 E 10 3 S Using the "
+  },
+  {
+    "id": "2014-set1-cs-33",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 33,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.33 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.33** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q43.png",
+      "alt": "GATE 2014 Set 1 CS Question 33: Q.33 Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3, 4, 2, 1, 5, 3, 2, 4, 6, the num",
+      "caption": "GATE 2014 Set 1 — CS Q.33 (2 marks, NAT)"
+    },
+    "answer": 7,
+    "solution": "Official answer key (CS2014.pdf): **`7 to 7`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.33 Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3, 4, 2, 1, 5, 3, 2, 4, 6, the number of page faults using the optimal replacement policy is__________."
+  },
+  {
+    "id": "2014-set1-cs-34",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 34,
+    "subject": "Compiler Design",
+    "topic": "CS Q.34 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.34** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q44.png",
+      "alt": "GATE 2014 Set 1 CS Question 34: Q.34 A canonical set of items is given below (cid:1845) ⟶(cid:1838).>(cid:1844) (cid:1843) ⟶(cid:1844). On input symbol < the set has (A) a ",
+      "caption": "GATE 2014 Set 1 — CS Q.34 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.34 A canonical set of items is given below (cid:1845) ⟶(cid:1838).>(cid:1844) (cid:1843) ⟶(cid:1844). On input symbol < the set has (A) a shift-reduce conflict and a reduce-reduce conflict. (B) a shift-reduce conflict "
+  },
+  {
+    "id": "2014-set1-cs-35",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 35,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.35 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.35** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q45.png",
+      "alt": "GATE 2014 Set 1 CS Question 35: Q.35 Let (cid:1838) be a language and (cid:1838)(cid:3364) be its complement. Which one of the following is NOT a viable possibility? (A) Ne",
+      "caption": "GATE 2014 Set 1 — CS Q.35 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.35 Let (cid:1838) be a language and (cid:1838)(cid:3364) be its complement. Which one of the following is NOT a viable possibility? (A) Neither (cid:1838) nor (cid:1838)(cid:3364) is recursively enumerable (r.e.). (B) "
+  },
+  {
+    "id": "2014-set1-cs-36",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 36,
+    "subject": "Theory of Computation",
+    "topic": "CS Q.36 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.36** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q46.png",
+      "alt": "GATE 2014 Set 1 CS Question 36: Q.36 Which of the regular expressions given below represent the following DFA? 0 0 0 1 2 1 E I) 0*1(1+00*1)* II) 0*1*1+11*0*1 III) (0+1)*1 T",
+      "caption": "GATE 2014 Set 1 — CS Q.36 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.36 Which of the regular expressions given below represent the following DFA? 0 0 0 1 2 1 E I) 0*1(1+00*1)* II) 0*1*1+11*0*1 III) (0+1)*1 T (A) I and II only (B) I and III only A (C) II and III only (D) I, II, and III"
+  },
+  {
+    "id": "2014-set1-cs-37",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 37,
+    "subject": "Algorithms",
+    "topic": "CS Q.37 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.37** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q47.png",
+      "alt": "GATE 2014 Set 1 CS Question 37: Q.37 There are 5 bags labeled 1 to 5. AGll the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have ",
+      "caption": "GATE 2014 Set 1 — CS Q.37 (2 marks, NAT)"
+    },
+    "answer": 12,
+    "solution": "Official answer key (CS2014.pdf): **`12 to 12`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.37 There are 5 bags labeled 1 to 5. AGll the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have coins of weight 11 gm. I pick 1, 2, 4, 8, 16 coins respectively from bags 1 to 5"
+  },
+  {
+    "id": "2014-set1-cs-38",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 38,
+    "subject": "Algorithms",
+    "topic": "CS Q.38 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.38** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q48.png",
+      "alt": "GATE 2014 Set 1 CS Question 38: Q.38 Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a given graph. In this scenario, which ",
+      "caption": "GATE 2014 Set 1 — CS Q.38 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2014.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.38 Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a given graph. In this scenario, which one of the following represents the correct Venn diagram of the complexity class"
+  },
+  {
+    "id": "2014-set1-cs-39",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 39,
+    "subject": "Algorithms",
+    "topic": "CS Q.39 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.39** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q49.png",
+      "alt": "GATE 2014 Set 1 CS Question 39: Q.39 The minimum number of comparisons required to find the minimum and the maximum of 100 A numbers is _________________.",
+      "caption": "GATE 2014 Set 1 — CS Q.39 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 147.1,
+      "max": 148.1
+    },
+    "solution": "Official answer key (CS2014.pdf): **`147.1 to 148.1`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.39 The minimum number of comparisons required to find the minimum and the maximum of 100 A numbers is _________________."
+  },
+  {
+    "id": "2014-set1-cs-40",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 40,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.40 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.40** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q50.png",
+      "alt": "GATE 2014 Set 1 CS Question 40: Q.40 G Consider a hash table with 9 slots. The hash function is ℎ((cid:1863)) = (cid:1863)(cid:1865)(cid:1867)(cid:1856) 9. The collisions a",
+      "caption": "GATE 2014 Set 1 — CS Q.40 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.40 G Consider a hash table with 9 slots. The hash function is ℎ((cid:1863)) = (cid:1863)(cid:1865)(cid:1867)(cid:1856) 9. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, "
+  },
+  {
+    "id": "2014-set1-cs-41",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 41,
+    "subject": "Programming & Data Structures",
+    "topic": "CS Q.41 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.41** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q51.png",
+      "alt": "GATE 2014 Set 1 CS Question 41: Q.41 Consider the following C function in which size is the number of elements in the array E: int MyX(int *E, unsigned int size) { int Y = ",
+      "caption": "GATE 2014 Set 1 — CS Q.41 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.41 Consider the following C function in which size is the number of elements in the array E: int MyX(int *E, unsigned int size) { int Y = 0; int Z; int i, j, k; for(i = 0; i < size; i++) Y = Y + E[i]; ) 4 for(i = 0; i "
+  },
+  {
+    "id": "2014-set1-cs-42",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 42,
+    "subject": "Algorithms",
+    "topic": "CS Q.42 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.42** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q52.png",
+      "alt": "GATE 2014 Set 1 CS Question 42: Q.42 Consider the follow1ing pseudo code. What is the total number of multiplications to be performed? D = 2 0 for i = 1 to n do for j = i t",
+      "caption": "GATE 2014 Set 1 — CS Q.42 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.42 Consider the follow1ing pseudo code. What is the total number of multiplications to be performed? D = 2 0 for i = 1 to n do for j = i to n do S for k = j + 1 to n do D = D * 3 C(A) Half of the product of the 3 conse"
+  },
+  {
+    "id": "2014-set1-cs-43",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 43,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.43 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.43** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q53.png",
+      "alt": "GATE 2014 Set 1 CS Question 43: Q.43 Consider a 6-stage instruction pipeline, where all stages are perfectly balanced.Assume that there is no cycle-time overhead of pipelin",
+      "caption": "GATE 2014 Set 1 — CS Q.43 (2 marks, NAT)"
+    },
+    "answer": 4,
+    "solution": "Official answer key (CS2014.pdf): **`4 to 4`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.43 Consider a 6-stage instruction pipeline, where all stages are perfectly balanced.Assume that there is no cycle-time overhead of pipelining. When an application is executing on this 6-stage pipeline, the speedup achi"
+  },
+  {
+    "id": "2014-set1-cs-44",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 44,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.44 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.44** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q54.png",
+      "alt": "GATE 2014 Set 1 CS Question 44: Q.44 An aaccess sequennce of cache bblock addressees is of lengthh N and contaains n uniquee block addressses. The nnumber of unnique block ",
+      "caption": "GATE 2014 Set 1 — CS Q.44 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.44 An aaccess sequennce of cache bblock addressees is of lengthh N and contaains n uniquee block addressses. The nnumber of unnique block adddresses betwween two conssecutive accesses to the saame block adddress is boo"
+  },
+  {
+    "id": "2014-set1-cs-45",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 45,
+    "subject": "Digital Logic",
+    "topic": "CS Q.45 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.45** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q55.png",
+      "alt": "GATE 2014 Set 1 CS Question 45: Q.45 Conssider the 4-to--1 multiplexer with two select lines (cid:1845) aand (cid:1845) given bbelow. ) (cid:2869) (cid:2868) 4 1 0 2 E T Th",
+      "caption": "GATE 2014 Set 1 — CS Q.45 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.45 Conssider the 4-to--1 multiplexer with two select lines (cid:1845) aand (cid:1845) given bbelow. ) (cid:2869) (cid:2868) 4 1 0 2 E T The mminimal sum-of-products form of the BBAoolean expreession for the output F of"
+  },
+  {
+    "id": "2014-set1-cs-46",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 46,
+    "subject": "Algorithms",
+    "topic": "CS Q.46 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.46** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q56.png",
+      "alt": "GATE 2014 Set 1 CS Question 46: Q.46 The ffunction (cid:1858)((cid:1876)))=(cid:1876)sin(cid:1876) saatisfies the folllowing equattion: (cid:1858)(cid:4593)(cid:4593)((cid:",
+      "caption": "GATE 2014 Set 1 — CS Q.46 (2 marks, NAT)"
+    },
+    "answer": -2,
+    "solution": "Official answer key (CS2014.pdf): **`-2 to -2`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.46 The ffunction (cid:1858)((cid:1876)))=(cid:1876)sin(cid:1876) saatisfies the folllowing equattion: (cid:1858)(cid:4593)(cid:4593)((cid:1876))++(cid:1858)((cid:1876))+(cid:1872)coos(cid:1876) =0. The valuee of (cid:1"
+  },
+  {
+    "id": "2014-set1-cs-47",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 47,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.47 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.47** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q57.png",
+      "alt": "GATE 2014 Set 1 CS Question 47: Q.47 A funnSction (cid:1858)((cid:1876)) is continuous in the intervaal (cid:4670)0,2(cid:4671). It is kknown that (cid:1858)((0)=(cid:1858)",
+      "caption": "GATE 2014 Set 1 — CS Q.47 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2014.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.47 A funnSction (cid:1858)((cid:1876)) is continuous in the intervaal (cid:4670)0,2(cid:4671). It is kknown that (cid:1858)((0)=(cid:1858)(2)==−1 and (cid:1858)(1)=1. Which one of the following statemments must bbe tru"
+  },
+  {
+    "id": "2014-set1-cs-48",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 48,
+    "subject": "Engineering Mathematics",
+    "topic": "CS Q.48 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.48** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q58.png",
+      "alt": "GATE 2014 Set 1 CS Question 48: Q.48 Fourr fair six-sidedd dice are rolled. The probbability that thhe sum of thee results beingg 22 is (cid:1850) (cid:3415) . 12296 The vv",
+      "caption": "GATE 2014 Set 1 — CS Q.48 (2 marks, NAT)"
+    },
+    "answer": 10,
+    "solution": "Official answer key (CS2014.pdf): **`10 to 10`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.48 Fourr fair six-sidedd dice are rolled. The probbability that thhe sum of thee results beingg 22 is (cid:1850) (cid:3415) . 12296 The vvalue of (cid:1850) iss ______________."
+  },
+  {
+    "id": "2014-set1-cs-49",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 49,
+    "subject": "Algorithms",
+    "topic": "CS Q.49 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.49** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q59.png",
+      "alt": "GATE 2014 Set 1 CS Question 49: Q.49 A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of numbers with sum equal to n. For example, (",
+      "caption": "GATE 2014 Set 1 — CS Q.49 (2 marks, NAT)"
+    },
+    "answer": {
+      "min": 88.9,
+      "max": 89.1
+    },
+    "solution": "Official answer key (CS2014.pdf): **`88.9 to 89.1`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.49 A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of numbers with sum equal to n. For example, (1,1,2) is a 4-pennant. The set of all possible 1-pennants is {(1)}, the set of a"
+  },
+  {
+    "id": "2014-set1-cs-50",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 50,
+    "subject": "Algorithms",
+    "topic": "CS Q.50 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.50** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q60.png",
+      "alt": "GATE 2014 Set 1 CS Question 50: Q.50 Let (cid:1845) denote the set of all functions (cid:1858):{0,1}(cid:2872) →{0,1}. Denote by (cid:1840) the number of functions from (ci",
+      "caption": "GATE 2014 Set 1 — CS Q.50 (2 marks, NAT)"
+    },
+    "answer": 16,
+    "solution": "Official answer key (CS2014.pdf): **`16 to 16`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.50 Let (cid:1845) denote the set of all functions (cid:1858):{0,1}(cid:2872) →{0,1}. Denote by (cid:1840) the number of functions from (cid:1845) to the set {0,1}. The value of (cid:1864)(cid:1867)(cid:1859) (cid:1864)"
+  },
+  {
+    "id": "2014-set1-cs-51",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 51,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.51 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.51** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q61.png",
+      "alt": "GATE 2014 Set 1 CS Question 51: Q.51 Consider an undirected graph (cid:1833) where self-loops are not allowed. The vertex set of (cid:1833) is {4((cid:1861),(cid:1862)):1≤ ",
+      "caption": "GATE 2014 Set 1 — CS Q.51 (2 marks, NAT)"
+    },
+    "answer": 506,
+    "solution": "Official answer key (CS2014.pdf): **`506 to 506`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.51 Consider an undirected graph (cid:1833) where self-loops are not allowed. The vertex set of (cid:1833) is {4((cid:1861),(cid:1862)):1≤ (cid:1861) ≤12,1≤(cid:1862) ≤12}. There is an edge between ((cid:1853),(cid:1854"
+  },
+  {
+    "id": "2014-set1-cs-52",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 52,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.52 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.52** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q62.png",
+      "alt": "GATE 2014 Set 1 CS Question 52: Q.52 An ordered (cid:1866)-tuple ((cid:1856) ,(cid:1856) ,…,(cid:1856) ) with (cid:1856) ≥(cid:1856) ≥⋯≥(cid:1856) is called graph0ic if the",
+      "caption": "GATE 2014 Set 1 — CS Q.52 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2014.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.52 An ordered (cid:1866)-tuple ((cid:1856) ,(cid:1856) ,…,(cid:1856) ) with (cid:1856) ≥(cid:1856) ≥⋯≥(cid:1856) is called graph0ic if there exists a simple (cid:2869) (cid:2870) (cid:3041) (cid:2869) (cid:2870) (cid:3"
+  },
+  {
+    "id": "2014-set1-cs-53",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 53,
+    "subject": "Discrete Mathematics",
+    "topic": "CS Q.53 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.53** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q63.png",
+      "alt": "GATE 2014 Set 1 CS Question 53: Q.53 Which one of the following propositional logic forTmulas is TRUE when exactly two of (cid:1868), (cid:1869), and (cid:1870) are TRUE? (",
+      "caption": "GATE 2014 Set 1 — CS Q.53 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.53 Which one of the following propositional logic forTmulas is TRUE when exactly two of (cid:1868), (cid:1869), and (cid:1870) are TRUE? (A) (cid:3435)((cid:1868) ↔(cid:1869))∧(cid:1870)(cid:3439)∨((cid:1868)∧(cid:1869"
+  },
+  {
+    "id": "2014-set1-cs-54",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 54,
+    "subject": "DBMS",
+    "topic": "CS Q.54 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.54** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q64.png",
+      "alt": "GATE 2014 Set 1 CS Question 54: Q.54 Given the following schema: employees(emp-id, first-name, last-name, hire-date, dept-id, salary) departments(dept-id, dept-name, manage",
+      "caption": "GATE 2014 Set 1 — CS Q.54 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2014.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Q.54 Given the following schema: employees(emp-id, first-name, last-name, hire-date, dept-id, salary) departments(dept-id, dept-name, manager-id, location-id) You want to display the last names and hire dates of all late"
+  },
+  {
+    "id": "2014-set1-cs-55",
+    "year": 2014,
+    "paperLabel": "GATE 2014 Set 1",
+    "section": "CS",
+    "questionNumber": 55,
+    "subject": "Computer Organization & Architecture",
+    "topic": "CS Q.55 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2014.pdf",
+    "question": "**GATE 2014 Set 1 · CS Q.55** *(cropped directly from `CS2014.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2014-set1/q65.png",
+      "alt": "GATE 2014 Set 1 CS Question 55: Q.55 Consider two processors (cid:1842) and (cid:1842) executing the same instruction set. Assume that under identical (cid:2869) (cid:2870)",
+      "caption": "GATE 2014 Set 1 — CS Q.55 (2 marks, NAT)"
+    },
+    "answer": 1.6,
+    "solution": "Official answer key (CS2014.pdf): **`1.6 to 1.6`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Q.55 Consider two processors (cid:1842) and (cid:1842) executing the same instruction set. Assume that under identical (cid:2869) (cid:2870) conditions, for the same in(put, a program running on (cid:1842) takes 25% less"
+  }
+]

@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "2017-cs2-cs-01",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 1,
+    "subject": "Algorithms",
+    "topic": "CS Q.1 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.1** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q01.png",
+      "alt": "GATE 2017 CS-2 CS Question 1: Question Nu m b e r : 1 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.1 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Nu m b e r : 1 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-02",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 2,
+    "subject": "Algorithms",
+    "topic": "CS Q.2 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.2** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q02.png",
+      "alt": "GATE 2017 CS-2 CS Question 2: Question Number : 2 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.2 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 2 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-03",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 3,
+    "subject": "Algorithms",
+    "topic": "CS Q.3 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.3** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q03.png",
+      "alt": "GATE 2017 CS-2 CS Question 3: Question Number : 3 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.3 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 3 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-04",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 4,
+    "subject": "Algorithms",
+    "topic": "CS Q.4 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.4** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q04.png",
+      "alt": "GATE 2017 CS-2 CS Question 4: Question Number : 4 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.4 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 4 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-05",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 5,
+    "subject": "Algorithms",
+    "topic": "CS Q.5 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.5** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q05.png",
+      "alt": "GATE 2017 CS-2 CS Question 5: Question Number : 5 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.5 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 5 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-06",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 6,
+    "subject": "Algorithms",
+    "topic": "CS Q.6 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.6** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q06.png",
+      "alt": "GATE 2017 CS-2 CS Question 6: Question Num b e r : 6 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.6 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Num b e r : 6 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-07",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 7,
+    "subject": "Algorithms",
+    "topic": "CS Q.7 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.7** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q07.png",
+      "alt": "GATE 2017 CS-2 CS Question 7: Question Number : 7 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.7 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 7 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-08",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 8,
+    "subject": "Algorithms",
+    "topic": "CS Q.8 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.8** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q08.png",
+      "alt": "GATE 2017 CS-2 CS Question 8: Question Number : 8 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.8 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 8 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-09",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 9,
+    "subject": "Algorithms",
+    "topic": "CS Q.9 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.9** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q09.png",
+      "alt": "GATE 2017 CS-2 CS Question 9: Question Number : 9 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.9 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 9 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-10",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 10,
+    "subject": "Algorithms",
+    "topic": "CS Q.10 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.10** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q10.png",
+      "alt": "GATE 2017 CS-2 CS Question 10: Question Number : 10 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.10 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 10 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-11",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 11,
+    "subject": "Algorithms",
+    "topic": "CS Q.11 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.11** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q11.png",
+      "alt": "GATE 2017 CS-2 CS Question 11: Question Number : 11 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.11 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 11 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-12",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 12,
+    "subject": "Algorithms",
+    "topic": "CS Q.12 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.12** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q12.png",
+      "alt": "GATE 2017 CS-2 CS Question 12: Question Number : 12 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.12 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 12 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-13",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 13,
+    "subject": "Algorithms",
+    "topic": "CS Q.13 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.13** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q13.png",
+      "alt": "GATE 2017 CS-2 CS Question 13: Question Number : 13 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.13 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 13 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-14",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 14,
+    "subject": "Algorithms",
+    "topic": "CS Q.14 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.14** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q14.png",
+      "alt": "GATE 2017 CS-2 CS Question 14: Question Number : 14 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.14 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 14 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-15",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 15,
+    "subject": "Algorithms",
+    "topic": "CS Q.15 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.15** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q15.png",
+      "alt": "GATE 2017 CS-2 CS Question 15: Question Number : 15 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.15 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 15 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-16",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 16,
+    "subject": "Algorithms",
+    "topic": "CS Q.16 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.16** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q16.png",
+      "alt": "GATE 2017 CS-2 CS Question 16: Question Number : 16 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.16 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 16 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-17",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 17,
+    "subject": "Algorithms",
+    "topic": "CS Q.17 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.17** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q17.png",
+      "alt": "GATE 2017 CS-2 CS Question 17: Question Number : 17 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.17 (1 mark, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 17 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-18",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 18,
+    "subject": "Algorithms",
+    "topic": "CS Q.18 (Auto-tagged)",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.18** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q18.png",
+      "alt": "GATE 2017 CS-2 CS Question 18: Question Number : 18 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — CS Q.18 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 18 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-cs-19",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 19,
+    "subject": "Algorithms",
+    "topic": "CS Q.19 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.19** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q19.png",
+      "alt": "GATE 2017 CS-2 CS Question 19: Question Number : 19 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.19 (1 mark, NAT)"
+    },
+    "answer": 0,
+    "solution": "Official answer key (CS2 2017.pdf): **`0.0 to 0.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 19 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-20",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 20,
+    "subject": "Algorithms",
+    "topic": "CS Q.20 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.20** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q20.png",
+      "alt": "GATE 2017 CS-2 CS Question 20: Question Number : 20 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.20 (1 mark, NAT)"
+    },
+    "answer": 9,
+    "solution": "Official answer key (CS2 2017.pdf): **`9.0 to 9.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 20 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-21",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 21,
+    "subject": "Algorithms",
+    "topic": "CS Q.21 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.21** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q21.png",
+      "alt": "GATE 2017 CS-2 CS Question 21: Question Number : 21 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.21 (1 mark, NAT)"
+    },
+    "answer": {
+      "min": -0.01,
+      "max": 0.01
+    },
+    "solution": "Official answer key (CS2 2017.pdf): **`-0.01 to 0.01`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 21 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-22",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 22,
+    "subject": "Algorithms",
+    "topic": "CS Q.22 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.22** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q22.png",
+      "alt": "GATE 2017 CS-2 CS Question 22: Question Number : 22 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.22 (1 mark, NAT)"
+    },
+    "answer": 2,
+    "solution": "Official answer key (CS2 2017.pdf): **`2.0 to 2.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 22 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-23",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 23,
+    "subject": "Algorithms",
+    "topic": "CS Q.23 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.23** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q23.png",
+      "alt": "GATE 2017 CS-2 CS Question 23: Question Number : 23 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.23 (1 mark, NAT)"
+    },
+    "answer": 16,
+    "solution": "Official answer key (CS2 2017.pdf): **`16.0 to 16.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 23 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-24",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 24,
+    "subject": "Algorithms",
+    "topic": "CS Q.24 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.24** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q24.png",
+      "alt": "GATE 2017 CS-2 CS Question 24: Question Numb e r : 2 4 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.24 (1 mark, NAT)"
+    },
+    "answer": 8,
+    "solution": "Official answer key (CS2 2017.pdf): **`8.0 to 8.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Numb e r : 2 4 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-25",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 25,
+    "subject": "Algorithms",
+    "topic": "CS Q.25 (Auto-tagged)",
+    "marks": 1,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.25** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q25.png",
+      "alt": "GATE 2017 CS-2 CS Question 25: Question Numb e r : 2 5 Correct : 1 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.25 (1 mark, NAT)"
+    },
+    "answer": 8,
+    "solution": "Official answer key (CS2 2017.pdf): **`8.0 to 8.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Numb e r : 2 5 Correct : 1 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-26",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 26,
+    "subject": "Algorithms",
+    "topic": "CS Q.26 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.26** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q26.png",
+      "alt": "GATE 2017 CS-2 CS Question 26: Question Numb e r : 2 6 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.26 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Numb e r : 2 6 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-27",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 27,
+    "subject": "Algorithms",
+    "topic": "CS Q.27 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.27** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q27.png",
+      "alt": "GATE 2017 CS-2 CS Question 27: Question Number : 27 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.27 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 27 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-28",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 28,
+    "subject": "Algorithms",
+    "topic": "CS Q.28 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.28** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q28.png",
+      "alt": "GATE 2017 CS-2 CS Question 28: Question Number : 28 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.28 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 28 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-29",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 29,
+    "subject": "Algorithms",
+    "topic": "CS Q.29 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.29** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q29.png",
+      "alt": "GATE 2017 CS-2 CS Question 29: Question Number : 29 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.29 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 29 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-30",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 30,
+    "subject": "Algorithms",
+    "topic": "CS Q.30 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.30** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q30.png",
+      "alt": "GATE 2017 CS-2 CS Question 30: Question Number : 30 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.30 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 30 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-31",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 31,
+    "subject": "Algorithms",
+    "topic": "CS Q.31 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.31** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q31.png",
+      "alt": "GATE 2017 CS-2 CS Question 31: Question Number : 31 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.31 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 31 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-32",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 32,
+    "subject": "Algorithms",
+    "topic": "CS Q.32 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.32** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q32.png",
+      "alt": "GATE 2017 CS-2 CS Question 32: Question Number : 32 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.32 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 32 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-33",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 33,
+    "subject": "Algorithms",
+    "topic": "CS Q.33 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.33** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q33.png",
+      "alt": "GATE 2017 CS-2 CS Question 33: Question Number : 33 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.33 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 33 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-34",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 34,
+    "subject": "Algorithms",
+    "topic": "CS Q.34 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.34** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q34.png",
+      "alt": "GATE 2017 CS-2 CS Question 34: Question Number : 34 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.34 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 34 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-35",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 35,
+    "subject": "Algorithms",
+    "topic": "CS Q.35 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.35** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q35.png",
+      "alt": "GATE 2017 CS-2 CS Question 35: Question Number : 35 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.35 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 35 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-36",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 36,
+    "subject": "Algorithms",
+    "topic": "CS Q.36 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.36** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q36.png",
+      "alt": "GATE 2017 CS-2 CS Question 36: Question Number : 36 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.36 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 36 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-37",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 37,
+    "subject": "Algorithms",
+    "topic": "CS Q.37 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.37** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q37.png",
+      "alt": "GATE 2017 CS-2 CS Question 37: Question Number : 37 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.37 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 37 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-38",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 38,
+    "subject": "Algorithms",
+    "topic": "CS Q.38 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.38** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q38.png",
+      "alt": "GATE 2017 CS-2 CS Question 38: Question Number : 38 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.38 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 38 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-39",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 39,
+    "subject": "Algorithms",
+    "topic": "CS Q.39 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.39** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q39.png",
+      "alt": "GATE 2017 CS-2 CS Question 39: Question Nu m b e r : 39 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.39 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Nu m b e r : 39 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-40",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 40,
+    "subject": "Algorithms",
+    "topic": "CS Q.40 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.40** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q40.png",
+      "alt": "GATE 2017 CS-2 CS Question 40: Question Number : 40 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.40 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 40 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-41",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 41,
+    "subject": "Algorithms",
+    "topic": "CS Q.41 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.41** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q41.png",
+      "alt": "GATE 2017 CS-2 CS Question 41: Question Number : 41 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.41 (2 marks, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 41 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-42",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 42,
+    "subject": "Algorithms",
+    "topic": "CS Q.42 (Auto-tagged)",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.42** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q42.png",
+      "alt": "GATE 2017 CS-2 CS Question 42: Question Number : 42 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — CS Q.42 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 42 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-cs-43",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 43,
+    "subject": "Algorithms",
+    "topic": "CS Q.43 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.43** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q43.png",
+      "alt": "GATE 2017 CS-2 CS Question 43: Question Number : 43 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.43 (2 marks, NAT)"
+    },
+    "answer": 3,
+    "solution": "Official answer key (CS2 2017.pdf): **`3.0 to 3.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 43 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-44",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 44,
+    "subject": "Algorithms",
+    "topic": "CS Q.44 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.44** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q44.png",
+      "alt": "GATE 2017 CS-2 CS Question 44: Question Number : 44 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.44 (2 marks, NAT)"
+    },
+    "answer": 54,
+    "solution": "Official answer key (CS2 2017.pdf): **`54.0 to 54.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 44 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-45",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 45,
+    "subject": "Algorithms",
+    "topic": "CS Q.45 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.45** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q45.png",
+      "alt": "GATE 2017 CS-2 CS Question 45: Question Number : 45 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.45 (2 marks, NAT)"
+    },
+    "answer": 4.72,
+    "solution": "Official answer key (CS2 2017.pdf): **`4.72 to 4.72`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 45 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-46",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 46,
+    "subject": "Algorithms",
+    "topic": "CS Q.46 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.46** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q46.png",
+      "alt": "GATE 2017 CS-2 CS Question 46: Question Number : 46 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.46 (2 marks, NAT)"
+    },
+    "answer": 7,
+    "solution": "Official answer key (CS2 2017.pdf): **`7.0 to 7.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 46 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-47",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 47,
+    "subject": "Algorithms",
+    "topic": "CS Q.47 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.47** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q47.png",
+      "alt": "GATE 2017 CS-2 CS Question 47: Question Number : 47 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.47 (2 marks, NAT)"
+    },
+    "answer": 15,
+    "solution": "Official answer key (CS2 2017.pdf): **`15.0 to 15.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 47 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-48",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 48,
+    "subject": "Algorithms",
+    "topic": "CS Q.48 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.48** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q48.png",
+      "alt": "GATE 2017 CS-2 CS Question 48: Question Number : 48 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.48 (2 marks, NAT)"
+    },
+    "answer": 54,
+    "solution": "Official answer key (CS2 2017.pdf): **`54.0 to 54.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 48 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-49",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 49,
+    "subject": "Algorithms",
+    "topic": "CS Q.49 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.49** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q49.png",
+      "alt": "GATE 2017 CS-2 CS Question 49: Question Number : 49 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.49 (2 marks, NAT)"
+    },
+    "answer": 52,
+    "solution": "Official answer key (CS2 2017.pdf): **`52.0 to 52.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 49 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-50",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 50,
+    "subject": "Algorithms",
+    "topic": "CS Q.50 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.50** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q50.png",
+      "alt": "GATE 2017 CS-2 CS Question 50: Question Number : 50 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.50 (2 marks, NAT)"
+    },
+    "answer": 225,
+    "solution": "Official answer key (CS2 2017.pdf): **`225.0 to 225.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 50 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-51",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 51,
+    "subject": "Algorithms",
+    "topic": "CS Q.51 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.51** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q51.png",
+      "alt": "GATE 2017 CS-2 CS Question 51: Question Number : 51 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.51 (2 marks, NAT)"
+    },
+    "answer": 29,
+    "solution": "Official answer key (CS2 2017.pdf): **`29.0 to 29.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 51 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-52",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 52,
+    "subject": "Algorithms",
+    "topic": "CS Q.52 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.52** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q52.png",
+      "alt": "GATE 2017 CS-2 CS Question 52: Question Number : 52 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.52 (2 marks, NAT)"
+    },
+    "answer": 5,
+    "solution": "Official answer key (CS2 2017.pdf): **`5.0 to 5.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 52 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-53",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 53,
+    "subject": "Algorithms",
+    "topic": "CS Q.53 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.53** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q53.png",
+      "alt": "GATE 2017 CS-2 CS Question 53: Question Number : 53 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.53 (2 marks, NAT)"
+    },
+    "answer": 18,
+    "solution": "Official answer key (CS2 2017.pdf): **`18.0 to 18.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 53 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-54",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 54,
+    "subject": "Algorithms",
+    "topic": "CS Q.54 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.54** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q54.png",
+      "alt": "GATE 2017 CS-2 CS Question 54: Question Number : 54 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.54 (2 marks, NAT)"
+    },
+    "answer": 0,
+    "solution": "Official answer key (CS2 2017.pdf): **`0.0 to 0.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 54 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-cs-55",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "CS",
+    "questionNumber": 55,
+    "subject": "Algorithms",
+    "topic": "CS Q.55 (Auto-tagged)",
+    "marks": 2,
+    "type": "NAT",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · CS Q.55** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q55.png",
+      "alt": "GATE 2017 CS-2 CS Question 55: Question Number : 55 Correct : 2 Wrong : 0",
+      "caption": "GATE 2017 CS-2 — CS Q.55 (2 marks, NAT)"
+    },
+    "answer": 2,
+    "solution": "Official answer key (CS2 2017.pdf): **`2.0 to 2.0`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "searchText": "Question Number : 55 Correct : 2 Wrong : 0"
+  },
+  {
+    "id": "2017-cs2-ga-56",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 56,
+    "subject": "General Aptitude",
+    "topic": "GA Q.56",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.56** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q56.png",
+      "alt": "GATE 2017 CS-2 GA Question 56: Question Number : 56 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — GA Q.56 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 56 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-ga-57",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 57,
+    "subject": "General Aptitude",
+    "topic": "GA Q.57",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.57** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q57.png",
+      "alt": "GATE 2017 CS-2 GA Question 57: Question Number : 57 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — GA Q.57 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 57 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-ga-58",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 58,
+    "subject": "General Aptitude",
+    "topic": "GA Q.58",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.58** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q58.png",
+      "alt": "GATE 2017 CS-2 GA Question 58: Question Number : 58 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — GA Q.58 (1 mark, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 58 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-ga-59",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 59,
+    "subject": "General Aptitude",
+    "topic": "GA Q.59",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.59** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q59.png",
+      "alt": "GATE 2017 CS-2 GA Question 59: Question Number : 59 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — GA Q.59 (1 mark, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 59 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-ga-60",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 60,
+    "subject": "General Aptitude",
+    "topic": "GA Q.60",
+    "marks": 1,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.60** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q60.png",
+      "alt": "GATE 2017 CS-2 GA Question 60: Question Number : 60 Correct : 1 Wrong : -0.33",
+      "caption": "GATE 2017 CS-2 — GA Q.60 (1 mark, MCQ)"
+    },
+    "answer": "D",
+    "solution": "Official answer key (CS2 2017.pdf): **`D`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 60 Correct : 1 Wrong : -0.33"
+  },
+  {
+    "id": "2017-cs2-ga-61",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 61,
+    "subject": "General Aptitude",
+    "topic": "GA Q.61",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.61** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q61.png",
+      "alt": "GATE 2017 CS-2 GA Question 61: Question Number : 61 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — GA Q.61 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 61 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-ga-62",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 62,
+    "subject": "General Aptitude",
+    "topic": "GA Q.62",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.62** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q62.png",
+      "alt": "GATE 2017 CS-2 GA Question 62: Question Number : 62 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — GA Q.62 (2 marks, MCQ)"
+    },
+    "answer": "B",
+    "solution": "Official answer key (CS2 2017.pdf): **`B`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 62 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-ga-63",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 63,
+    "subject": "General Aptitude",
+    "topic": "GA Q.63",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.63** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q63.png",
+      "alt": "GATE 2017 CS-2 GA Question 63: Question Number : 63 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — GA Q.63 (2 marks, MCQ)"
+    },
+    "answer": "A",
+    "solution": "Official answer key (CS2 2017.pdf): **`A`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 63 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-ga-64",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 64,
+    "subject": "General Aptitude",
+    "topic": "GA Q.64",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.64** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q64.png",
+      "alt": "GATE 2017 CS-2 GA Question 64: Question Number : 64 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — GA Q.64 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 64 Correct : 2 Wrong : -0.66"
+  },
+  {
+    "id": "2017-cs2-ga-65",
+    "year": 2017,
+    "paperLabel": "GATE 2017 CS-2",
+    "section": "GA",
+    "questionNumber": 65,
+    "subject": "General Aptitude",
+    "topic": "GA Q.65",
+    "marks": 2,
+    "type": "MCQ",
+    "source": "Uploaded PDF: CS2 2017.pdf",
+    "question": "**GATE 2017 CS-2 · GA Q.65** *(cropped directly from `CS2 2017.pdf`)*",
+    "questionImage": {
+      "src": "./questions/2017-cs2/q65.png",
+      "alt": "GATE 2017 CS-2 GA Question 65: Question Number : 65 Correct : 2 Wrong : -0.66",
+      "caption": "GATE 2017 CS-2 — GA Q.65 (2 marks, MCQ)"
+    },
+    "answer": "C",
+    "solution": "Official answer key (CS2 2017.pdf): **`C`**. No written step-by-step explanation is included in the uploaded PDF.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "searchText": "Question Number : 65 Correct : 2 Wrong : -0.66"
+  }
+]
